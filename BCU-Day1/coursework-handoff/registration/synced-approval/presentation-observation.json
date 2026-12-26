@@ -1,0 +1,75 @@
+{
+  "scope": "Conditional registration decision and verified presentation only. No inference about broadcast or execution.",
+  "observedUTC": "2026-12-25T17:48:07.089Z",
+  "approvalUTC": "2026-12-25T17:45:54.333Z",
+  "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+  "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+  "approvalSHA256": "1bceed25470c1fb81ae4df06bf0b431532d91a5adf1f8059fcc9a1d1f5c3d3b8",
+  "archiveSHA256": "25279def4b5f5b4566096be26c3cd9167565b24a43e1921074d0b71926d614eb",
+  "rounds": [
+    {
+      "block": 12411140,
+      "hash": "0x77a712b6c9b774f21ced6d98df70410a76a4fdd6644c87f8d29edf3ae54a3b1a",
+      "beganUTC": "2026-12-25T17:45:55.554Z"
+    },
+    {
+      "block": 12411145,
+      "hash": "0xfb087fb3705c65b31781c6cfda84d0205adfe51cfdd6ebbcc4ff72648f7c1f66",
+      "beganUTC": "2026-12-25T17:46:56.557Z"
+    }
+  ],
+  "gapMs": 61003,
+  "counts": {
+    "publicnode": {
+      "requests": 154,
+      "matchedValuesPerRound": 90,
+      "simulations": 8,
+      "logQueries": 36
+    },
+    "nodies": {
+      "requests": 154,
+      "matchedValuesPerRound": 90,
+      "simulations": 8,
+      "logQueries": 36
+    },
+    "tenderly": {
+      "requests": 154,
+      "matchedValuesPerRound": 90,
+      "simulations": 8,
+      "logQueries": 36
+    }
+  },
+  "observedHead": {
+    "number": 12411147,
+    "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822",
+    "parentHash": "0xc501c3eb1666bb71b882847b01e361e9e376f15454bd68fe38f374d1f97f3244",
+    "timestamp": 1798220820,
+    "gasLimit": 199804499,
+    "baseFee": "569074"
+  },
+  "comparedBlocks": [
+    {
+      "kind": "fixed",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    },
+    {
+      "kind": "before",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    },
+    {
+      "kind": "after",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    }
+  ],
+  "estimateGas": "1354392",
+  "presentationUTC": "2026-12-25T17:47:10.667Z",
+  "remainingMs": 15889,
+  "expiredUTC": "2026-12-25T17:47:26.556Z",
+  "browserMessage": "本次预览已过期",
+  "walletResultRecordAtObservation": false,
+  "transactionVerified": false,
+  "approvalReusable": false
+}

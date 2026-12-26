@@ -1,0 +1,125 @@
+{
+  "timeMs": 1798214642198,
+  "source": "Conditional approval by local button before fresh reads. Requires separate wallet confirmation. User identity is not proven by a button.",
+  "request": {
+    "action": "CONDITIONAL_APPROVAL_ONE_ATTEST_ONLY_PERSONAL_WALLET_CONFIRMATION_REQUIRED",
+    "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+    "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+    "chain": 11155111,
+    "account": "0xff91779312f2bd0a21c6878c0b5eff33ad2dd768",
+    "target": "0x6875d48866b31FE6BCF5c41B951d5703494450EC",
+    "method": "attest",
+    "proof": "0x1f5d8bf747ddec7136f89c156155ddac05205769475b7c52ce046fbe2f9a1801",
+    "version": 1,
+    "hours": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "bondPence": [
+      5000,
+      5000,
+      5000,
+      5000
+    ],
+    "escrowPence": 30000,
+    "expires": 1799193600,
+    "limit": 75,
+    "issuance": 0,
+    "valueWei": "0",
+    "nonce": 1,
+    "gas": 1800000,
+    "maxFee": "1500000000",
+    "priority": "1000000000",
+    "maxCostWei": "2700000000000000"
+  },
+  "proposal": {
+    "scope": "SEPOLIA_BACKING_REGISTRATION_ONLY",
+    "batch": "G1-COURSE-DEMO",
+    "chain": 11155111,
+    "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+    "requestBinding": "Off-chain reference. On chain a nonzero proof prevents repeated registration.",
+    "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+    "previousDeployment": "0xaa9c1ce1c3d6c6420b75c9cb6b13e873bd073188b5b48551f5e17f6e974042ed",
+    "lateResponseMs": 33340,
+    "decisionScope": "Retain the exception and review the existing deployment only",
+    "function": "attest(uint256[4],uint256[4],uint256,bytes32,uint256)",
+    "call": {
+      "from": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+      "to": "0x6875d48866b31FE6BCF5c41B951d5703494450EC",
+      "nonce": "0x1",
+      "data": "0x1c340aad0000000000000000000000000000000000000000000000000000000000000019000000000000000000000000000000000000000000000000000000000000001900000000000000000000000000000000000000000000000000000000000000190000000000000000000000000000000000000000000000000000000000000019000000000000000000000000000000000000000000000000000000000000138800000000000000000000000000000000000000000000000000000000000013880000000000000000000000000000000000000000000000000000000000001388000000000000000000000000000000000000000000000000000000000000138800000000000000000000000000000000000000000000000000000000000075301f5d8bf747ddec7136f89c156155ddac05205769475b7c52ce046fbe2f9a1801000000000000000000000000000000000000000000000000000000006b3d8400",
+      "value": "0x0",
+      "gas": "0x1b7740",
+      "maxFeePerGas": "0x59682f00",
+      "maxPriorityFeePerGas": "0x3b9aca00"
+    },
+    "maximumCostWei": "2700000000000000",
+    "proof": "0x1f5d8bf747ddec7136f89c156155ddac05205769475b7c52ce046fbe2f9a1801",
+    "backing": {
+      "id": "G1-COURSE-DEMO",
+      "version": 1,
+      "synthetic": true,
+      "asOf": "2026-12-24T22:12:00Z",
+      "expires": "2027-01-06T00:00:00Z",
+      "qualifiedFrom": "2027-01-06T00:00:00Z",
+      "qualifiedUntil": "2027-01-08T00:00:00Z",
+      "centres": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "hours": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "bondPence": [
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "escrowPence": 30000,
+      "capacityFeePence": 10000,
+      "bondPerHour": 200,
+      "usePerHour": 400,
+      "bulletin": "M-17",
+      "scope": "New fictitious budget and capacity, separate from G1-03. No custody or delivery is evidenced."
+    },
+    "referenceBefore": {
+      "block": 12409794,
+      "limit": 0,
+      "escrowPence": 0,
+      "cumulative": 0,
+      "alice": [
+        0,
+        0
+      ]
+    },
+    "expectedAfter": {
+      "limit": 75,
+      "escrowPence": 30000,
+      "cumulative": 0,
+      "alice": [
+        0,
+        0
+      ]
+    },
+    "event": {
+      "data": "0x000000000000000000000000000000000000000000000000000000000000004b000000000000000000000000000000000000000000000000000000006b3d8400",
+      "topics": [
+        "0x80066090b927e50aa6a32d65ecaae2feb72a705bc6977a28debc197b11f7baeb",
+        "0x1f5d8bf747ddec7136f89c156155ddac05205769475b7c52ce046fbe2f9a1801"
+      ]
+    },
+    "issuerMayRegister": false,
+    "approved": false,
+    "submitted": false,
+    "issuanceAuthorized": false
+  },
+  "sourceDigest": "0902708add582d01ebb68148ba7f5ccba8f8f1633e61f09918b893250657dbc0"
+}

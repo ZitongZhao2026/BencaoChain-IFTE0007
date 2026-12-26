@@ -1,0 +1,73 @@
+{
+ "provider": "drpc",
+ "url": "https://sepolia.drpc.org",
+ "keys": [
+  "view.tradeEnd",
+  "view.cancelEnd",
+  "view.bookEnd"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xbc6d9094"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 2,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x40847880"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 3,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x234ef7af"
+    },
+    "0xbd3db4"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:36.958081+00:00",
+   "finish": "2026-12-24T09:28:37.220883+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": [
+    {
+     "id": 1,
+     "jsonrpc": "2.0",
+     "result": "0x000000000000000000000000000000000000000000000000000000006b38e6c0"
+    },
+    {
+     "id": 2,
+     "jsonrpc": "2.0",
+     "result": "0x000000000000000000000000000000000000000000000000000000006b3a3840"
+    },
+    {
+     "id": 3,
+     "jsonrpc": "2.0",
+     "result": "0x000000000000000000000000000000000000000000000000000000006b3ae100"
+    }
+   ]
+  }
+ ]
+}

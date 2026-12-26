@@ -1,0 +1,18 @@
+{
+  "timeUTC": "2026-12-20T23:46:10.300180+00:00",
+  "source": "user screenshot before confirmation",
+  "accountLabel": "NCT",
+  "network": "Sepolia",
+  "origin": "http://127.0.0.1:18768",
+  "action": "部署合约",
+  "feeDisplay": "US$69.79",
+  "feeAsset": "SepoliaETH",
+  "speed": "市场 ~12 秒",
+  "walletGasLimitVisible": false,
+  "exactFeeInSepoliaETHVisible": false,
+  "requestGasLimit": 24672810,
+  "requestValueWei": "0",
+  "requestNonce": 8,
+  "confirmedByUser": false,
+  "receiptVerified": false
+}

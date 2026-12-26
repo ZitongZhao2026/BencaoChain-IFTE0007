@@ -1,0 +1,35 @@
+{
+ "provider": "tenderly",
+ "url": "https://sepolia.gateway.tenderly.co",
+ "keys": [
+  "view.proof"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xfaf924cf"
+    },
+    "0xbd3db4"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:38.256376+00:00",
+   "finish": "2026-12-24T09:28:38.313819+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678"
+   }
+  }
+ ]
+}

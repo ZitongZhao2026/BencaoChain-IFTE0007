@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立核验员 · 担保登记审批</title><link rel="stylesheet" href="style.css">
+<main><header>BENCAOCHAIN <span>G1-COURSE-DEMO　 /　 02 · 04</span></header>
+<h1>审阅一次性担保登记</h1>
+<p>仅限 Sepolia 课程演示。登记的是模拟容量与资金数据，不转入真实资产，不批准或发行代币。</p>
+<section><strong id="status" role="status">核对提案和已连接账户</strong><div id="note" aria-live="polite"></div><div id="clock"></div><div id="attention"></div></section>
+<dl id="terms"></dl>
+<details><summary>查看证明、请求编号和完整调用数据</summary><dl id="more"></dl></details>
+<p class="warning">本合约只接受一次登记，成功后不能修改或撤销。即使执行失败，已入块的交易仍可能产生测试网费用。</p>
+<p>点击下方按钮表示你事前同意上列精确登记，条件是本次三节点双轮检查和钱包对照全部通过，且由你在 MetaMask 另行确认。约需 80 秒，请保持电脑开盖、页面选中。</p>
+<p>核对通过后将打开 MetaMask。请核对账户、网络、目标、金额和费用。时间不足、信息不符、无法核实或过期时，请在钱包拒绝。页面不能撤回已打开的钱包请求。</p>
+<button id="start" disabled>我同意本次担保登记，核验后打开 MetaMask</button>
+<footer>仅限一次，失败即停。若不批准，请勿点击。未确认前不会提交交易。</footer></main>
+<script src="ethers.js"></script><script src="quantities.js"></script><script src="ui.js"></script></html>

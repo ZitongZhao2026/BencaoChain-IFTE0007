@@ -1,0 +1,394 @@
+[
+  {
+    "key": "cancelEnd",
+    "publicnode": 1798977600,
+    "drpc": 1798977600,
+    "tenderly": 1798977600,
+    "expected": 1798977600,
+    "match": true
+  },
+  {
+    "key": "deliveryEnd",
+    "publicnode": 1799193600,
+    "drpc": 1799193600,
+    "tenderly": 1799193600,
+    "expected": 1799193600,
+    "match": true
+  },
+  {
+    "key": "burned",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "nextLot",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "nextBooking",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "alice.cash",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "A.reserved",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "A.delivered",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "A.paid",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "A.pendingRelease",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "chen.eligible",
+    "publicnode": true,
+    "drpc": true,
+    "tenderly": true,
+    "expected": true,
+    "match": true
+  },
+  {
+    "key": "chen.award",
+    "publicnode": [
+      12,
+      14,
+      false
+    ],
+    "drpc": [
+      12,
+      14,
+      false
+    ],
+    "tenderly": [
+      12,
+      14,
+      false
+    ],
+    "expected": [
+      12,
+      14,
+      false
+    ],
+    "match": true
+  },
+  {
+    "key": "chen.cash",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "chen.balanceOf.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "chen.locked.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "chen.balanceOf.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "chen.locked.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "B.reserved",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "B.delivered",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "B.paid",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "B.pendingRelease",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "david.eligible",
+    "publicnode": true,
+    "drpc": true,
+    "tenderly": true,
+    "expected": true,
+    "match": true
+  },
+  {
+    "key": "david.award",
+    "publicnode": [
+      12,
+      17,
+      false
+    ],
+    "drpc": [
+      12,
+      17,
+      false
+    ],
+    "tenderly": [
+      12,
+      17,
+      false
+    ],
+    "expected": [
+      12,
+      17,
+      false
+    ],
+    "match": true
+  },
+  {
+    "key": "david.cash",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "david.balanceOf.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "david.locked.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "david.balanceOf.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "david.locked.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "C.reserved",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "C.delivered",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "C.paid",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "C.pendingRelease",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "bob.eligible",
+    "publicnode": true,
+    "drpc": true,
+    "tenderly": true,
+    "expected": true,
+    "match": true
+  },
+  {
+    "key": "bob.award",
+    "publicnode": [
+      0,
+      0,
+      false
+    ],
+    "drpc": [
+      0,
+      0,
+      false
+    ],
+    "tenderly": [
+      0,
+      0,
+      false
+    ],
+    "expected": [
+      0,
+      0,
+      false
+    ],
+    "match": true
+  },
+  {
+    "key": "bob.cash",
+    "publicnode": 10000,
+    "drpc": 10000,
+    "tenderly": 10000,
+    "expected": 10000,
+    "match": true
+  },
+  {
+    "key": "bob.balanceOf.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "bob.locked.101",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "bob.balanceOf.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "bob.locked.102",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "D.reserved",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "D.delivered",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "D.paid",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  },
+  {
+    "key": "D.pendingRelease",
+    "publicnode": 0,
+    "drpc": 0,
+    "tenderly": 0,
+    "expected": 0,
+    "match": true
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "scope": "G1-COURSE-DEMO conditional registration stopped in first read-only round",
+  "decisionUTC": "2026-12-25T17:28:41.403Z",
+  "stoppedUTC": "2026-12-25T17:28:52.596Z",
+  "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+  "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+  "sourceDigest": "9f2c4fda8253af75759ca1619e252303d8968c778b0b6543cc8f7dece4a67f69",
+  "seal": "cd5998ca3ae53587c2e513a27054a8b6db0de26217d109d312e661a332fb2b9e",
+  "header": 12411056,
+  "from": 12409794,
+  "parts": 32,
+  "attemptedTenderlyParts": 22,
+  "failure": [
+    12410634,
+    12410673
+  ],
+  "http": 429,
+  "error": {
+    "code": -32005,
+    "message": "rate limit exceeded"
+  },
+  "msBetweenFirstAndLastLogStart": 2983,
+  "completedRounds": 0,
+  "presented": false,
+  "submittedByPage": false,
+  "approvalReusable": false,
+  "offlineSchedulingOnly": {
+    "firstStartMs": 6181,
+    "spacingMs": 450,
+    "projectedLastStartMs": 20131,
+    "deadlineMs": 30000,
+    "assumption": "Same range and initial delay, no further queueing or network delay. No live retry."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-12-21T10:32:00.846553+00:00",
+  "word": "5915817db9d5352d5b5ccddef0d58b2a715d0055f9fbb2b5e25e5985cf698b45",
+  "files": {
+    "verified.json": "3962dcff8ad8fde3b966b715d34a58a0e8d04d01c733b25234e8aa38b88ab8f9",
+    "crosscheck.py": "9ba6b3d6ae87ddf6ac27b4b82e190f8d8bbaaadba59dd60e360622fd4abba646",
+    "protected.png": "cbfbe431e22f46ae49210257070abed8ce349f0f8165c297c156590865d869b2",
+    "second.py": "1a4267bbc059a962e3f3f6aa1ffade06e82fdd31f23234d5c64a7e23038f3456",
+    "publicnode.json": "82437e3721380954bb3510c7aa1bb1baf25042b6635342b4018495e206fed369",
+    "tooltip.png": "bc31c5bb665257ca111c25fc8bfd58ae394b96d7a314ea2d1f89825b39ef3764",
+    "drpc-receipt.json": "0d19b7c322c3eb08d9b8e6f197bbe3e23ec12dcaecdeb761491d4c8c6c37337b",
+    "verify.mjs": "4e947a67977895f016ff6421ef9b8f4596f7b4e061b13deabe440a5fa5867b50",
+    "drpc-state.json": "6e039d4034144e3c129ca214ac5b62359e6404149e8d99e7874e2f39c2c6c2b7",
+    "observe.py": "51a9ea58b62ca5448344fea8357bb3e1155d3a2aec14d3280b3b65abfabbad8e",
+    "advanced-protected.png": "e6c1ffad3b4cf32ab5ac83396418440b0b33f3634838fe8868ebedc738c49880",
+    "unprotected.png": "08a78334794824da3d16ca7e233862651c857ada30ae3d92dd2bf1af054f65a1",
+    "market.png": "1c76cbe13991102ea0eb3e542289b281236e4f170089a846dbeb101c7eb883b7",
+    "progress-before.txt": "4308e2db775d53909f6b853e7a4b06b8bf34be28af1d82fbd71de29b5364434f"
+  },
+  "screenshots": {
+    "protected": "f1c15ff0-fb8d-4dc4-95f2-9682dea8e2da",
+    "market": "c6394bc2-2f93-447e-8cc4-86953ec85a63",
+    "advanced-protected": "ce5fac46-213c-445f-8970-bfd69b6477cf",
+    "tooltip": "42ba57e8-696f-4bc8-b03d-e24e63b5c5f2",
+    "unprotected": "72ad595c-9491-42ab-b3d1-4a55b573a127"
+  },
+  "notes": "PublicNode complete. Batch reads at dRPC and OnFinality interrupted (curl 56). dRPC standalone requests confirmed transaction, receipt, balance and six state fields. No approval inferred from accidental confirmation."
+}

@@ -1,0 +1,106 @@
+{
+  "session": "0xe1dec69e783f210f4a9f38a490690f36ecff02185a34dc3074a6266be9fc88fc",
+  "scope": "READ_ONLY_SEPOLIA_G1_03",
+  "startedUTC": "2026-12-24T21:04:53.147Z",
+  "stoppedUTC": "2026-12-24T21:06:07.476Z",
+  "outcome": "READ_ONLY_CHECK_COMPLETE",
+  "reason": "read-only review complete; no execution permitted",
+  "first": {
+    "anchor": {
+      "number": 12405365,
+      "hash": "0x1c55d73a69566dd0740920c0bfa8eb944f65e35afd7ee1a7880534e650308c94",
+      "parentHash": "0xc1e307a31e6cfcbb16c9763e448a159f6d160eed499a6d30ac46c1fa1acad76f",
+      "timestamp": 1798146264,
+      "baseFeePerGas": "111750"
+    },
+    "highest": {
+      "number": 12405366,
+      "hash": "0x990ce396fcf217a0094793f184c0f92eefe588bbcd95d7b7036288b78694a7e9",
+      "parentHash": "0x1c55d73a69566dd0740920c0bfa8eb944f65e35afd7ee1a7880534e650308c94",
+      "timestamp": 1798146288,
+      "baseFeePerGas": "110912"
+    },
+    "durationMs": 9081,
+    "quotesWeiPerGas": {
+      "publicnode": "110914",
+      "nodies": "110914",
+      "tenderly": "111752"
+    },
+    "resultsByProvider": {
+      "publicnode": 88,
+      "nodies": 88,
+      "tenderly": 22
+    },
+    "rawDigest": "0x1ee935ceae8561374346659424fb88b99c0f12dff0db80af436612bfa6540e23"
+  },
+  "second": {
+    "anchor": {
+      "number": 12405369,
+      "hash": "0x5694c579e6db76ac214b8aab3b2a5557d798db9f0a63f5060a2599d3d97ebdf2",
+      "parentHash": "0xe43ea518e6c743403311b4e4ca686b6229b3926a1c07fb356c572266e2835e82",
+      "timestamp": 1798146336,
+      "baseFeePerGas": "117859"
+    },
+    "highest": {
+      "number": 12405370,
+      "hash": "0xd26939cc487d5693f252f09caf89eccf0534b55c98a268b9760d0caea9830c80",
+      "parentHash": "0x5694c579e6db76ac214b8aab3b2a5557d798db9f0a63f5060a2599d3d97ebdf2",
+      "timestamp": 1798146348,
+      "baseFeePerGas": "115741"
+    },
+    "durationMs": 9248,
+    "quotesWeiPerGas": {
+      "publicnode": "115743",
+      "nodies": "115743",
+      "tenderly": "115743"
+    },
+    "resultsByProvider": {
+      "publicnode": 88,
+      "nodies": 88,
+      "tenderly": 22
+    },
+    "rawDigest": "0x2729bc9e53d1dbc0383373e813b28eb9eb2582286c88ef8bec10a7d1b938313d"
+  },
+  "startGapMs": 61004,
+  "matchedAcrossRounds": true,
+  "viewsPerNodePerRound": 71,
+  "estimateGas": 614225,
+  "issuerNonce": 9,
+  "observedAtFixedBlocks": {
+    "aliceAward": [
+      12,
+      8,
+      false
+    ],
+    "aliceBalances": [
+      0,
+      0
+    ],
+    "requestUsed": false,
+    "cumulative": 0,
+    "limit": 75
+  },
+  "continuity": {
+    "from": 12405365,
+    "to": 12405371,
+    "headers": 7,
+    "events": 0,
+    "allProvidersAgreed": true
+  },
+  "openingAndClosingTip": {
+    "number": 12405371,
+    "hash": "0xb3201c7d30ec350d41a142115111d45d66780aa1ece98fbdda2604b478416f30",
+    "parentHash": "0xd26939cc487d5693f252f09caf89eccf0534b55c98a268b9760d0caea9830c80",
+    "timestamp": 1798146360,
+    "baseFeePerGas": "114915"
+  },
+  "evidenceHash": "0x228534835bc76902c7d5725067bdb785dc0d8851bce6f97b0825f812d02f131b",
+  "limitation": "Pre-decision observations only. The action text identifies the proposed decision. No human approval, signature or issuance followed. Closed session. No reuse.",
+  "retries": 0,
+  "approvalRequested": false,
+  "executionAuthorized": false,
+  "walletConnected": false,
+  "signed": false,
+  "submitted": false,
+  "issued": false
+}

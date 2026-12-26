@@ -1,0 +1,115 @@
+{
+  "scope": "Local eth_call cap search only. Not a new Sepolia observation or a transaction estimate.",
+  "source": "phase7-alice-review-v3-3/review-3aa39656cb89e2efb7234ce59afea583c2c686320a82bc9a066592535636a162/incomplete.json",
+  "sourceHeight": 12405273,
+  "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+  "originalFirstPayloadMatched": true,
+  "remoteV33Error": {
+    "code": -32003,
+    "message": "out of gas: gas required exceeds: 2000000"
+  },
+  "remoteV34Result": null,
+  "model": {
+    "engine": "Ganache",
+    "chainId": 31337,
+    "hardfork": "shanghai",
+    "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+    "storage": "Synthetic getter slots from expected pre-issue state, verified against archived PublicNode values",
+    "minimum": "Lowest local gas cap producing exact bytes by binary search. Not gas paid."
+  },
+  "results": [
+    {
+      "group": 1,
+      "getters": 19,
+      "baseline": {
+        "inputBytes": 2952,
+        "outputBytes": 1888,
+        "localMinimumGas": 519038,
+        "cap": 2000000
+      },
+      "compact": {
+        "inputBytes": 2963,
+        "outputBytes": 608,
+        "localMinimumGas": 261409,
+        "cap": 4000000
+      }
+    },
+    {
+      "group": 2,
+      "getters": 13,
+      "baseline": {
+        "inputBytes": 2888,
+        "outputBytes": 1376,
+        "localMinimumGas": 420824,
+        "cap": 2000000
+      },
+      "compact": {
+        "inputBytes": 2899,
+        "outputBytes": 480,
+        "localMinimumGas": 241033,
+        "cap": 4000000
+      }
+    },
+    {
+      "group": 3,
+      "getters": 13,
+      "baseline": {
+        "inputBytes": 2888,
+        "outputBytes": 1376,
+        "localMinimumGas": 420980,
+        "cap": 2000000
+      },
+      "compact": {
+        "inputBytes": 2899,
+        "outputBytes": 480,
+        "localMinimumGas": 241189,
+        "cap": 4000000
+      }
+    },
+    {
+      "group": 4,
+      "getters": 13,
+      "baseline": {
+        "inputBytes": 2888,
+        "outputBytes": 1376,
+        "localMinimumGas": 420980,
+        "cap": 2000000
+      },
+      "compact": {
+        "inputBytes": 2899,
+        "outputBytes": 480,
+        "localMinimumGas": 241189,
+        "cap": 4000000
+      }
+    },
+    {
+      "group": 5,
+      "getters": 13,
+      "baseline": {
+        "inputBytes": 2888,
+        "outputBytes": 1376,
+        "localMinimumGas": 420980,
+        "cap": 2000000
+      },
+      "compact": {
+        "inputBytes": 2899,
+        "outputBytes": 480,
+        "localMinimumGas": 241189,
+        "cap": 4000000
+      }
+    }
+  ],
+  "checks": {
+    "directGetterMatches": 71,
+    "reconstructedGetterMatches": 71,
+    "truncationRejected": true,
+    "unchangedIssuanceParameters": {
+      "gasLimit": 737070,
+      "maxFeePerGas": "2000000000",
+      "maxPriorityFeePerGas": "1000000000",
+      "maxCostWei": "1474140000000000"
+    },
+    "unchangedReaderPolicyAndCadence": true
+  },
+  "executionAuthorized": false
+}

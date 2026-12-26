@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>独立演示 · 部署事前审阅</title><link rel="stylesheet" href="style.css">
+<main><header>BENCAOCHAIN <span>G1-COURSE-DEMO　 /　 01 · 04</span></header>
+<h1>审阅独立演示部署</h1>
+<p>仅创建审批合约和代币合约。此次不会登记担保、批准 Alice 的申请或发行代币。</p>
+<section><strong id="status" role="status">正在核对前次拒绝后的账户状态</strong><div id="note" aria-live="polite"></div><div id="clock"></div><div id="attention" role="status"></div></section>
+<dl id="terms"></dl>
+<details><summary>核对未签交易及代码摘要</summary><dl id="more"></dl></details>
+<p class="warning">交易入块后即使执行失败也会消耗序号 9，原 G1-03 将无法再通过冻结核验。失败仍可能产生测试网费用。</p>
+<p>上次一端落后一个区块，已停止，未请求交易。点击只批准本次所列部署，须重新完成全部检查。请预留约两分钟，保持此窗口选中。通过后将自动打开 MetaMask 供你亲自确认。</p>
+<p>钱包确认时间有限。仅当钱包显示的信息与上表一致且时间充足时才可确认。过期、信息无法核实或费用改变时请选择拒绝。本页无法撤回钱包弹窗。</p>
+<button id="start" disabled>我同意本次部署，核验后打开 MetaMask</button>
+<footer>按钮记录有条件的本人决定。最终签署和发送仍由你在钱包中完成。不会自动重试。</footer></main>
+<script src="ethers.js"></script><script src="quantities.js"></script><script src="ui.js"></script></html>

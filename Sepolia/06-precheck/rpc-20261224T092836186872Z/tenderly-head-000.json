@@ -1,0 +1,29 @@
+{
+ "provider": "tenderly",
+ "url": "https://sepolia.gateway.tenderly.co",
+ "keys": [
+  "chain"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_chainId",
+   "params": []
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:36.190579+00:00",
+   "finish": "2026-12-24T09:28:36.274042+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": "0xaa36a7"
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "status": "STOPPED_EVENT_RANGE",
+  "common": {
+    "block": 12409846,
+    "hash": "0x3afb429c9290aecb8c27f583babdd449feea7f8a5b1e93dad568cf32f38095bc",
+    "estimate": 1354392,
+    "minimumWithMargin": 1625271,
+    "verifierWei": "97986146368428238"
+  },
+  "obs": {
+    "publicnode": {
+      "responses": 50,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "missingReadings": 0,
+      "events": [],
+      "closed": true
+    },
+    "nodies": {
+      "responses": 48,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "missingReadings": 0,
+      "events": "RANGE_REFUSED",
+      "closed": false
+    },
+    "tenderly": {
+      "responses": 46,
+      "attestSimulations": 3,
+      "matchedReadings": 71,
+      "missingReadings": 19,
+      "events": null,
+      "closed": false
+    }
+  },
+  "fixedContractPriceLimitWei": "2000000000",
+  "proposedVerifierPriceLimitWei": "1500000000",
+  "walletRelease": false,
+  "submitted": false
+}

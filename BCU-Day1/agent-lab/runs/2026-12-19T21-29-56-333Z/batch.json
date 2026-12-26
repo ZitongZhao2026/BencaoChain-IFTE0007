@@ -1,0 +1,62 @@
+{
+  "src": "../lifecycle/batch.json",
+  "sha256": "102baae0babb4c2f5f34b4791e340c00a5d8891ef3df2777809081949be51634",
+  "output": {
+    "synthetic": true,
+    "purpose": "ETH_CALL_ONLY",
+    "chainId": 31337,
+    "batch": "G1-LAB-02",
+    "service": "1 BCU = 1 whole G1 GPU hour",
+    "currency": "GBP pence",
+    "clock": "2026-12-20T09:00:00Z",
+    "asOf": "2026-12-20T08:00:00Z",
+    "tradeEnd": "2026-12-21T12:00:00Z",
+    "cancelEnd": "2026-12-21T18:00:00Z",
+    "bookEnd": "2026-12-22T00:00:00Z",
+    "proofEnd": "2026-12-22T00:00:00Z",
+    "deliveryEnd": "2026-12-23T00:00:00Z",
+    "centres": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hours": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "bonds": [
+      5000,
+      5000,
+      5000,
+      5000
+    ],
+    "escrow": 30000,
+    "capacityFee": 10000,
+    "mockBobCash": 10000,
+    "awards": {
+      "Alice": [
+        12,
+        8
+      ],
+      "Chen": [
+        12,
+        14
+      ],
+      "David": [
+        12,
+        17
+      ]
+    },
+    "eligible": [
+      "Alice",
+      "Bob",
+      "Chen",
+      "David"
+    ],
+    "bulletin": "M-17",
+    "authorisation": "TEST FIXTURE ONLY - no human decision or signature"
+  }
+}

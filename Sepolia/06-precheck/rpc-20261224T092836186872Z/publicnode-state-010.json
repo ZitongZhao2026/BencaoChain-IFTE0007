@@ -1,0 +1,199 @@
+{
+ "provider": "publicnode",
+ "url": "https://ethereum-sepolia-rpc.publicnode.com",
+ "keys": [
+  "view.paused",
+  "view.cumulative",
+  "view.escrow",
+  "view.burned",
+  "view.nextLot",
+  "view.nextBooking",
+  "view.BASE",
+  "view.REWARD",
+  "view.requestUsed",
+  "view.alice.eligible"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x5c975abb"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 2,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x7ae176ff"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 3,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xe2fdcc17"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 4,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x73f42561"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 5,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x58d36aeb"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 6,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x380b3d06"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 7,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xec342ad0"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 8,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xcab34c08"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 9,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0xb07c411f0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff"
+    },
+    "0xbd3db4"
+   ]
+  },
+  {
+   "jsonrpc": "2.0",
+   "id": 10,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x0713b139000000000000000000000000d000291f6b839c51d9581cdb277e602d240fccf3"
+    },
+    "0xbd3db4"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:36.954853+00:00",
+   "finish": "2026-12-24T09:28:37.030322+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": [
+    {
+     "jsonrpc": "2.0",
+     "id": 1,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 2,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 3,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000007530"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 4,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 5,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 6,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 7,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000065"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 8,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000066"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 9,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+     "jsonrpc": "2.0",
+     "id": 10,
+     "result": "0x0000000000000000000000000000000000000000000000000000000000000001"
+    }
+   ]
+  }
+ ]
+}

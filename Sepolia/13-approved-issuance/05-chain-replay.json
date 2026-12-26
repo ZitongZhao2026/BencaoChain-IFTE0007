@@ -1,0 +1,88 @@
+{
+  "chain": 11155111,
+  "receiptProviders": [
+    "publicnode",
+    "nodies",
+    "tenderly"
+  ],
+  "stateProviders": [
+    "publicnode",
+    "tenderly"
+  ],
+  "aliceLocalRecord": "2026-12-25T19:06:26.053Z",
+  "columns": [
+    "cumulative",
+    "limit",
+    "request used",
+    "recipient Base",
+    "recipient Reward"
+  ],
+  "transactions": [
+    {
+      "hash": "0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4",
+      "block": 12411523,
+      "time": "2026-12-25T19:06:36.000Z",
+      "prior": 12411522,
+      "pre": [
+        0,
+        75,
+        0,
+        0,
+        0
+      ],
+      "post": [
+        20,
+        75,
+        1,
+        12,
+        8
+      ],
+      "gas": 597738,
+      "feeWei": "105558737586"
+    },
+    {
+      "hash": "0xfb1197f00a45a41a28d101f9af08165523f30b5c69df45ef757b8b8a427e07d2",
+      "block": 12411741,
+      "time": "2026-12-25T19:53:00.000Z",
+      "prior": 12411740,
+      "pre": [
+        20,
+        75,
+        0,
+        0,
+        0
+      ],
+      "post": [
+        49,
+        75,
+        1,
+        12,
+        17
+      ],
+      "gas": 499830,
+      "feeWei": "7095586680"
+    },
+    {
+      "hash": "0x62b3b5ded47e865082a9438886b75cc3de4aa6e229eba8a9a27f5726af4bd2ef",
+      "block": 12411742,
+      "time": "2026-12-25T19:53:12.000Z",
+      "prior": 12411741,
+      "pre": [
+        49,
+        75,
+        0,
+        0,
+        0
+      ],
+      "post": [
+        75,
+        75,
+        1,
+        12,
+        14
+      ],
+      "gas": 499842,
+      "feeWei": "6820344090"
+    }
+  ]
+}

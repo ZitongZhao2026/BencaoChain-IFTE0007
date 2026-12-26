@@ -1,0 +1,12 @@
+{
+  "kind": "SIMULATED_NCT_ONLY",
+  "decision": "ALLOW_FIXTURE",
+  "batch": "G1-LAB-02",
+  "role": "NCT",
+  "actor": "0x59c2E86db7dD6f963DB4c4E0Fdc87197c75b4c1e",
+  "operation": "issue",
+  "approvedDigest": "0xef064fdc35243077d50368f224d19c91378d1afe5f2ea2c1be9ff4b64fbba06e",
+  "simulatedAt": 1797757230,
+  "expiresExclusive": 1797758100,
+  "realExecutionAuthorized": false
+}

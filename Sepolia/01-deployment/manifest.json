@@ -1,0 +1,29 @@
+{
+  "utc": "2026-12-20T23:51:12.435835+00:00",
+  "files": {
+    "README.md": "5c2d130f2a7078cff4f52a91cf4a564d6fa1add0d248c2ed6c1d3babc7b551f3",
+    "audit.mjs": "a03f4ea6af8bca75f6ffae4b1d130946ce19854e408bf732f8bef3bafd9efd13",
+    "blocks-0.json": "b92dce7680a9a612ec968fa7dc21093313df3d64061d4f90c53aed511743ae84",
+    "blocks-3.json": "ae92544e175024031ec77283b7b3b9d865838cf85a605e96c5d6b1672ae9ef3b",
+    "collect.py": "c8bf7819ee436880c41beb168754955ba98c1d5a099f37f578cf34ea23f4de2b",
+    "getters.py": "a196c351888a008c81b05c607fcc3bca4bac193fe44c62ce771e7dfc24da8bc2",
+    "observed.json": "785eec8f058ab7ee4ad3b79c5ca50d92f42e37b7b121a353390ff46ad111cf39",
+    "prepare.mjs": "28c76e8b17b0a6e8ee65994c50a889532a3a79344682f86e52e51c7fe456b118",
+    "progress-before.txt": "874cbf07892d257631ce538fff75673e61c60b0d7315e032beb21ee4a032dd2c",
+    "queries.json": "b7f6d20ccb0e8bb67c77024903eaf83a92e7da0806345f52979279324f7bdb3d",
+    "reader.py": "7e50605a50cbfb365648c90574511d1b5e7eaf4ab6f3ce28b6a520db19bb7ab8",
+    "state-0.json": "e52dfd52ba5b089ab7e887433a6a5d4fa175b2e46fbd6def20fe2e86cc0c2d0e",
+    "state-3.json": "208c2287859c99d27e37546e14fa66deba6bf34545523c9ac252d0fe74ffb0a8",
+    "tx-0.json": "bf5b1ec3b4cd2ed76975d1ec2d5dfa76bc291fd66bbf6b1ebaad72ac4f8fd149",
+    "tx-3.json": "e696262ead1589063b7e29a352683a3eaa42dfafcf0994610fcde734d2a24b84",
+    "verified.json": "4f8072292dcd3bc9ac10a4cbbbc83b48e12987bbe93944fd1224605aa2d19acf"
+  },
+  "priorUnchanged": 339,
+  "progressAfter": "1b0e32342d0f2e33c142ab4f886f72cf2be3384f42377e005b2da387c6e48c57",
+  "reportUnchanged": "5915817db9d5352d5b5ccddef0d58b2a715d0055f9fbb2b5e25e5985cf698b45",
+  "parentManifests": {
+    "../manifest.json": "a885cece2f89ce09225e9e040bfc0d0a8a28b78c0711402e347b34a4df013b05",
+    "../pending-manifest.json": "b41ffb74eb05cbac34389a9010d119af00465f69be59e99a01c89d991e557f12",
+    "../wallet-confirmation/manifest.json": "abc8101bda7ecea42182eb7c51c9395fafd195a4604dd47001de7faa670bdf5d"
+  }
+}

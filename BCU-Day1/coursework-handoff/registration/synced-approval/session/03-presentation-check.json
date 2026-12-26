@@ -1,0 +1,36 @@
+{
+  "timeMs": 1798220830667,
+  "remainingMs": 15889,
+  "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+  "wallet": {
+    "latest": "1",
+    "pending": "1",
+    "balance": "97986146368428238",
+    "gateHash": "0xb07ad05067f753ffece591c01a8baba36c20167c4c8fe2a289790096d0cc072b",
+    "tokenHash": "0xc316d4748507fb62e678f20b5a324a793fe2a2312f4b441b5dd929cff4c7b21d",
+    "trial": true,
+    "estimate": "1354392"
+  },
+  "blocks": [
+    {
+      "kind": "fixed",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    },
+    {
+      "kind": "before",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    },
+    {
+      "kind": "after",
+      "number": 12411147,
+      "hash": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822"
+    }
+  ],
+  "seal": "25279def4b5f5b4566096be26c3cd9167565b24a43e1921074d0b71926d614eb",
+  "head": "0xfad7bb13df69a0ff873237d46910288f0a3bafa9ea0ab2c6928f5240261d8822",
+  "account": "0xff91779312f2bd0a21c6878c0b5eff33ad2dd768",
+  "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+  "scope": "Permission to show the reviewed registration in the wallet only. No signature or receipt observed."
+}

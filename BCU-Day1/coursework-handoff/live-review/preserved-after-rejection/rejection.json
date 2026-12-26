@@ -1,0 +1,17 @@
+{
+  "scope": "Deployment preview only, not approval of issuance",
+  "reportedByUser": "Rejected in MetaMask",
+  "browser": "本人拒绝，本次已停止",
+  "walletResult": {
+    "timeMs": 1798201887222,
+    "status": "REJECTED",
+    "hash": null,
+    "receivedBeforeDeadline": false,
+    "verified": false
+  },
+  "observedResultUTC": "2026-12-25T12:31:27.222000+00:00",
+  "reviewExpiryUTC": "2026-12-25T12:30:10.155000+00:00",
+  "remainingMsAtHandoff": 11901,
+  "activeReviewDurationMs": 18098,
+  "inference": "A local rejection was observed. No receipt or transaction hash was returned. Check pending and confirmed nonce and predicted addresses separately before any new handoff."
+}

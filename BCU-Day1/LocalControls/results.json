@@ -1,0 +1,73 @@
+{
+  "scope": "OFFLINE_ONLY",
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "creationHash": "0xef0a4fce31c9f827b993488d9023cd858db60321a2d99fca1c92804d5166268a",
+  "intervals": [
+    {
+      "test": "ends at opening",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "test": "starts at closing",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "test": "one second overlap",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "test": "empty",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "test": "invalid",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "originalNotice": "SIMULATION_ONLY",
+  "substitutedNotice": "untrusted evidence",
+  "checks": [
+    {
+      "method": "deliver",
+      "secondsFromOpening": 17999,
+      "qty": 5,
+      "expected": "too early",
+      "actual": "too early"
+    },
+    {
+      "method": "deliver",
+      "secondsFromOpening": 18000,
+      "qty": 5,
+      "expected": "accepted",
+      "actual": "accepted"
+    },
+    {
+      "method": "deliver",
+      "secondsFromOpening": 86400,
+      "qty": 5,
+      "expected": "delivery closed",
+      "actual": "delivery closed"
+    },
+    {
+      "method": "book",
+      "secondsFromOpening": -1,
+      "qty": 24,
+      "expected": "window too short",
+      "actual": "window too short"
+    },
+    {
+      "method": "book",
+      "secondsFromOpening": -1,
+      "qty": 23,
+      "expected": "accepted",
+      "actual": "accepted"
+    }
+  ],
+  "transactions": 0,
+  "signatures": 0
+}

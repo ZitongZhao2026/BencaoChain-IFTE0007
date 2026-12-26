@@ -1,0 +1,25 @@
+{
+  "network": "Ethereum Sepolia (11155111)",
+  "contract": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "txHash": "0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4",
+  "etherscanUrl": "https://sepolia.etherscan.io/tx/0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4",
+  "blockNumber": 12411523,
+  "status": 1,
+  "gasUsed": "597738",
+  "beforeState": {
+    "blockNumber": 12411521,
+    "aliceBase101": "0",
+    "aliceReward102": "0",
+    "cumulativeIssued": "0",
+    "liveLimit": "75",
+    "requestUsed": false
+  },
+  "afterState": {
+    "blockNumber": 12411523,
+    "aliceBase101": "12",
+    "aliceReward102": "8",
+    "cumulativeIssued": "20",
+    "liveLimit": "75",
+    "requestUsed": true
+  }
+}

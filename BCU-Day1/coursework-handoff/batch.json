@@ -1,0 +1,12 @@
+{
+  "id": "G1-COURSE-DEMO", "purpose": "SEPARATE_SYNTHETIC_COURSE_DEMONSTRATION",
+  "network": "Sepolia", "chainId": 11155111, "synthetic": true,
+  "asOf": "2026-12-24T22:12:00Z",
+  "tradeEnd": "2027-01-04T12:00:00Z", "cancelEnd": "2027-01-05T12:00:00Z",
+  "bookEnd": "2027-01-06T00:00:00Z", "deliveryEnd": "2027-01-08T00:00:00Z",
+  "issueBefore": "2027-01-04T12:00:00Z",
+  "holders": ["alice","chen","david","bob"],
+  "awards": [[12,8],[12,14],[12,17],[0,0]], "ids": [101,102],
+  "buyerPence": 10000, "allowedIssue": "alice",
+  "unit": "One whole hour of G1 GPU service. Synthetic only. No rights in G1-03."
+}

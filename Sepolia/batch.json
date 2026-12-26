@@ -1,0 +1,12 @@
+{
+  "batch": "G1-03", "synthetic": true, "asset": "1 whole G1 GPU hour",
+  "preparedUTC": "2026-12-20T11:00:00Z", "unit": "GBP pence",
+  "holderOrder": ["alice","chen","david","bob"],
+  "awards": [[12,8],[12,14],[12,17],[0,0]],
+  "ids": [101,102], "buyerCash": 10000,
+  "tradeEnd": "2027-01-02T12:00:00Z",
+  "cancelEnd": "2027-01-03T12:00:00Z",
+  "bookEnd": "2027-01-04T00:00:00Z",
+  "deliveryEnd": "2027-01-06T00:00:00Z",
+  "issuanceCutoff": "2027-01-02T12:00:00Z"
+}

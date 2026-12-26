@@ -1,0 +1,279 @@
+{
+  "synthetic": true,
+  "realApprovals": 0,
+  "tests": 68,
+  "results": [
+    {
+      "name": "public preview only",
+      "outcome": "pass"
+    },
+    {
+      "name": "render, click, receipt, verification and handoff chronology",
+      "outcome": "pass"
+    },
+    {
+      "name": "independent v2 ABI digest",
+      "outcome": "pass"
+    },
+    {
+      "name": "domain binds name",
+      "outcome": "pass"
+    },
+    {
+      "name": "domain binds version",
+      "outcome": "pass"
+    },
+    {
+      "name": "domain binds chainId",
+      "outcome": "pass"
+    },
+    {
+      "name": "domain binds verifyingContract",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds intentDigest",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds reviewId",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds precheck",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds displayHash",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds session",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds action",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds startedAtMs",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds preparedAtMs",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds presentedAtMs",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds approvedAtMs",
+      "outcome": "pass"
+    },
+    {
+      "name": "message binds expiresAtMs",
+      "outcome": "pass"
+    },
+    {
+      "name": "duplicate finish",
+      "outcome": "closed"
+    },
+    {
+      "name": "failed mount",
+      "outcome": "not visible"
+    },
+    {
+      "name": "wrong view handle",
+      "outcome": "display invalid"
+    },
+    {
+      "name": "render overrun",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "render clock rollback",
+      "outcome": "clock rollback"
+    },
+    {
+      "name": "first pending 19",
+      "outcome": "RPC unavailable"
+    },
+    {
+      "name": "before presentation",
+      "outcome": "decision time"
+    },
+    {
+      "name": "future click",
+      "outcome": "decision time"
+    },
+    {
+      "name": "fractional time",
+      "outcome": "decision time"
+    },
+    {
+      "name": "unchecked",
+      "outcome": "decision origin"
+    },
+    {
+      "name": "prior view",
+      "outcome": "decision origin"
+    },
+    {
+      "name": "wrong HTML",
+      "outcome": "decision origin"
+    },
+    {
+      "name": "injected fee",
+      "outcome": "unexpected fields"
+    },
+    {
+      "name": "argument injection",
+      "outcome": "unexpected arguments"
+    },
+    {
+      "name": "finish without event",
+      "outcome": "missing capture"
+    },
+    {
+      "name": "duplicate capture",
+      "outcome": "closed"
+    },
+    {
+      "name": "same millisecond replay",
+      "outcome": "review mismatch"
+    },
+    {
+      "name": "29999ms",
+      "outcome": "one synthetic callback"
+    },
+    {
+      "name": "30000ms",
+      "outcome": "one synthetic callback"
+    },
+    {
+      "name": "30001ms",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "30263ms",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "substituted time inside interval",
+      "outcome": "decision time"
+    },
+    {
+      "name": "legacy schema",
+      "outcome": "unexpected fields"
+    },
+    {
+      "name": "altered intent",
+      "outcome": "review mismatch"
+    },
+    {
+      "name": "altered display",
+      "outcome": "review mismatch"
+    },
+    {
+      "name": "wrong actor",
+      "outcome": "fixture approval"
+    },
+    {
+      "name": "unverified click",
+      "outcome": "fixture approval"
+    },
+    {
+      "name": "lab signature input",
+      "outcome": "fixture approval"
+    },
+    {
+      "name": "withdrawn after click",
+      "outcome": "cancelled"
+    },
+    {
+      "name": "UTC rollback",
+      "outcome": "clock rollback"
+    },
+    {
+      "name": "mono rollback",
+      "outcome": "clock rollback"
+    },
+    {
+      "name": "one nanosecond over",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "verification latency",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "changed evidence",
+      "outcome": "evidence changed"
+    },
+    {
+      "name": "second pending 19",
+      "outcome": "RPC unavailable"
+    },
+    {
+      "name": "all switch block",
+      "outcome": "state changed"
+    },
+    {
+      "name": "partial conflict",
+      "outcome": "provider conflict"
+    },
+    {
+      "name": "missing state",
+      "outcome": "response count"
+    },
+    {
+      "name": "withdraw during round two",
+      "outcome": "fixture approval"
+    },
+    {
+      "name": "lost view in round two",
+      "outcome": "display invalid"
+    },
+    {
+      "name": "lost view after reserve",
+      "outcome": "display invalid"
+    },
+    {
+      "name": "lost view after reserve retry",
+      "outcome": "already attempted or uncertain"
+    },
+    {
+      "name": "commit latency",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "commit latency retry",
+      "outcome": "already attempted or uncertain"
+    },
+    {
+      "name": "callback latency",
+      "outcome": "30000ms window exceeded"
+    },
+    {
+      "name": "callback latency retry",
+      "outcome": "already attempted or uncertain"
+    },
+    {
+      "name": "uncertain outcome",
+      "outcome": "unknown"
+    },
+    {
+      "name": "uncertain outcome retry",
+      "outcome": "already attempted or uncertain"
+    },
+    {
+      "name": "durable revocation",
+      "outcome": "revoked"
+    },
+    {
+      "name": "concurrent sessions",
+      "outcome": "pass"
+    }
+  ]
+}

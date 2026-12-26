@@ -1,0 +1,31 @@
+{
+  "ids": [
+    "2026-12-19T21-29-56-333Z",
+    "2026-12-19T21-33-52-422Z"
+  ],
+  "manifests": [
+    "3a02660cfc1e0b364fbafe7a9a247642a46df8ee01c42dd06c5ce2c08c97fb7e",
+    "bc707ce16c3503fa61cba0215162d1ca0f15dd88f3d28baba4f637663b89163b"
+  ],
+  "matchingFiles": [
+    "batch.json",
+    "M-17.json",
+    "inspection.json",
+    "denial.json",
+    "proposal.json",
+    "preflight.json",
+    "vm-trace.json",
+    "reconciliation.json",
+    "controls.json",
+    "matrix.md"
+  ],
+  "matchingMockContentExceptSession": true,
+  "verifiedToolRecordsPerRun": 10,
+  "vmReturnsIdentical": true,
+  "matchedPhaseOneStates": 8,
+  "noBroadcast": true,
+  "receipt": null,
+  "priorFilesVerifiedExcludingProgress": 184,
+  "wordSHA256": "5915817db9d5352d5b5ccddef0d58b2a715d0055f9fbb2b5e25e5985cf698b45"
+}
+

@@ -1,0 +1,98 @@
+{
+  "mode": "UNSIGNED_REVIEW_ONLY",
+  "executionAuthorized": false,
+  "caseSelected": true,
+  "approval": null,
+  "approvedAt": null,
+  "signature": null,
+  "transactionHash": null,
+  "feeAuthorization": null,
+  "batch": "G1-03",
+  "chainId": 11155111,
+  "block": 12398900,
+  "blockHash": "0xf600b71fd17a145a98fafc8707d7c307a26c4631306bfd84049df529b9fa93d5",
+  "blockUTC": "2026-12-23T22:02:12.000Z",
+  "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "contract": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "alice": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+  "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+  "method": "issue(address,uint256,uint256,bytes32,bytes32,bytes32,uint256,uint256)",
+  "selector": "0x050d1278",
+  "args": [
+    "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+    12,
+    8,
+    "0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff",
+    "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+    "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+    1,
+    1798891200
+  ],
+  "callDigest": "0xf7bec411bec6113fc6e77197a4d4bca7b7ff56f54171edb6468458cf1835528d",
+  "request": "0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff",
+  "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+  "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+  "version": 1,
+  "expires": "2027-01-04T00:00:00Z",
+  "issueBefore": "2027-01-02T12:00:00Z",
+  "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+  "proofRegistrationTransaction": "0x2961e48bfbfafc8331e5c444c00b10dff61849038420aa3d8546bba377b09600",
+  "calldata": "0x050d1278000000000000000000000000d000291f6b839c51d9581cdb277e602d240fccf3000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000080475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ffecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a6780000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000006b38e6c0",
+  "valueWei": "0",
+  "coverage": {
+    "qualified": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "reserve": 25,
+    "available": 75,
+    "funded": 75,
+    "limit": 75
+  },
+  "sourceEvidence": [
+    {
+      "path": "batch.json",
+      "sha256": "d434528f2bf589f755beefc17eebb49b04bf52500b2cadec3ba3ca1da5b885c6"
+    },
+    {
+      "path": "backing.json",
+      "sha256": "3ed41389132ef73bb0b36c8a7a5fdcde659458feb38b2f14843deaadda9db937"
+    },
+    {
+      "path": "../inputs/M-17.json",
+      "sha256": "4891f7bef72b23b4f4d1377645762ba88ef2a463cb4440629923d95322fbe7ec"
+    },
+    {
+      "path": "verified-roles/2026-12-20/roles.json",
+      "sha256": "6aa529798a12f8c4b37a8eb6da375a92e16b047ce6d3f54ec681c44a1c0332e0"
+    },
+    {
+      "path": "verifier-receipt-2961e48b/verified.json",
+      "sha256": "3962dcff8ad8fde3b966b715d34a58a0e8d04d01c733b25234e8aa38b88ab8f9"
+    },
+    {
+      "path": "deploy-20261220-2340/receipt-a5465443/verified.json",
+      "sha256": "4f8072292dcd3bc9ac10a4cbbbc83b48e12987bbe93944fd1224605aa2d19acf"
+    },
+    {
+      "path": "phase6-readonly-20261222T1926Z/intent.json",
+      "sha256": "5898700e091e887314b4279def30b420b2adc9419905b6a3e0baa5b60f9eac98"
+    }
+  ],
+  "allocation": {
+    "base101": 12,
+    "reward102": 8
+  },
+  "previousRequest": "Wallet preview rejected. Retain local guard.",
+  "expectedOnlyIfIssued": {
+    "alice101": 12,
+    "alice102": 8,
+    "cumulative": 20,
+    "remaining": 55,
+    "requestUsed": true,
+    "claimed": true
+  },
+  "sendAllowed": false
+}

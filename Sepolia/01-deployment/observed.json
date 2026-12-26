@@ -1,0 +1,7 @@
+{
+ "source":"Original Chrome deployment page http://127.0.0.1:18768/ after user reported clicking Confirm in MetaMask",
+ "pageStatus":"钱包返回交易哈希",
+ "hash":"0xa5465443b7d44cf4d2ab9038235fb317270bc08687a24926a6821cd998c7207c",
+ "batch":"G1-03","chainId":11155111,"nonce":8,"stage":"deploy",
+ "scope":"Existing transaction only. No independent approval timestamp inferred. No evidence registration or issuance requested."
+}

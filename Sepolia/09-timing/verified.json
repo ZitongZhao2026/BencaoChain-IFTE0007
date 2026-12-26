@@ -1,0 +1,1244 @@
+{
+  "purpose": "Independent public RPC timing only. No approvals or transactions.",
+  "hold": {
+    "request": "0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff",
+    "callDigest": "0xf7bec411bec6113fc6e77197a4d4bca7b7ff56f54171edb6468458cf1835528d",
+    "status": "HELD_AFTER_CANCELLATION",
+    "executionAuthorized": false
+  },
+  "cases": [
+    {
+      "folder": "trial-20261224T095208869628Z",
+      "pauseSec": 5,
+      "gapMs": 105,
+      "rounds": [],
+      "pass": false,
+      "stop": "connectivity"
+    },
+    {
+      "folder": "trial-20261224T095214051777Z",
+      "pauseSec": 5,
+      "gapMs": 105,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:52:26.004+00:00",
+          "elapsedMs": 2358.13,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 514.171,
+              "height": 12402213,
+              "hash": "0x7d2b2c9497a5102ad5a4ab219f2a7b0a2940d0d97679d34f7bfcec4c0aa813f4",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 7,
+              "elapsedMs": 483.101,
+              "failure": "RPC {'code': -32001, 'message': 'block not found: 0xbd3e25'}"
+            },
+            "tenderly": {
+              "count": 25,
+              "elapsedMs": 2357.487,
+              "failure": "HTTP 429"
+            }
+          },
+          "unanimous": false
+        }
+      ],
+      "pass": false,
+      "stop": "{'nodies': \"RPC {'code': -32001, 'message': 'block not found: 0xbd3e25'}\", 'tenderly': 'HTTP 429'}"
+    },
+    {
+      "folder": "trial-20261224T095305030525Z",
+      "pauseSec": 5,
+      "gapMs": 133,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:53:16.000+00:00",
+          "elapsedMs": 11149.166,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 411.077,
+              "height": 12402217,
+              "hash": "0xd12d24c0aa5159d5c61e2efbc5d706dbdd06c8506fc1661af5114c686c675276",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 13,
+              "elapsedMs": 855.441,
+              "failure": "RPC {'code': -32001, 'message': 'block not found: 0xbd3e29'}"
+            },
+            "tenderly": {
+              "count": 85,
+              "elapsedMs": 11148.687,
+              "failure": "HTTP 429"
+            }
+          },
+          "unanimous": false
+        }
+      ],
+      "pass": false,
+      "stop": "{'nodies': \"RPC {'code': -32001, 'message': 'block not found: 0xbd3e29'}\", 'tenderly': 'HTTP 429'}"
+    },
+    {
+      "folder": "trial-20261224T095406920481Z",
+      "pauseSec": 5,
+      "gapMs": 149,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:54:18.505+00:00",
+          "elapsedMs": 12891.14,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 345.938,
+              "height": 12402221,
+              "hash": "0xb488d7251f871c8b5b5ed60f6e2dc6cc5dad9c805ac776f92ab1415a4aa1d7c7",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5314.731,
+              "height": 12402221,
+              "hash": "0xb488d7251f871c8b5b5ed60f6e2dc6cc5dad9c805ac776f92ab1415a4aa1d7c7",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12890.582,
+              "height": 12402221,
+              "hash": "0xb488d7251f871c8b5b5ed60f6e2dc6cc5dad9c805ac776f92ab1415a4aa1d7c7",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        },
+        {
+          "label": "second",
+          "start": "2026-12-24T09:54:36.400+00:00",
+          "elapsedMs": 12849.105,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 488.432,
+              "height": 12402222,
+              "hash": "0xf4fdf94763ed1a85bdd29426086de163eb4df5e716924f8b0d48b3fdd0c01abc",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5516.613,
+              "height": 12402222,
+              "hash": "0xf4fdf94763ed1a85bdd29426086de163eb4df5e716924f8b0d48b3fdd0c01abc",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12848.377,
+              "height": 12402222,
+              "hash": "0xf4fdf94763ed1a85bdd29426086de163eb4df5e716924f8b0d48b3fdd0c01abc",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        }
+      ],
+      "pass": false,
+      "pauseMs": 5003.892,
+      "totalMs": 30874.526,
+      "marginMs": -874.526,
+      "firstBasis": {
+        "hash": "0xb488d7251f871c8b5b5ed60f6e2dc6cc5dad9c805ac776f92ab1415a4aa1d7c7",
+        "number": 12402221,
+        "utc": "2026-12-24T09:54:12.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "secondBasis": {
+        "hash": "0xf4fdf94763ed1a85bdd29426086de163eb4df5e716924f8b0d48b3fdd0c01abc",
+        "number": 12402222,
+        "utc": "2026-12-24T09:54:24.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "sameAnchor": false,
+      "readAndCheckMs": 25870.634,
+      "timeOnlyReviewBudgetMs": 4129.366,
+      "inside30s": false,
+      "endCheckMs": 130.297,
+      "coreElapsedMs": 30744.229,
+      "endHeights": {
+        "publicnode": 12402223,
+        "nodies": 12402223,
+        "tenderly": 12402223
+      },
+      "stillLatest": false,
+      "unchanged": false,
+      "stop": "window"
+    },
+    {
+      "folder": "trial-20261224T095506989920Z",
+      "pauseSec": 5,
+      "gapMs": 143,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:55:18.505+00:00",
+          "elapsedMs": 12604.258,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 517.505,
+              "height": 12402225,
+              "hash": "0xeb77511eef1be7714c21245c173caac403103b65dce2bae18f65e274799b1758",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5605.807,
+              "height": 12402225,
+              "hash": "0xeb77511eef1be7714c21245c173caac403103b65dce2bae18f65e274799b1758",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12603.335,
+              "height": 12402225,
+              "hash": "0xeb77511eef1be7714c21245c173caac403103b65dce2bae18f65e274799b1758",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        },
+        {
+          "label": "second",
+          "start": "2026-12-24T09:55:36.119+00:00",
+          "elapsedMs": 12649.089,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 470.797,
+              "height": 12402226,
+              "hash": "0x2e98220ba17dd81ce7e092b3b503dcb7e7d2060d8dbcf9093c825a5d172f0305",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5162.13,
+              "height": 12402226,
+              "hash": "0x2e98220ba17dd81ce7e092b3b503dcb7e7d2060d8dbcf9093c825a5d172f0305",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12648.259,
+              "height": 12402226,
+              "hash": "0x2e98220ba17dd81ce7e092b3b503dcb7e7d2060d8dbcf9093c825a5d172f0305",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        }
+      ],
+      "pass": false,
+      "pauseMs": 5009.359,
+      "totalMs": 30398.462,
+      "marginMs": -398.462,
+      "firstBasis": {
+        "hash": "0xeb77511eef1be7714c21245c173caac403103b65dce2bae18f65e274799b1758",
+        "number": 12402225,
+        "utc": "2026-12-24T09:55:12.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "secondBasis": {
+        "hash": "0x2e98220ba17dd81ce7e092b3b503dcb7e7d2060d8dbcf9093c825a5d172f0305",
+        "number": 12402226,
+        "utc": "2026-12-24T09:55:24.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "sameAnchor": false,
+      "readAndCheckMs": 25389.103,
+      "timeOnlyReviewBudgetMs": 4610.897,
+      "inside30s": false,
+      "endCheckMs": 135.651,
+      "coreElapsedMs": 30262.811,
+      "endHeights": {
+        "publicnode": 12402227,
+        "nodies": 12402227,
+        "tenderly": 12402227
+      },
+      "stillLatest": false,
+      "unchanged": false,
+      "stop": "window"
+    },
+    {
+      "folder": "trial-20261224T095555681146Z",
+      "pauseSec": 10,
+      "gapMs": 143,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:56:06.507+00:00",
+          "elapsedMs": 5182.792,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 486.089,
+              "height": 12402229,
+              "hash": "0x31fb4931899d508155c89f62dfa78366a507ff3e7c0e1289a3ee73c14538e073",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5182.601,
+              "height": 12402229,
+              "hash": "0x31fb4931899d508155c89f62dfa78366a507ff3e7c0e1289a3ee73c14538e073",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 18,
+              "elapsedMs": 2159.076,
+              "failure": "HTTP 429"
+            }
+          },
+          "unanimous": false
+        }
+      ],
+      "pass": false,
+      "stop": "{'tenderly': 'HTTP 429'}"
+    },
+    {
+      "folder": "trial-20261224T095710863545Z",
+      "pauseSec": 10,
+      "gapMs": 145,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:57:18.510+00:00",
+          "elapsedMs": 12502.143,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 476.284,
+              "height": 12402234,
+              "hash": "0x7488663888b000061736322227af3a7815dd16331ea5558a2165eccffeff3e47",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5516.522,
+              "height": 12402234,
+              "hash": "0x7488663888b000061736322227af3a7815dd16331ea5558a2165eccffeff3e47",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12501.735,
+              "height": 12402234,
+              "hash": "0x7488663888b000061736322227af3a7815dd16331ea5558a2165eccffeff3e47",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        },
+        {
+          "label": "second",
+          "start": "2026-12-24T09:57:41.022+00:00",
+          "elapsedMs": 12602.426,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 438.908,
+              "height": 12402236,
+              "hash": "0xd498a3a6bac00c5d53fb6e35396b534918fa81fdd409498b9814d0e231586e28",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5253.589,
+              "height": 12402236,
+              "hash": "0xd498a3a6bac00c5d53fb6e35396b534918fa81fdd409498b9814d0e231586e28",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12601.643,
+              "height": 12402236,
+              "hash": "0xd498a3a6bac00c5d53fb6e35396b534918fa81fdd409498b9814d0e231586e28",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        }
+      ],
+      "pass": false,
+      "pauseMs": 10010.13,
+      "totalMs": 35243.323,
+      "marginMs": -5243.323,
+      "firstBasis": {
+        "hash": "0x7488663888b000061736322227af3a7815dd16331ea5558a2165eccffeff3e47",
+        "number": 12402234,
+        "utc": "2026-12-24T09:57:12.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "secondBasis": {
+        "hash": "0xd498a3a6bac00c5d53fb6e35396b534918fa81fdd409498b9814d0e231586e28",
+        "number": 12402236,
+        "utc": "2026-12-24T09:57:36.000Z",
+        "state": {
+          "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+          "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+          "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+          "schedule": "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+          "tradeEnd": 1798891200,
+          "cancelEnd": 1798977600,
+          "bookEnd": 1799020800,
+          "deliveryEnd": 1799193600,
+          "validUntil": 1799020800,
+          "proof": "0x071dbeffc202e42ff57aa177b3e936c1f13a3af1f0a443930ed96fb03b11a678",
+          "liveLimit": 75,
+          "paused": false,
+          "cumulative": 0,
+          "escrow": 30000,
+          "burned": 0,
+          "nextLot": 0,
+          "nextBooking": 0,
+          "BASE": 101,
+          "REWARD": 102,
+          "requestUsed": false,
+          "alice.eligible": true,
+          "alice.award": [
+            12,
+            8,
+            false
+          ],
+          "alice.cash": 0,
+          "alice.balanceOf.101": 0,
+          "alice.locked.101": 0,
+          "alice.balanceOf.102": 0,
+          "alice.locked.102": 0,
+          "A.capacity": 25,
+          "A.bonds": 5000,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.pendingRelease": 0,
+          "chen.eligible": true,
+          "chen.award": [
+            12,
+            14,
+            false
+          ],
+          "chen.cash": 0,
+          "chen.balanceOf.101": 0,
+          "chen.locked.101": 0,
+          "chen.balanceOf.102": 0,
+          "chen.locked.102": 0,
+          "B.capacity": 25,
+          "B.bonds": 5000,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.pendingRelease": 0,
+          "david.eligible": true,
+          "david.award": [
+            12,
+            17,
+            false
+          ],
+          "david.cash": 0,
+          "david.balanceOf.101": 0,
+          "david.locked.101": 0,
+          "david.balanceOf.102": 0,
+          "david.locked.102": 0,
+          "C.capacity": 25,
+          "C.bonds": 5000,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.pendingRelease": 0,
+          "bob.eligible": true,
+          "bob.award": [
+            0,
+            0,
+            false
+          ],
+          "bob.cash": 10000,
+          "bob.balanceOf.101": 0,
+          "bob.locked.101": 0,
+          "bob.balanceOf.102": 0,
+          "bob.locked.102": 0,
+          "D.capacity": 25,
+          "D.bonds": 5000,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.pendingRelease": 0
+        },
+        "nonce": 9,
+        "estimate": 614225,
+        "pendingNonce": 9,
+        "simulations": [
+          "pass",
+          "pass",
+          "pass"
+        ]
+      },
+      "sameAnchor": false,
+      "readAndCheckMs": 25233.193,
+      "timeOnlyReviewBudgetMs": 4766.807,
+      "inside30s": false,
+      "endCheckMs": 128.542,
+      "coreElapsedMs": 35114.781,
+      "endHeights": {
+        "publicnode": 12402237,
+        "nodies": 12402237,
+        "tenderly": 12402237
+      },
+      "stillLatest": false,
+      "unchanged": false,
+      "stop": "window"
+    },
+    {
+      "folder": "trial-20261224T095842905388Z",
+      "pauseSec": 5,
+      "gapMs": 140,
+      "rounds": [
+        {
+          "label": "first",
+          "start": "2026-12-24T09:58:54.500+00:00",
+          "elapsedMs": 12104.603,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 501.18,
+              "height": 12402242,
+              "hash": "0x071d3e2a00af36f1832e0e8726bd91b9ce7791977081fd0ec985e1b8d343cf97",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5466.132,
+              "height": 12402242,
+              "hash": "0x071d3e2a00af36f1832e0e8726bd91b9ce7791977081fd0ec985e1b8d343cf97",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 88,
+              "elapsedMs": 12104.401,
+              "height": 12402242,
+              "hash": "0x071d3e2a00af36f1832e0e8726bd91b9ce7791977081fd0ec985e1b8d343cf97",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            }
+          },
+          "unanimous": true
+        },
+        {
+          "label": "second",
+          "start": "2026-12-24T09:59:11.615+00:00",
+          "elapsedMs": 10226.181,
+          "nodes": {
+            "publicnode": {
+              "count": 88,
+              "elapsedMs": 439.88,
+              "height": 12402243,
+              "hash": "0x293427d3277db4f3a7b042c2da37282df235665cfff688180a1a09ab722924ae",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "nodies": {
+              "count": 88,
+              "elapsedMs": 5126.945,
+              "height": 12402243,
+              "hash": "0x293427d3277db4f3a7b042c2da37282df235665cfff688180a1a09ab722924ae",
+              "views": 71,
+              "nonce": 9,
+              "estimate": 614225,
+              "simulations": [
+                "pass",
+                "pass",
+                "pass"
+              ]
+            },
+            "tenderly": {
+              "count": 75,
+              "elapsedMs": 10225.962,
+              "failure": "HTTP 429"
+            }
+          },
+          "unanimous": false
+        }
+      ],
+      "pass": false,
+      "stop": "{'tenderly': 'HTTP 429'}"
+    }
+  ]
+}

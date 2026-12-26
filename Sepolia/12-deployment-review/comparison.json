@@ -1,0 +1,52 @@
+{
+  "mode": "DEPLOY_ONLY_NCT_MANUAL_CONFIRMATION",
+  "walletConfirmed": false,
+  "stage": "deploy",
+  "registrationAuthorized": false,
+  "issuanceAuthorized": false,
+  "callDigest": "0x37d41cd9176f7ad55fcb6a4835c98424ba1caf228cbc496e8d71bf3121628039",
+  "quotesWei": [
+    24,
+    25
+  ],
+  "chainId": 11155111,
+  "block": 12379366,
+  "time": "2026-12-20T23:41:00.000Z",
+  "nonce": 8,
+  "from": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "targetIfDirectCreate": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "to": null,
+  "valueWei": "0",
+  "constructor": [
+    "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+    [
+      "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+      "0x3BB0218cEfC019411fF4a794ba631AEe849E872b",
+      "0x12D2c18B32CA3280fe81A912FC8197281828c31f",
+      "0x51eB393d83A197b488A286D8b0E71C2d73dc046f"
+    ],
+    "0xecc966ff1e09266118d164b6f2f5c64aae4198808f6a8672ca9952e2c45fb2bf",
+    [
+      1798891200,
+      1798977600,
+      1799020800,
+      1799193600
+    ],
+    10000
+  ],
+  "dataHash": "0xda074b7cfa9ae5f71ec63447cb6512bbeb5b081f8ea19ed68d2771e8ef7901df",
+  "dataBytes": 14244,
+  "runtimeHash": "0xbd1fc26b0b81a43ff2b1186ded0a85aeca2a75f32556246e20d9f97117390988",
+  "gas": 20560675,
+  "limit": 24672810,
+  "baseWei": 22,
+  "tipWei": 2,
+  "quotedWei": 24,
+  "estimatedETH": "0.0000000004934562",
+  "atLimitAndQuoteETH": "0.00000000059214744",
+  "illustrativeCapWei": 46,
+  "atIllustrativeCapETH": "0.00000000113494926",
+  "balance": "1.688625006615826247",
+  "cutoff": "2027-01-02T12:00:00Z"
+}

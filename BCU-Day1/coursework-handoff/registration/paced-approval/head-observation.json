@@ -1,0 +1,41 @@
+{
+  "scope": "G1-COURSE-DEMO registration, initial header check only",
+  "decisionUTC": "2026-12-25T17:38:17.870Z",
+  "stoppedUTC": "2026-12-25T17:38:19.012Z",
+  "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+  "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+  "seal": "dee1ce2550901468d0b903e429faad881eaaeca4af7bba6c1f47765b2c2d70a6",
+  "headers": [
+    {
+      "provider": "publicnode",
+      "number": 12411103,
+      "hash": "0xbf9cf773dcb8af6359748e04927d6ae1ed2f0c1fffbe1b9d0c5b30c0191a3bed",
+      "parent": "0x20415077a83f550d2d8cc1be983f100c12dd3fd19e6f596c566e11c57e2221ae",
+      "blockUTC": "2026-12-25T17:38:12.000Z",
+      "receivedUTC": "2026-12-25T17:38:18.878Z"
+    },
+    {
+      "provider": "nodies",
+      "number": 12411101,
+      "hash": "0x15f0218c34f962c4ea1689b9d6abf77a283a27280999c4b7b87b8299826972e3",
+      "parent": "0x0fe52fc8c6d49c82f7eb702b9180fc6b89bcc3539bd00a5f1aef9332559ac843",
+      "blockUTC": "2026-12-25T17:37:48.000Z",
+      "receivedUTC": "2026-12-25T17:38:19.002Z"
+    },
+    {
+      "provider": "tenderly",
+      "number": 12411103,
+      "hash": "0xbf9cf773dcb8af6359748e04927d6ae1ed2f0c1fffbe1b9d0c5b30c0191a3bed",
+      "parent": "0x20415077a83f550d2d8cc1be983f100c12dd3fd19e6f596c566e11c57e2221ae",
+      "blockUTC": "2026-12-25T17:38:12.000Z",
+      "receivedUTC": "2026-12-25T17:38:18.902Z"
+    }
+  ],
+  "gap": 2,
+  "maximumGap": 1,
+  "completedRounds": 0,
+  "presented": false,
+  "submittedByPage": false,
+  "approvalReusable": false,
+  "interpretation": "Nodies reported a height two below the matching heads. No history, state or wallet comparison was attempted. The cause of the height difference is unknown."
+}

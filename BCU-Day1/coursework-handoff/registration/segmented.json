@@ -1,0 +1,42 @@
+{
+  "status": "HISTORICAL_SNAPSHOT_ONLY",
+  "common": {
+    "block": 12409890,
+    "hash": "0x08c15d4d1f196b9a364b3aa237db5ed6efc339392b2a3555f3e4392d8a248005",
+    "estimate": 1354392,
+    "minimumWithMargin": 1625271,
+    "verifierWei": "97986146368428238"
+  },
+  "obs": {
+    "publicnode": {
+      "responses": 52,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "intervals": 3,
+      "events": 0,
+      "closed": true
+    },
+    "nodies": {
+      "responses": 52,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "intervals": 3,
+      "events": 0,
+      "closed": true
+    },
+    "tenderly": {
+      "responses": 52,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "intervals": 3,
+      "events": 0,
+      "closed": true
+    }
+  },
+  "from": 12409794,
+  "through": 12409890,
+  "fixedContractPriceLimitWei": "2000000000",
+  "proposedVerifierPriceLimitWei": "1500000000",
+  "walletRelease": false,
+  "submitted": false
+}

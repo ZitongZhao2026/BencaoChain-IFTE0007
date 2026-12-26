@@ -1,0 +1,19 @@
+{
+  "recordedUTC": "2026-12-20T23:44:44.447366+00:00",
+  "scope": "Sepolia Lifecycle CREATE only. User must confirm in MetaMask. No proof registration or issuance.",
+  "origin": "http://127.0.0.1:18768/",
+  "source": "Chrome deployment page after one button press and preflight",
+  "display": [
+    "等待本人确认",
+    "请在 MetaMask 中核对",
+    "NCT · Sepolia · 部署合约 · 转入 0 ETH。请勿重复发起。"
+  ],
+  "requestsOpened": 1,
+  "method": "eth_sendTransaction",
+  "nonce": 8,
+  "dataHash": "0xda074b7cfa9ae5f71ec63447cb6512bbeb5b081f8ea19ed68d2771e8ef7901df",
+  "callDigest": "0x37d41cd9176f7ad55fcb6a4835c98424ba1caf228cbc496e8d71bf3121628039",
+  "walletFeeObserved": false,
+  "txHashObserved": false,
+  "receiptObserved": false
+}

@@ -1,0 +1,371 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=2.2cm,headheight=15pt,headsep=14pt,footskip=28pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,booktabs,graphicx,amsmath,xcolor,fancyvrb,fancyhdr}
+\definecolor{ink}{HTML}{122F40}
+\definecolor{sea}{HTML}{006960}
+\definecolor{tint}{HTML}{EAF3F2}
+\definecolor{line}{HTML}{A1B9BD}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={BencaoChain: Tokenising AI Computing Rights for Public Research},pdfauthor={IFTE0007 Individual Coursework}]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.4pt}
+\renewcommand{\arraystretch}{1.22}
+\renewcommand{\headrulewidth}{0.35pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{BENCAOCHAIN}\quad / \quad IFTE0007}
+\fancyhead[R]{\sffamily\small\color{ink}\nouppercase{\leftmark}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}UCL \quad / \quad Decentralised Finance and Blockchain \quad / \quad 2026--27}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\newcommand{\bodyfont}{\fontsize{10.5pt}{14.05pt}\selectfont}
+\newcommand{\heading}[2]{\par\noindent{\sffamily\bfseries\fontsize{16}{18.5}\selectfont\color{sea}#1\quad\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\pg}[1]{\clearpage\markboth{#1}{#1}\bodyfont}
+\newcommand{\capline}[2]{{\small\sffamily\color{ink}\textbf{#1}\quad#2\par}}
+\newcommand{\refitem}[3]{\par\hangindent=2em\makebox[2em][l]{[#1]}\href{#2}{#3}}
+\newcommand{\tx}[1]{\href{https://sepolia.etherscan.io/tx/#1}{\texttt{#1}}}
+\newcommand{\contract}{0x4600FA8b5ED2FfcFE04D976972242af8Db4431da}
+\newcommand{\evdir}{Sepolia/13-approved-issuance}
+\newcommand{\role}[2]{\colorbox{tint}{\parbox[c][1.29cm][c]{.293\linewidth}{\centering\sffamily\small\textbf{\color{sea}#1}\\[-1pt]#2}}}
+\newcommand{\flow}[1]{\par\centering{\small\sffamily\color{sea}#1\par}}
+\newcommand{\band}[1]{\par\colorbox{ink}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\sffamily\small\bfseries\color{white}#1}}\par}
+\raggedbottom\emergencystretch=1.8em
+\begin{document}
+\color{ink}\bodyfont
+\thispagestyle{empty}
+{\sffamily\bfseries\color{sea}UCL\hfill IFTE0007 \quad / \quad 2026--27}\par
+{\color{sea}\rule{\linewidth}{1.2pt}}
+\vspace{26mm}
+
+{\sffamily\bfseries\fontsize{38}{42}\selectfont BencaoChain:\par}
+{\sffamily\fontsize{26}{31}\selectfont Tokenising AI Computing Rights\\for Public Research\par}
+\vspace{14mm}
+
+\sub{Module}
+IFTE0007 Decentralised Finance and Blockchain (2026/27)
+\sub{Assessment}
+Assessment 2 --- Individual Coursework (Asset Tokenisation with an AI Agent)
+\sub{Submission Date}
+25 December 2026
+\vfill
+\IfFileExists{repository.tex}{\input{repository.tex}}{
+\sub{Source Code, Walkthrough Video \& Final ZIP Archive}
+\texttt{BencaoChain-Implementation-Final.zip}\quad / \quad \texttt{README.md} and \texttt{Walkthrough.mp4}}
+\sub{Sepolia Smart Contract}
+{\small\url{https://sepolia.etherscan.io/address/0x4600FA8b5ED2FfcFE04D976972242af8Db4431da}}
+\vspace{8mm}
+
+{\color{sea}\rule{\linewidth}{1.2pt}}
+{\sffamily\small Ethereum Sepolia \quad / \quad 11155111\hfill G1-03 \quad / \quad 75 of 75 BCU issued}
+
+\pg{Research problem and institutional design}
+\heading{01}{Executive Summary and Introduction}
+In a publicly funded programme modelling responses to traditional Chinese medicines, two independent projects face opposite constraints. One team awaits data while its computing allowance expires. Another has data but must pay an outside supplier. Both costs fall on the same research budget.
+
+BencaoChain lets teams sell unused rights before booking. One Bencao Compute Unit (BCU) entitles the holder to request one whole hour on a graphics processing unit (GPU) of specification G1.\footnote{A GPU runs calculations in parallel. Specifying the machine makes hours comparable across centres.} The centre keeps its equipment. The buyer books separately. No reservation, data or research outcome is traded.
+
+A public test on Ethereum Sepolia issued 75 units to three teams. In a separate local experiment, a team bought five transferable units for £27.50 and used them to request five hours. A simulated delivery released £20 to the provider. All research, custody, metering and sterling records were synthetic.
+
+\heading{02}{Institutional Design, Token Rights, and Case Comparison}
+\sub{Institutional Roles and Off-Chain Dependencies}
+The proposed National Compute Trust (NCT) issues grants and owes service on timely claims. A service agreement would bind providers and holders. A registrar would link approved addresses to legal claimants. A custody agreement would govern payments and access to a defaulting centre's deposit.
+
+\begingroup\setlength{\parskip}{3pt}\setlength{\fboxsep}{5pt}
+\band{Off-chain obligations and sources of evidence}
+\role{Centres A--D}{Capacity, maintenance\\and service records}\hfill
+\role{Custodian and registrar}{£300 held, £200 deposits\\and holder identities}\hfill
+\role{Independent verifier}{Check backing, dates\\and meter readings}
+\flow{Dated inputs $\downarrow$ \qquad Verifier registers evidence and confirms delivery $\downarrow$}
+\role{AI agent}{Review evidence and\\propose an award}\hfill
+\role{NCT officer}{Check the exact proposal\\and sign the issue}\hfill
+\role{Research teams}{Offer, accept, book\\and receive service}
+\flow{Unsigned proposal $\rightarrow$ human decision $\downarrow$ \qquad Holder instructions $\downarrow$}
+\band{On-chain rules\quad / \quad Lifecycle contract on Sepolia}
+\role{Issue}{Check backing and\\award Base or Reward}\hfill
+\role{Settle a sale}{Exchange Reward and\\modelled buyer cash}\hfill
+\role{Exercise}{Lock units, remove used\\units and credit provider}
+\endgroup
+\capline{Figure 1}{Authority and settlement. The local experiment exercises all three functions. The public evidence ends at issue.}
+
+\pg{Institutional comparison and valuation}
+\sub{Comparison with HSBC Orion (2024) and Design Trade-offs}
+HSBC linked fractional gold holdings on Orion to bullion in custody [1]. BencaoChain similarly reconciles claims against backing. Unlike stored gold, a service hour expires. Trading therefore closes before booking, allowing buyers time to exercise claims.
+
+An audited central register could settle trades more cheaply if everyone trusted one administrator. A shared ledger lets independent institutions verify supply and claim order at the cost of public exposure, delays and fees. Both need external checks against double pledging.
+
+HSBC and Quantinuum also explored interoperability and protection against quantum attacks [1]. Short batches leave reused issuer keys exposed to future forgery. NIST signature standards FIPS 204 and 205 [11] are candidates for future review. No such protection is implemented.
+
+\heading{03}{Economic Model, Market Design, and Commercial Scaling Roadmap}
+\sub{Prototype Supply Cap and Secondary Pricing}
+Of a £400 public budget, £100 reserves capacity and £300 goes into escrow.\footnote{Escrow is money held separately until agreed payment conditions are met. A performance bond is the provider's own deposit against default.} Four centres offer 25 hours each and post £50 each. Let $h_i$ denote reported hours, $b_i$ the centre's bond in pounds and $E$ the initial escrow in pounds. The verifier registers a single snapshot. The contract counts whole hours backed by £2 of bond and £4 of escrow per hour.
+\[
+ q_i=\min(h_i,\lfloor b_i/2\rfloor),\qquad
+ L=\min\{75,\ \textstyle\sum_i q_i-\max_i q_i,\ \lfloor E/4\rfloor\}=75.
+\]
+Removing the largest contribution leaves enough capacity after any one failure, provided work can move between equivalent machines. Consuming units never restores the cumulative allowance.
+
+At £5 per hour the service budget would buy 60 hours. Negotiating £4 adds 15. Each team receives 12 protected Base units free of charge. A panel divides 24 Reward units by contribution scores of $1:3:4$, including useful negative findings, then shares the 15 extra hours equally. This gives 8, 14 and 17 Reward units. Market prices cannot influence grant scores.
+
+Suppose a timely booking has probability 0.90. Conditional on booking, delivery saves £8 with probability 0.90 and failure recovers £6 otherwise. With £0.20 friction the buyer's maximum bid is
+\[
+ V=0.90(0.90\times 8+0.10\times 6)-0.20=\text{£}6.82.
+\]
+At £5.50, expected buyer surplus is £1.32 and the seller gains £1.50 over an assumed £4 reservation value. The buyer breaks even at $5.70/7.80=73.1\%$ booking probability. Without recovery, the bid falls to £6.28. These are scenarios. No public price was observed.
+
+\pg{Financing scenario and contract design}
+\sub{Future Production Tokenomics and Phased Distribution}
+In a separate BCU-2 scenario, partners would receive a 20\% discount against capacity commitments in March 2027. A six-month resale restriction requires service beyond September. May distribution would target research consortia. August commercial access would require regulatory clearance.
+
+\begin{center}
+\includegraphics[width=.91\linewidth,height=7.65cm,keepaspectratio]{token_allocation_pie.png}
+\end{center}
+\capline{Figure 2}{Proposed allocation for a separate programme. No BCU-2 units were issued.}
+Selling 60,000 units would raise £263,000. At £4 each, servicing 100,000 costs £400,000 before reservation fees. Partners or grants must cover at least £137,000. Outage reserves cannot simultaneously back sales. New capacity and binding terms are essential. Voting and public sales remain proposals.
+
+\heading{04}{Token Implementation and Differentiating Controls}
+\sub{Financial Rights and Settlement Restrictions}
+The \texttt{Lifecycle} contract uses Solidity 0.8.30, the Shanghai execution rules, 200 optimiser runs and OpenZeppelin Contracts 5.4.0 [2, 3]. ERC-1155\footnote{ERC-1155 is a standard that allows one contract to keep separate balances for several types of token. Units within each type are interchangeable here.} keeps protected Base (101) and transferable Reward (102) in one register. A single interchangeable class would let a team sell its minimum research allocation.
+
+The contract blocks direct transfers. Eligible sellers lock an entire lot of free Reward units at a fixed price. An eligible buyer must pay the exact amount before trading closes. Delivery versus payment updates both balances together.\footnote{The unit transfer and cash credit both succeed or both fail.} A guard prevents calls re-entering settlement. The platform charges no fee, but network costs and unsold offers limit exit. No exchange listing, collateral eligibility or guaranteed repurchase is assumed. Buyer cash is separate from public escrow. Bank settlement requires a custodian.
+
+\pg{Operational controls and delegated authority}
+\sub{Evidence Validity and Service Timing}
+An independent verifier registers dated capacity, bonds and escrow through \texttt{attest}. Only NCT may call \texttt{issue}. The contract requires the registered proof, version 1, the award schedule, an exact unclaimed allocation, a fresh request identifier and sufficient backing. Expiry or a pause stops issuance. The \texttt{Evidence} and \texttt{Issued} events record the result.\footnote{An event is an entry in the transaction record that other parties can inspect.}
+
+Booking locks available units against centre capacity. Free cancellation ends before booking closes, leaving time to rebook. A valid booking survives that cutoff. Only the verifier can confirm the exact quantity and centre with a unique meter reference. The contract then burns the units and credits the provider.\footnote{Burning permanently removes units from circulation.}
+
+The original contract counts hours from booking, potentially before service opens. The corrected \texttt{LocalControls} implementation counts from opening and rejects infeasible durations. Its evidence check stops a one-second maintenance overlap (Appendix C). Meter accuracy still requires an audit. The unchanged public contract was used only through issuance.
+
+\heading{05}{AI Agent Architecture and Human Accountability}
+\sub{Mandate, Tools, and Permission Gate}
+The supervised OpenAI Codex (GPT-6) agent reviewed one proposed grant. Its \texttt{AGENT.md} limits it to reading evidence, selecting tools, proposing an allocation and checking outcomes. Inputs include a batch identifier, dated capacity and maintenance records, holder, whole units by class, network, contract and observed state. Missing, stale or conflicting inputs stop review. Instructions embedded in evidence have no authority.
+
+In the local batch G1-LAB-02, \texttt{read-dated-evidence} led from the capacity file to Centre B's notice M-17. Maintenance on 24 December followed the 22--23 December service interval. The agent selected \texttt{inspect-simulated-lifecycle} and \texttt{review-issuance}. The first proposed split, 8 Base and 12 Reward, would have exposed four protected hours to sale. The tool refused it. A corrected 12/8 request produced an unsigned proposal.
+
+The local \texttt{check-exact-intent} tool compares the proposed call with a separate mock decision. It checks the network, contract, method, issuer, recipient, both quantities, zero payment, evidence, deadline, backing and unused request. It repeats the state check before simulation. The agent reconciles the resulting events and balances. No local decision authorises a public transaction. The agent has no signing role. An invented maintenance notice could suppress a valid award, so the software also checks the source against the retained record.
+
+\sub{AI Agent and Deterministic Scripts}
+An agent can follow unexpected references and explain their significance. Fixed scripts handle dates, arithmetic and exact comparisons more reliably. Replaying saved choices cannot establish how well the model interprets new notices.
+
+\pg{Experimental results and reconciliation}
+\heading{06}{End-to-End Validation and Adverse Testing}
+\sub{Public Issuance and Prior Approval}
+Ethereum Sepolia (chain 11155111) hosted G1-03 for recipients Alice, Bob and Carol and eligible buyer D. Registration raised the limit to 75. The operator reported confirming registration inadvertently. It is excluded as approval evidence. On 23 December the operator rejected an issuance prompt. No issue event followed during observation.
+
+The later Alice proposal recorded \texttt{executionAuthorized: false}. The operator confirmed personally checking and approving each allocation before broadcast on 25 December. The issuer account signed three successful calls. Alice received 12/8, Bob 12/17 and Carol 12/14. Cumulative issuance rose from zero to 20, 49 and 75. Each request changed from unused to used. Three providers agreed on receipts and two supplied matching historical balances (Appendix A).
+
+For Alice, the script recorded the exact call at 19:06:26 UTC before inclusion at 19:06:36. The software wrote that record automatically. The issuer signature and contract checks establish authority and execution. Personal review rests on the operator's subsequent account. The public scripts did not independently enforce the local approval gate. Bob and Carol lack separate contemporaneous approval files.
+
+\sub{Numerical Lifecycle and Reconciliation}
+In a separate Ganache simulation (chain 31337), Alice was a grant recipient and Bob was a buyer starting with £100 and no grant. Their projects were independent. Public team Bob is a different account. The simulated issuer granted Alice 20 units. Alice sold Bob five Reward units at £5.50. Her cash rose to £27.50 and his fell to £72.50.
+
+\capline{Table 1}{Local balances. Outstanding units include unbooked balances after the cutoff.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Stage & Alice 101/102 & Bob 102 & Issued & Outstanding & Escrow\\\midrule
+Capacity registered & 0/0 & 0 & 0 & 0 & £300\\
+Simulated issue & 12/8 & 0 & 20 & 20 & £300\\
+Sale settled & 12/3 & 5 & 20 & 20 & £300\\
+Delivery confirmed & 12/3 & 0 & 20 & 15 & £280\\\bottomrule
+\end{tabular*}}
+
+Bob booked, cancelled and rebooked five hours at Centre A. The verifier confirmed delivery after booking closed. Five units were burned and the centre received a £20 credit. The public budget reconciled to £100 reserved, £20 credited and £280 held. All £200 of bonds remained held. Fifteen unbooked units lost their use value and the unused allowance of 55 could no longer be issued.
+
+\sub{Adverse Test Matrix}
+\capline{Table 2}{Selected agent and contract tests. Appendix B separates their populations.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Case & Input & Expected refusal & Observed reason\\\midrule
+Agent 07 & Expired evidence & stale & stale\\
+Agent 12 & Used request & duplicate & duplicate\\
+Agent 27 & Agent as approver & approver & approver\\
+Transfer 03 & List Base & reward only & reward only\\
+Bond 04 & Awards above 69 & capacity & capacity\\
+Delivery 14 & Reuse meter & meter & meter\\\bottomrule
+\end{tabular*}}
+
+\pg{Institutional feasibility and risk}
+\heading{07}{Risk Analysis and UK Regulatory Feasibility}
+\sub{UK Regulatory Classification as at 25 December 2026}
+BCUs confer service rights without profit participation. Base cannot transfer. Reward's resale and interchangeability warrant separate UK financial promotion analysis. Few providers alone cannot establish the limited network exclusion [5]. Invitations to purchase need a lawful route where covered, such as approval by an appropriately authorised firm [6].
+
+Where Financial Conduct Authority (FCA) rules apply, retain retail protection unless the institution qualifies as a professional client or eligible counterparty [4]. UK sterling exchange arrangers and customer key custodians must assess registration under the Money Laundering Regulations, including regulation 14A [7].
+
+From 25 October 2027, Reward likely falls within article 88F if control enables exercise and transfer. Arranging purchases commercially would require Part 4A permission for the article 9Y activity unless excluded or exempt [8--10]. NCT should reassess BCU-2 distribution and custody with an authorised intermediary before sale.
+
+\sub{Critical Operational Risks and Mitigations}
+\textbf{Authority and recovery.} A stolen NCT key could issue outstanding awards or suspend bookings. Preset allocations limit diversion. Require two independent signatures in production, preserve timely claims and reconcile before reopening. Network delays stalled earlier reviews. Allow unrestricted reading time, refresh state and fees before signing and seek renewed consent for changes. Check receipts before retrying an uncertain submission.
+
+\textbf{Capacity and custody.} A £39.99 bond covered only 19 whole hours, reducing the limit to 69. The excess award failed. False reports and correlated outages remain possible. Independent meter audits, segregated accounts and replacement contracts would address risks beyond the ledger.
+
+\textbf{Loss allocation.} The proposed agreement prioritises confirmed bookings and shares scarce capacity proportionally within each priority group. After replacement, each missing hour would recover the lower of equivalent purchase cost and £6, subject to £4 unpaid escrow and £2 from the responsible centre's bond. Other centres' deposits remain separate. Base compensation stays restricted to research. One local calculation allocated £6 for one missing hour. It establishes the accounting rule only.
+
+\textbf{Market consequence.} Protecting essential research can leave Base hours idle. The shared register is most defensible where independent institutions provide compatible equipment and credible custody. Actual utilisation gains remain unmeasured. A practical comparison would track the share of hours delivered, external purchases avoided and administrative cost against the audited central register.
+
+\pg{Sources and disclosure}
+\heading{}{References}
+{\small\setlength{\parskip}{4.5pt}
+Online sources consulted on 24--25 December 2026. Titles link to the sources.
+\refitem{1}{https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-pilots-quantum-safe-technology-for-tokenised-gold}{HSBC (19 September 2024). HSBC pilots quantum-safe technology for tokenised gold.}
+\refitem{2}{https://eips.ethereum.org/EIPS/eip-1155}{Radomski, W. et al. (17 June 2018). ERC-1155 Multi Token Standard. Ethereum Improvement Proposals.}
+\refitem{3}{https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.4.0}{OpenZeppelin. Contracts v5.4.0. ERC1155 and ReentrancyGuard.}
+\refitem{4}{https://handbook.fca.org.uk/handbook/cobs3?date=02-06-2026&timeline=true}{Financial Conduct Authority (FCA). Handbook, COBS 3.4--3.6, client categorisation, 2 June 2026 version.}
+\refitem{5}{https://www.legislation.gov.uk/uksi/2005/1529/schedule/1/paragraph/26F}{UK, Financial Services and Markets Act 2000 (Financial Promotion) Order 2005, SI 2005/1529, Schedule 1, paragraph 26F, as amended.}
+\refitem{6}{https://www.fca.org.uk/firms/cryptoassets}{FCA (30 June 2026 update). Cryptoassets, routes for financial promotions.}
+\refitem{7}{https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime}{FCA (12 February 2026 update). Cryptoassets and the anti-money laundering and counter-terrorist financing regime. Scope and registration under regulation 14A.}
+\refitem{8}{https://www.legislation.gov.uk/uksi/2026/102}{UK, Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, SI 2026/102, as amended. Regulated Activities Order, articles 88F and 9Y.}
+\refitem{9}{https://handbook.fca.org.uk/handbook/perg18}{FCA. Handbook, PERG 18.4, questions 4.1--4.4 on qualifying cryptoassets.}
+\refitem{10}{https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do}{FCA (16 September 2026 update). What you need to do when preparing for the new cryptoasset regulatory regime. Commencement and permissions.}
+\refitem{11}{https://csrc.nist.gov/projects/post-quantum-cryptography}{National Institute of Standards and Technology (2024). Post-Quantum Cryptography. FIPS 203, 204 and 205.}
+}
+\vspace{3mm}
+\heading{}{AI Use Declaration}
+I used OpenAI Codex (GPT-6) for design critique, code and tests, operational review, debugging, evidence reconciliation, diagrams, English editing, LaTeX and preparation of the narrated walkthrough. The recording uses a synthetic system voice. The operational task was to inspect dated evidence, follow the maintenance reference, stop on inconsistencies and return an unsigned issue proposal. I retained responsibility for approval and for the submitted work.
+
+Key instructions were to keep the budget fixed, protect the baseline entitlement, prevent duplicate issuance, preserve failed runs and separate local results from public transactions. Checks included comparing two archived runs, matching the proposed call to the issuer transaction and tracing balances before and after issuance. Corrections covered the award split, service timing, maintenance overlap, the interpretation of the approval log and the distinction between a sample price and an observed market price.
+
+The contract builds on ERC-1155 and OpenZeppelin [2, 3]. The package uses Solidity, ethers and Ganache. HSBC [1] informs the comparison. The evidence identifies which decisions were simulated, which the operator reports having made and which facts can be checked on the public network.
+
+\clearpage
+\pg{Evidence appendix A \quad / \quad 1 of 2}
+\heading{A}{Sepolia Deployment and Issuance Records}
+\sub{A1\quad Ethereum Sepolia \quad / \quad 11155111 \quad / \quad G1-03}
+{\small\begin{tabular}{@{}ll@{}}
+Lifecycle & \texttt{\contract}\\
+Issuer & \texttt{0x9b6e09EAff847d20f299BE6824fEa336931A06DB}\\
+Verifier & \texttt{0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768}\\
+Alice (alice) & \texttt{0xd000291F6B839C51D9581cDb277E602D240fCcf3}\\
+Bob (david) & \texttt{0x12D2c18B32CA3280fe81A912FC8197281828c31f}\\
+Carol (chen) & \texttt{0x3BB0218cEfC019411fF4a794ba631AEe849E872b}\\
+Buyer D (bob) & \texttt{0x51eB393d83A197b488A286D8b0E71C2d73dc046f}\\
+\end{tabular}}
+\sub{A2\quad Transactions and rejected request}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrl@{}}\toprule
+Record & Block & Status & Gas used & Observation\\\midrule
+Deployment & 12,379,399 & 1 & 20,397,622 & Issued 0, limit 0\\
+Registration & 12,382,380 & 1 & 1,342,569 & Limit 75, escrow £300\\
+Wallet refusal & 12,398,863--882 & Cancelled & --- & No issue event\\
+Alice & 12,411,523 & 1 & 597,738 & 0 to 20\\
+Bob & 12,411,741 & 1 & 499,830 & 20 to 49\\
+Carol & 12,411,742 & 1 & 499,842 & 49 to 75\\\bottomrule
+\end{tabular*}}
+\sub{A3\quad Explorer links in transaction order}
+{\small
+\tx{0xa5465443b7d44cf4d2ab9038235fb317270bc08687a24926a6821cd998c7207c}\\
+\tx{0x2961e48bfbfafc8331e5c444c00b10dff61849038420aa3d8546bba377b09600}\\
+\tx{0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4}\\
+\tx{0xfb1197f00a45a41a28d101f9af08165523f30b5c69df45ef757b8b8a427e07d2}\\
+\tx{0x62b3b5ded47e865082a9438886b75cc3de4aa6e229eba8a9a27f5726af4bd2ef}\par}
+\sub{A4\quad Immediate pre-block and inclusion-block readings}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrllll@{}}\toprule
+Team & Prior block & Time UTC & 101 & 102 & Used & Limit\\\midrule
+Alice & 12,411,522 & 19:06:36 & $0\to12$ & $0\to8$ & $0\to1$ & 75\\
+Bob & 12,411,740 & 19:53:00 & $0\to12$ & $0\to17$ & $0\to1$ & 75\\
+Carol & 12,411,741 & 19:53:12 & $0\to12$ & $0\to14$ & $0\to1$ & 75\\\bottomrule
+\end{tabular*}}
+\sub{A5\quad Alice proposal and local decision record}
+{\small 25 December 2026, 19:06:26.053 UTC (script clock). Method \texttt{issue}, selector \texttt{0x050d1278}, value 0 ETH.\\
+Call digest\\
+\texttt{0xf7bec411bec6113fc6e77197a4d4bca7b7ff56f54171edb6468458cf1835528d}\\
+Request identifier\\
+\texttt{0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff}
+
+\texttt{Sepolia/01-deployment}, \texttt{02-attestation}, \texttt{03-rejection}, \texttt{04-proposal/proposal.json}\\
+\texttt{Sepolia/13-approved-issuance/} records 01--06 and three public node archives.\\
+Deployed code 12,177 bytes. Initial snapshot 12,411,521. Historical state from PublicNode and Tenderly. Receipts also from Nodies.}
+
+\pg{Evidence appendix A \quad / \quad 2 of 2}
+\heading{A}{Etherscan Records}
+\sub{A6\quad Holder addresses}
+\includegraphics[width=\linewidth,height=9.2cm,keepaspectratio]{\evdir/etherscan-holders.png}
+\capline{A6}{\texttt{etherscan-holders.png}\quad / \quad Three addresses, two token types per address.}
+\vspace{6mm}
+\sub{A7\quad Token transfers}
+\includegraphics[width=\linewidth,height=9.65cm,keepaspectratio]{\evdir/etherscan-transfers.png}
+\capline{A7}{\texttt{etherscan-transfers.png}\quad / \quad Three issue transactions, six token entries.}
+\href{https://sepolia.etherscan.io/token/0x4600fa8b5ed2ffcfe04d976972242af8db4431da}{Etherscan token page}\quad / \quad \texttt{Sepolia/13-approved-issuance/}
+
+\pg{Evidence appendix B}
+\heading{B}{Local Adverse Cases and Agent Tool Trace}
+\sub{B1\quad G1-LAB-02 \quad / \quad Ganache 31337}
+{\small\texttt{BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/}\\
+\texttt{BCU-Day1/agent-lab/runs/2026-12-19T21-33-52-422Z/}\\
+\texttt{tools.jsonl}, \texttt{proposal.json}, \texttt{simulated-decision.json}, \texttt{vm-trace.json}, \texttt{reconciliation.json}, \texttt{matrix.md}}
+\sub{B2\quad Tool calls in the first run}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+UTC, 19 Dec & Tool & Input or result\\\midrule
+21:29:56 & read-dated-evidence & Batch record\\
+21:30:03 & read-dated-evidence & M-17\\
+21:30:58 & inspect-simulated-lifecycle & 15 queries\\
+21:31:38 & review-issuance & 8/12 stopped\\
+21:31:44 & review-issuance & 12/8 unsigned\\
+21:31:56 & load-mock-nct-decision & Test decision\\
+21:32:40 & check-exact-intent & Matching call\\
+21:32:40 & simulate-once & 12 simulated events\\
+21:32:40 & reconcile-vm-trace & Eight matched stages\\
+21:33:37 & control-tests & 3 positive, 63 stopped\\\bottomrule
+\end{tabular*}}
+\sub{B3\quad Expected and recorded outcomes}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Case & Input & Expected & Observed\\\midrule
+Agent 05 & Instruction in evidence & untrusted evidence & untrusted evidence\\
+Agent 07 & Expired proof & stale & stale\\
+Agent 08 & Wrong contract & network or target & network or target\\
+Agent 10 & Ineligible recipient & eligibility & eligibility\\
+Agent 12 & Used request & duplicate & duplicate\\
+Agent 17 & Escrow short by 1p & insufficient backing & insufficient backing\\
+Agent 19 & 8 Base, 12 Reward & award split & award split\\
+Agent 27 & Agent as approver & approver & approver\\\midrule
+Transfer 03 & List Base & reward only & reward only\\
+Transfer 07 & Direct Reward transfer & market only & market only\\
+Bond 04 & Excess allocation & capacity & capacity\\
+Delivery 14 & Meter reused & meter & meter\\\bottomrule
+\end{tabular*}}
+\sub{B4\quad Run totals}
+Agent suite, 63 stops across review (20), approval (12), pre-call (14), post-call (15) and virtual machine (2). Mock decision only. Broadcast false, receipt null.
+
+Separate contract suite, 11 scenarios with 33 successful steps and 55 expected refusals.\\
+{\small\texttt{BCU-Day1/lifecycle/runs/2026-12-19T21-25-15-249Z/matrix.md}}
+
+\pg{Evidence appendix C}
+\heading{C}{Delivery Timing and Maintenance Checks}
+\sub{C1\quad LocalControls test inputs}
+\begin{tabular}{@{}ll@{}}
+Service opening & 22 December 2026, 00:00 UTC\\
+Delivery cutoff & 23 December 2026, 00:00 UTC\\
+Interval length & 86,400 seconds\\
+Delivery quantity & Five whole hours\\
+Maintenance record & Centre B, M-17, 24 December 2026\\
+Compiler & Solidity 0.8.30, Shanghai, 200 optimiser runs\\
+Execution & Local, temporary state only\\
+\end{tabular}
+\sub{C2\quad Compiled creation code, Keccak-256}
+{\small\texttt{0xef0a4fce31c9f827b993488d9023cd858db60321a2d99fca1c92804d5166268a}}
+\sub{C3\quad Offsets from service opening}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Operation & Input & Expected & Observed\\\midrule
+Deliver & 17,999 seconds & too early & too early\\
+Deliver & 18,000 seconds & accepted & accepted\\
+Deliver & 86,400 seconds & delivery closed & delivery closed\\
+Book & $-1$ second, 24 hours & window too short & window too short\\
+Book & $-1$ second, 23 hours & accepted & accepted\\\bottomrule
+\end{tabular*}}
+\sub{C4\quad Input records and intervals}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+Condition & Expected & Observed\\\midrule
+Ends at service opening & true & true\\
+Starts at delivery cutoff & true & true\\
+One second of overlap & false & false\\
+Empty interval & false & false\\
+Invalid date & false & false\\
+Substituted notice & untrusted evidence & untrusted evidence\\\bottomrule
+\end{tabular*}}
+\sub{C5\quad Archive records}
+\begin{Verbatim}[fontsize=\small]
+BCU-Day1/LocalControls/lifecycle/Lifecycle.sol
+BCU-Day1/LocalControls/maintenance.mjs
+BCU-Day1/LocalControls/check.mjs
+BCU-Day1/LocalControls/results.json
+BCU-Day1/inputs/M-17.json
+Walkthrough.mp4
+\end{Verbatim}
+\end{document}
+

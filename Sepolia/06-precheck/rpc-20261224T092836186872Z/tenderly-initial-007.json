@@ -1,0 +1,29 @@
+{
+ "provider": "tenderly",
+ "url": "https://sepolia.gateway.tenderly.co",
+ "keys": [
+  "price"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_gasPrice",
+   "params": []
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:36.892576+00:00",
+   "finish": "2026-12-24T09:28:36.948102+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": "0x58384c"
+   }
+  }
+ ]
+}

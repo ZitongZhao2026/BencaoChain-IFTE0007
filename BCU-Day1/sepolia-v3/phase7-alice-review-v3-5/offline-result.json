@@ -1,0 +1,45 @@
+{
+  "scope": "Offline. No live session or approval. Only A is from Sepolia.",
+  "source": "phase7-alice-review-v3-4/review-d9d1a338357f251ca58be524ca0f476845e2233eb9948b39ec15d6c5d30405ad/incomplete.json",
+  "archiveA": {
+    "original": "stopped: quote",
+    "replay": "pass",
+    "block": 12405309,
+    "baseFeeWeiPerGas": "64561",
+    "indicativeQuotesWeiPerGas": {
+      "publicnode": "63100",
+      "nodies": "63100",
+      "tenderly": "63100"
+    },
+    "viewsPerProvider": 71,
+    "estimateGas": 614225
+  },
+  "syntheticOnly": {
+    "secondRoundComparison": true,
+    "ancestryAndLogs": true,
+    "openingAndClosingGuards": true,
+    "postDecisionGuardExercisedInIsolation": true,
+    "sessionBinding": true,
+    "rejected": [
+      "zero quote",
+      "over-cap quote",
+      "unaffordable block",
+      "changed state",
+      "intervening event",
+      "broken ancestry",
+      "expired response",
+      "no signature",
+      "changed closing tip"
+    ]
+  },
+  "diagnosticLimits": {
+    "gasLimit": 737070,
+    "maxFeePerGas": "2000000000",
+    "maxPriorityFeePerGas": "1000000000",
+    "maxCostWei": "1474140000000000"
+  },
+  "liveV35Result": null,
+  "signaturesCreated": 0,
+  "approvalReceived": false,
+  "executionAuthorized": false
+}

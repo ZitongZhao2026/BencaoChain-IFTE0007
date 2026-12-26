@@ -1,0 +1,20 @@
+{
+  "scope": "One verifier registration, G1-COURSE-DEMO",
+  "requestID": "0x12ba2fa15c5ae100b7560d3de4584fc6387b31b2227209984cb9da74c80cb399",
+  "unsignedHash": "0xc7cd6b36e38f8512f1f9d9d57cbb83aab8867f357e286672137978837bef061e",
+  "operatorReport": "Rejected in MetaMask",
+  "walletResult": {
+    "timeMs": 1798221535593,
+    "status": "REJECTED",
+    "hash": null,
+    "receivedBeforeDeadline": false,
+    "verified": false
+  },
+  "recordedUTC": "2026-12-25T17:58:55.593Z",
+  "deadlineUTC": "2026-12-25T17:47:26.556Z",
+  "remainingMs": 15889,
+  "reviewMsBeforePresentation": 14110,
+  "transactionHash": null,
+  "reusable": false,
+  "conclusion": "The wallet reported a rejection after expiry. This decision supplies no successful transaction receipt."
+}

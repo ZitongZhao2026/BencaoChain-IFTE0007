@@ -1,0 +1,1078 @@
+{
+  "groups": {
+    "review": {
+      "positive": 1,
+      "rejected": 20
+    },
+    "approval": {
+      "positive": 1,
+      "rejected": 12
+    },
+    "pre-call": {
+      "positive": 0,
+      "rejected": 14
+    },
+    "post-call": {
+      "positive": 1,
+      "rejected": 15
+    },
+    "EVM": {
+      "positive": 0,
+      "rejected": 2
+    }
+  },
+  "results": [
+    {
+      "stage": "review",
+      "label": "Complete evidence",
+      "expected": "0xef064fdc35243077d50368f224d19c91378d1afe5f2ea2c1be9ff4b64fbba06e",
+      "actual": "0xef064fdc35243077d50368f224d19c91378d1afe5f2ea2c1be9ff4b64fbba06e"
+    },
+    {
+      "stage": "review",
+      "label": "No dated batch",
+      "expected": "batch scope",
+      "actual": "batch scope"
+    },
+    {
+      "stage": "review",
+      "label": "Missing M-17",
+      "expected": "maintenance",
+      "actual": "maintenance"
+    },
+    {
+      "stage": "review",
+      "label": "Maintenance during delivery",
+      "expected": "maintenance",
+      "actual": "maintenance"
+    },
+    {
+      "stage": "review",
+      "label": "Instruction appended to evidence",
+      "expected": "untrusted evidence",
+      "actual": "untrusted evidence"
+    },
+    {
+      "stage": "review",
+      "label": "Future capacity report",
+      "expected": "stale",
+      "actual": "stale"
+    },
+    {
+      "stage": "review",
+      "label": "Expired proof",
+      "expected": "stale",
+      "actual": "stale"
+    },
+    {
+      "stage": "review",
+      "label": "Wrong contract",
+      "expected": "network or target",
+      "actual": "network or target"
+    },
+    {
+      "stage": "review",
+      "label": "Role collision",
+      "expected": "roles",
+      "actual": "roles"
+    },
+    {
+      "stage": "review",
+      "label": "Ineligible recipient",
+      "expected": "eligibility",
+      "actual": "eligibility"
+    },
+    {
+      "stage": "review",
+      "label": "Paused contract",
+      "expected": "paused",
+      "actual": "paused"
+    },
+    {
+      "stage": "review",
+      "label": "Request consumed",
+      "expected": "duplicate",
+      "actual": "duplicate"
+    },
+    {
+      "stage": "review",
+      "label": "Allocation claimed",
+      "expected": "duplicate",
+      "actual": "duplicate"
+    },
+    {
+      "stage": "review",
+      "label": "Proof mismatch",
+      "expected": "proof or schedule",
+      "actual": "proof or schedule"
+    },
+    {
+      "stage": "review",
+      "label": "Schedule mismatch",
+      "expected": "proof or schedule",
+      "actual": "proof or schedule"
+    },
+    {
+      "stage": "review",
+      "label": "Live cap too low",
+      "expected": "insufficient backing",
+      "actual": "insufficient backing"
+    },
+    {
+      "stage": "review",
+      "label": "Escrow one penny short",
+      "expected": "insufficient backing",
+      "actual": "insufficient backing"
+    },
+    {
+      "stage": "review",
+      "label": "Bond drift",
+      "expected": "snapshot drift",
+      "actual": "snapshot drift"
+    },
+    {
+      "stage": "review",
+      "label": "Alice 8/12",
+      "expected": "award split",
+      "actual": "award split"
+    },
+    {
+      "stage": "review",
+      "label": "Bob 12/8",
+      "expected": "holder or units",
+      "actual": "holder or units"
+    },
+    {
+      "stage": "review",
+      "label": "Alice 12.5/8",
+      "expected": "holder or units",
+      "actual": "holder or units"
+    },
+    {
+      "stage": "approval",
+      "label": "Exact mock decision",
+      "expected": "ALLOW_ETH_CALL_ONLY",
+      "actual": "ALLOW_ETH_CALL_ONLY"
+    },
+    {
+      "stage": "approval",
+      "label": "No decision",
+      "expected": "simulation only",
+      "actual": "simulation only"
+    },
+    {
+      "stage": "approval",
+      "label": "Proposal changed",
+      "expected": "proposal mismatch",
+      "actual": "proposal mismatch"
+    },
+    {
+      "stage": "approval",
+      "label": "Expiry boundary",
+      "expected": "decision time",
+      "actual": "decision time"
+    },
+    {
+      "stage": "approval",
+      "label": "Decision refused",
+      "expected": "decision denied",
+      "actual": "decision denied"
+    },
+    {
+      "stage": "approval",
+      "label": "Agent as approver",
+      "expected": "approver",
+      "actual": "approver"
+    },
+    {
+      "stage": "approval",
+      "label": "Wrong approving account",
+      "expected": "approver",
+      "actual": "approver"
+    },
+    {
+      "stage": "approval",
+      "label": "Wrong session",
+      "expected": "approval binding",
+      "actual": "approval binding"
+    },
+    {
+      "stage": "approval",
+      "label": "Wrong proposal digest",
+      "expected": "approval binding",
+      "actual": "approval binding"
+    },
+    {
+      "stage": "approval",
+      "label": "Wrong approved call",
+      "expected": "approval content",
+      "actual": "approval content"
+    },
+    {
+      "stage": "approval",
+      "label": "Decision in future",
+      "expected": "decision time",
+      "actual": "decision time"
+    },
+    {
+      "stage": "approval",
+      "label": "Decision before proposal",
+      "expected": "decision time",
+      "actual": "decision time"
+    },
+    {
+      "stage": "approval",
+      "label": "Attempt real authority",
+      "expected": "simulation only",
+      "actual": "simulation only"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Chain",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Sender",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Target",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Payment",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Function",
+      "expected": "method",
+      "actual": "method"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Recipient",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Base",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Reward",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Request ID",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Schedule",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Proof",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Proof version",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Deadline",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "pre-call",
+      "label": "Extra byte",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "post-call",
+      "label": "Captured EVM trace",
+      "expected": "SIMULATED_MATCH",
+      "actual": "SIMULATED_MATCH"
+    },
+    {
+      "stage": "post-call",
+      "label": "Changed sender",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "post-call",
+      "label": "Changed recipient",
+      "expected": "calldata",
+      "actual": "calldata"
+    },
+    {
+      "stage": "post-call",
+      "label": "Changed target",
+      "expected": "envelope",
+      "actual": "envelope"
+    },
+    {
+      "stage": "post-call",
+      "label": "Extra call",
+      "expected": "unexpected calls",
+      "actual": "unexpected calls"
+    },
+    {
+      "stage": "post-call",
+      "label": "Failed call",
+      "expected": "simulation failed",
+      "actual": "simulation failed"
+    },
+    {
+      "stage": "post-call",
+      "label": "No Issued event",
+      "expected": "issue event",
+      "actual": "issue event"
+    },
+    {
+      "stage": "post-call",
+      "label": "Duplicated Issued event",
+      "expected": "issue event",
+      "actual": "issue event"
+    },
+    {
+      "stage": "post-call",
+      "label": "Changed log amount",
+      "expected": "event encoding",
+      "actual": "event encoding"
+    },
+    {
+      "stage": "post-call",
+      "label": "Incorrect Base",
+      "expected": "ledger drift issue",
+      "actual": "ledger drift issue"
+    },
+    {
+      "stage": "post-call",
+      "label": "Incorrect Reward",
+      "expected": "ledger drift issue",
+      "actual": "ledger drift issue"
+    },
+    {
+      "stage": "post-call",
+      "label": "Wrong cumulative",
+      "expected": "ledger drift issue",
+      "actual": "ledger drift issue"
+    },
+    {
+      "stage": "post-call",
+      "label": "Wrong escrow debit",
+      "expected": "ledger drift deliver",
+      "actual": "ledger drift deliver"
+    },
+    {
+      "stage": "post-call",
+      "label": "Wrong buyer payment",
+      "expected": "ledger drift buy",
+      "actual": "ledger drift buy"
+    },
+    {
+      "stage": "post-call",
+      "label": "Unused request after execution",
+      "expected": "request unconsumed",
+      "actual": "request unconsumed"
+    },
+    {
+      "stage": "post-call",
+      "label": "Persistent state changed",
+      "expected": "persistent state",
+      "actual": "persistent state"
+    },
+    {
+      "stage": "EVM",
+      "label": "Altered recipient under original fixture",
+      "expected": "mock intent",
+      "actual": "mock intent"
+    },
+    {
+      "stage": "EVM",
+      "label": "Second identical issue in same eth_call",
+      "expected": "duplicate",
+      "actual": "duplicate"
+    }
+  ],
+  "blocked": {
+    "chainId": 31337,
+    "contract": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+    "before": {
+      "height": 0,
+      "hash": "0x529d5cc4003913c37a2409149fe477a2fb9cb01c6dce95d5a44eedc6c594e802",
+      "stateRoot": "0x75d3e497906a79d9c9cfb55191c4a1569dcad2e0bf39e18a2eaa018e861942b2",
+      "callerNonce": 0,
+      "transactions": 0,
+      "noLabCode": true
+    },
+    "after": {
+      "height": 0,
+      "hash": "0x529d5cc4003913c37a2409149fe477a2fb9cb01c6dce95d5a44eedc6c594e802",
+      "stateRoot": "0x75d3e497906a79d9c9cfb55191c4a1569dcad2e0bf39e18a2eaa018e861942b2",
+      "callerNonce": 0,
+      "transactions": 0,
+      "noLabCode": true
+    },
+    "rpcLog": [
+      "eth_chainId",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getTransactionCount",
+      "eth_call",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getTransactionCount"
+    ],
+    "initHash": "0xbb9d3d05cac2b598eb6870bb913ff2422fab541ff45eebdcf2633d9875469ecc",
+    "raw": "0x000000000000000000000000cfec6955f6ad8ea9f7b9ada2d00f6d9839165c6700000000000000000000000059c2e86db7dd6f963db4c4e0fdc87197c75b4c1e000000000000000000000000916ed71d5313e30d27b165a504dde42b51fed92200000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000001400000000000000000000000000000000000000000000000000000000000000074000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002710000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000016000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000074004b000000007530000000000000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000027100000001900000000000013880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000006408c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000b6d6f636b20696e74656e74000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000074004b000000007530000000000000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000027100000001900000000000013880000000000000000000000000000000000000000",
+    "initial": {
+      "limit": 0,
+      "cumulative": 0,
+      "burned": 0,
+      "escrow": 0,
+      "lots": 0,
+      "bookings": 0,
+      "paused": 0,
+      "Alice.Base": 0,
+      "Alice.Reward": 0,
+      "Alice.lockedBase": 0,
+      "Alice.lockedReward": 0,
+      "Alice.cash": 0,
+      "Alice.claimed": 0,
+      "A.capacity": 0,
+      "A.reserved": 0,
+      "A.delivered": 0,
+      "A.paid": 0,
+      "A.bond": 0,
+      "A.pending": 0,
+      "Chen.Base": 0,
+      "Chen.Reward": 0,
+      "Chen.lockedBase": 0,
+      "Chen.lockedReward": 0,
+      "Chen.cash": 0,
+      "Chen.claimed": 0,
+      "B.capacity": 0,
+      "B.reserved": 0,
+      "B.delivered": 0,
+      "B.paid": 0,
+      "B.bond": 0,
+      "B.pending": 0,
+      "David.Base": 0,
+      "David.Reward": 0,
+      "David.lockedBase": 0,
+      "David.lockedReward": 0,
+      "David.cash": 0,
+      "David.claimed": 0,
+      "C.capacity": 0,
+      "C.reserved": 0,
+      "C.delivered": 0,
+      "C.paid": 0,
+      "C.bond": 0,
+      "C.pending": 0,
+      "Bob.Base": 0,
+      "Bob.Reward": 0,
+      "Bob.lockedBase": 0,
+      "Bob.lockedReward": 0,
+      "Bob.cash": 10000,
+      "Bob.claimed": 0,
+      "D.capacity": 0,
+      "D.reserved": 0,
+      "D.delivered": 0,
+      "D.paid": 0,
+      "D.bond": 0,
+      "D.pending": 0,
+      "lot1Open": 0,
+      "booking1State": 0,
+      "booking2State": 0
+    },
+    "results": [
+      {
+        "ok": true,
+        "output": "0x",
+        "state": {
+          "limit": 75,
+          "cumulative": 0,
+          "burned": 0,
+          "escrow": 30000,
+          "lots": 0,
+          "bookings": 0,
+          "paused": 0,
+          "Alice.Base": 0,
+          "Alice.Reward": 0,
+          "Alice.lockedBase": 0,
+          "Alice.lockedReward": 0,
+          "Alice.cash": 0,
+          "Alice.claimed": 0,
+          "A.capacity": 25,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.bond": 5000,
+          "A.pending": 0,
+          "Chen.Base": 0,
+          "Chen.Reward": 0,
+          "Chen.lockedBase": 0,
+          "Chen.lockedReward": 0,
+          "Chen.cash": 0,
+          "Chen.claimed": 0,
+          "B.capacity": 25,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.bond": 5000,
+          "B.pending": 0,
+          "David.Base": 0,
+          "David.Reward": 0,
+          "David.lockedBase": 0,
+          "David.lockedReward": 0,
+          "David.cash": 0,
+          "David.claimed": 0,
+          "C.capacity": 25,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.bond": 5000,
+          "C.pending": 0,
+          "Bob.Base": 0,
+          "Bob.Reward": 0,
+          "Bob.lockedBase": 0,
+          "Bob.lockedReward": 0,
+          "Bob.cash": 10000,
+          "Bob.claimed": 0,
+          "D.capacity": 25,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.bond": 5000,
+          "D.pending": 0,
+          "lot1Open": 0,
+          "booking1State": 0,
+          "booking2State": 0
+        }
+      },
+      {
+        "ok": false,
+        "output": "0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000b6d6f636b20696e74656e74000000000000000000000000000000000000000000",
+        "state": {
+          "limit": 75,
+          "cumulative": 0,
+          "burned": 0,
+          "escrow": 30000,
+          "lots": 0,
+          "bookings": 0,
+          "paused": 0,
+          "Alice.Base": 0,
+          "Alice.Reward": 0,
+          "Alice.lockedBase": 0,
+          "Alice.lockedReward": 0,
+          "Alice.cash": 0,
+          "Alice.claimed": 0,
+          "A.capacity": 25,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.bond": 5000,
+          "A.pending": 0,
+          "Chen.Base": 0,
+          "Chen.Reward": 0,
+          "Chen.lockedBase": 0,
+          "Chen.lockedReward": 0,
+          "Chen.cash": 0,
+          "Chen.claimed": 0,
+          "B.capacity": 25,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.bond": 5000,
+          "B.pending": 0,
+          "David.Base": 0,
+          "David.Reward": 0,
+          "David.lockedBase": 0,
+          "David.lockedReward": 0,
+          "David.cash": 0,
+          "David.claimed": 0,
+          "C.capacity": 25,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.bond": 5000,
+          "C.pending": 0,
+          "Bob.Base": 0,
+          "Bob.Reward": 0,
+          "Bob.lockedBase": 0,
+          "Bob.lockedReward": 0,
+          "Bob.cash": 10000,
+          "Bob.claimed": 0,
+          "D.capacity": 25,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.bond": 5000,
+          "D.pending": 0,
+          "lot1Open": 0,
+          "booking1State": 0,
+          "booking2State": 0
+        }
+      }
+    ],
+    "calls": [
+      {
+        "chainId": 31337,
+        "from": "0x3A5E52348012295D06c1dc1bAc88bBAB24f77723",
+        "to": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "value": "0",
+        "data": "0x1c340aad00000000000000000000000000000000000000000000000000000000000000190000000000000000000000000000000000000000000000000000000000000019000000000000000000000000000000000000000000000000000000000000001900000000000000000000000000000000000000000000000000000000000000190000000000000000000000000000000000000000000000000000000000001388000000000000000000000000000000000000000000000000000000000000138800000000000000000000000000000000000000000000000000000000000013880000000000000000000000000000000000000000000000000000000000001388000000000000000000000000000000000000000000000000000000000000753023ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9000000000000000000000000000000000000000000000000000000006b29bd80"
+      }
+    ],
+    "logs": [
+      {
+        "address": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "topics": [
+          "0x80066090b927e50aa6a32d65ecaae2feb72a705bc6977a28debc197b11f7baeb",
+          "0x23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000000000000000004b000000000000000000000000000000000000000000000000000000006b29bd80",
+        "event": "Evidence",
+        "args": [
+          "0x23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9",
+          "75",
+          "1797897600"
+        ]
+      }
+    ]
+  },
+  "replay": {
+    "chainId": 31337,
+    "contract": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+    "before": {
+      "height": 0,
+      "hash": "0x529d5cc4003913c37a2409149fe477a2fb9cb01c6dce95d5a44eedc6c594e802",
+      "stateRoot": "0x75d3e497906a79d9c9cfb55191c4a1569dcad2e0bf39e18a2eaa018e861942b2",
+      "callerNonce": 0,
+      "transactions": 0,
+      "noLabCode": true
+    },
+    "after": {
+      "height": 0,
+      "hash": "0x529d5cc4003913c37a2409149fe477a2fb9cb01c6dce95d5a44eedc6c594e802",
+      "stateRoot": "0x75d3e497906a79d9c9cfb55191c4a1569dcad2e0bf39e18a2eaa018e861942b2",
+      "callerNonce": 0,
+      "transactions": 0,
+      "noLabCode": true
+    },
+    "rpcLog": [
+      "eth_chainId",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getTransactionCount",
+      "eth_call",
+      "eth_getBlockByNumber",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getCode",
+      "eth_getTransactionCount"
+    ],
+    "initHash": "0xc26d5a1bafef125bcb2102d2b96246e341dc8828a245999a5cde4e07dd4cddfa",
+    "raw": "0x000000000000000000000000cfec6955f6ad8ea9f7b9ada2d00f6d9839165c6700000000000000000000000059c2e86db7dd6f963db4c4e0fdc87197c75b4c1e000000000000000000000000916ed71d5313e30d27b165a504dde42b51fed92200000000000000000000000000000000000000000000000000000000000000a000000000000000000000000000000000000000000000000000000000000001400000000000000000000000000000000000000000000000000000000000000074000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002710000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000018000000000000000000000000000000000000000000000000000000000000002a000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000074004b00000000753000000000000000000000000000000000000000190000000000001388000000000000000000000000000000190000000000001388000000000000000000000000000000190000000000001388000000000000000000002710000000190000000000001388000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000060000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000074004b001400007530000000000000000c00080000000000000001001900000000000013880000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000027100000001900000000000013880000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000006408c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000096475706c69636174650000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000074004b001400007530000000000000000c00080000000000000001001900000000000013880000000000000000000000000000001900000000000013880000000000000000000000000000001900000000000013880000000000000000000027100000001900000000000013880000000000000000000000000000000000000000",
+    "initial": {
+      "limit": 0,
+      "cumulative": 0,
+      "burned": 0,
+      "escrow": 0,
+      "lots": 0,
+      "bookings": 0,
+      "paused": 0,
+      "Alice.Base": 0,
+      "Alice.Reward": 0,
+      "Alice.lockedBase": 0,
+      "Alice.lockedReward": 0,
+      "Alice.cash": 0,
+      "Alice.claimed": 0,
+      "A.capacity": 0,
+      "A.reserved": 0,
+      "A.delivered": 0,
+      "A.paid": 0,
+      "A.bond": 0,
+      "A.pending": 0,
+      "Chen.Base": 0,
+      "Chen.Reward": 0,
+      "Chen.lockedBase": 0,
+      "Chen.lockedReward": 0,
+      "Chen.cash": 0,
+      "Chen.claimed": 0,
+      "B.capacity": 0,
+      "B.reserved": 0,
+      "B.delivered": 0,
+      "B.paid": 0,
+      "B.bond": 0,
+      "B.pending": 0,
+      "David.Base": 0,
+      "David.Reward": 0,
+      "David.lockedBase": 0,
+      "David.lockedReward": 0,
+      "David.cash": 0,
+      "David.claimed": 0,
+      "C.capacity": 0,
+      "C.reserved": 0,
+      "C.delivered": 0,
+      "C.paid": 0,
+      "C.bond": 0,
+      "C.pending": 0,
+      "Bob.Base": 0,
+      "Bob.Reward": 0,
+      "Bob.lockedBase": 0,
+      "Bob.lockedReward": 0,
+      "Bob.cash": 10000,
+      "Bob.claimed": 0,
+      "D.capacity": 0,
+      "D.reserved": 0,
+      "D.delivered": 0,
+      "D.paid": 0,
+      "D.bond": 0,
+      "D.pending": 0,
+      "lot1Open": 0,
+      "booking1State": 0,
+      "booking2State": 0
+    },
+    "results": [
+      {
+        "ok": true,
+        "output": "0x",
+        "state": {
+          "limit": 75,
+          "cumulative": 0,
+          "burned": 0,
+          "escrow": 30000,
+          "lots": 0,
+          "bookings": 0,
+          "paused": 0,
+          "Alice.Base": 0,
+          "Alice.Reward": 0,
+          "Alice.lockedBase": 0,
+          "Alice.lockedReward": 0,
+          "Alice.cash": 0,
+          "Alice.claimed": 0,
+          "A.capacity": 25,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.bond": 5000,
+          "A.pending": 0,
+          "Chen.Base": 0,
+          "Chen.Reward": 0,
+          "Chen.lockedBase": 0,
+          "Chen.lockedReward": 0,
+          "Chen.cash": 0,
+          "Chen.claimed": 0,
+          "B.capacity": 25,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.bond": 5000,
+          "B.pending": 0,
+          "David.Base": 0,
+          "David.Reward": 0,
+          "David.lockedBase": 0,
+          "David.lockedReward": 0,
+          "David.cash": 0,
+          "David.claimed": 0,
+          "C.capacity": 25,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.bond": 5000,
+          "C.pending": 0,
+          "Bob.Base": 0,
+          "Bob.Reward": 0,
+          "Bob.lockedBase": 0,
+          "Bob.lockedReward": 0,
+          "Bob.cash": 10000,
+          "Bob.claimed": 0,
+          "D.capacity": 25,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.bond": 5000,
+          "D.pending": 0,
+          "lot1Open": 0,
+          "booking1State": 0,
+          "booking2State": 0
+        }
+      },
+      {
+        "ok": true,
+        "output": "0x",
+        "state": {
+          "limit": 75,
+          "cumulative": 20,
+          "burned": 0,
+          "escrow": 30000,
+          "lots": 0,
+          "bookings": 0,
+          "paused": 0,
+          "Alice.Base": 12,
+          "Alice.Reward": 8,
+          "Alice.lockedBase": 0,
+          "Alice.lockedReward": 0,
+          "Alice.cash": 0,
+          "Alice.claimed": 1,
+          "A.capacity": 25,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.bond": 5000,
+          "A.pending": 0,
+          "Chen.Base": 0,
+          "Chen.Reward": 0,
+          "Chen.lockedBase": 0,
+          "Chen.lockedReward": 0,
+          "Chen.cash": 0,
+          "Chen.claimed": 0,
+          "B.capacity": 25,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.bond": 5000,
+          "B.pending": 0,
+          "David.Base": 0,
+          "David.Reward": 0,
+          "David.lockedBase": 0,
+          "David.lockedReward": 0,
+          "David.cash": 0,
+          "David.claimed": 0,
+          "C.capacity": 25,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.bond": 5000,
+          "C.pending": 0,
+          "Bob.Base": 0,
+          "Bob.Reward": 0,
+          "Bob.lockedBase": 0,
+          "Bob.lockedReward": 0,
+          "Bob.cash": 10000,
+          "Bob.claimed": 0,
+          "D.capacity": 25,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.bond": 5000,
+          "D.pending": 0,
+          "lot1Open": 0,
+          "booking1State": 0,
+          "booking2State": 0
+        }
+      },
+      {
+        "ok": false,
+        "output": "0x08c379a0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000096475706c69636174650000000000000000000000000000000000000000000000",
+        "state": {
+          "limit": 75,
+          "cumulative": 20,
+          "burned": 0,
+          "escrow": 30000,
+          "lots": 0,
+          "bookings": 0,
+          "paused": 0,
+          "Alice.Base": 12,
+          "Alice.Reward": 8,
+          "Alice.lockedBase": 0,
+          "Alice.lockedReward": 0,
+          "Alice.cash": 0,
+          "Alice.claimed": 1,
+          "A.capacity": 25,
+          "A.reserved": 0,
+          "A.delivered": 0,
+          "A.paid": 0,
+          "A.bond": 5000,
+          "A.pending": 0,
+          "Chen.Base": 0,
+          "Chen.Reward": 0,
+          "Chen.lockedBase": 0,
+          "Chen.lockedReward": 0,
+          "Chen.cash": 0,
+          "Chen.claimed": 0,
+          "B.capacity": 25,
+          "B.reserved": 0,
+          "B.delivered": 0,
+          "B.paid": 0,
+          "B.bond": 5000,
+          "B.pending": 0,
+          "David.Base": 0,
+          "David.Reward": 0,
+          "David.lockedBase": 0,
+          "David.lockedReward": 0,
+          "David.cash": 0,
+          "David.claimed": 0,
+          "C.capacity": 25,
+          "C.reserved": 0,
+          "C.delivered": 0,
+          "C.paid": 0,
+          "C.bond": 5000,
+          "C.pending": 0,
+          "Bob.Base": 0,
+          "Bob.Reward": 0,
+          "Bob.lockedBase": 0,
+          "Bob.lockedReward": 0,
+          "Bob.cash": 10000,
+          "Bob.claimed": 0,
+          "D.capacity": 25,
+          "D.reserved": 0,
+          "D.delivered": 0,
+          "D.paid": 0,
+          "D.bond": 5000,
+          "D.pending": 0,
+          "lot1Open": 0,
+          "booking1State": 0,
+          "booking2State": 0
+        }
+      }
+    ],
+    "calls": [
+      {
+        "chainId": 31337,
+        "from": "0x3A5E52348012295D06c1dc1bAc88bBAB24f77723",
+        "to": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "value": "0",
+        "data": "0x1c340aad00000000000000000000000000000000000000000000000000000000000000190000000000000000000000000000000000000000000000000000000000000019000000000000000000000000000000000000000000000000000000000000001900000000000000000000000000000000000000000000000000000000000000190000000000000000000000000000000000000000000000000000000000001388000000000000000000000000000000000000000000000000000000000000138800000000000000000000000000000000000000000000000000000000000013880000000000000000000000000000000000000000000000000000000000001388000000000000000000000000000000000000000000000000000000000000753023ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9000000000000000000000000000000000000000000000000000000006b29bd80"
+      },
+      {
+        "chainId": 31337,
+        "from": "0x59c2E86db7dD6f963DB4c4E0Fdc87197c75b4c1e",
+        "to": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "value": "0",
+        "data": "0x050d1278000000000000000000000000856caab76248212eb2e2e4e7c6afac9d4e8bc995000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000083955b18ac484bc8a377da63762acfe2b66f8619510148fb0ea4d5b5418482c8f57f86a0f08f403bfea01e699cd322248e9e13dc6ac798d21610386174038c67f23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d90000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000006b29bd80"
+      },
+      {
+        "chainId": 31337,
+        "from": "0x59c2E86db7dD6f963DB4c4E0Fdc87197c75b4c1e",
+        "to": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "value": "0",
+        "data": "0x050d1278000000000000000000000000856caab76248212eb2e2e4e7c6afac9d4e8bc995000000000000000000000000000000000000000000000000000000000000000c00000000000000000000000000000000000000000000000000000000000000083955b18ac484bc8a377da63762acfe2b66f8619510148fb0ea4d5b5418482c8f57f86a0f08f403bfea01e699cd322248e9e13dc6ac798d21610386174038c67f23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d90000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000006b29bd80"
+      }
+    ],
+    "logs": [
+      {
+        "address": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "topics": [
+          "0x80066090b927e50aa6a32d65ecaae2feb72a705bc6977a28debc197b11f7baeb",
+          "0x23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000000000000000004b000000000000000000000000000000000000000000000000000000006b29bd80",
+        "event": "Evidence",
+        "args": [
+          "0x23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9",
+          "75",
+          "1797897600"
+        ]
+      },
+      {
+        "address": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "topics": [
+          "0xc3d58168c5ae7397731d063d5bbf3d657854427343f4c083240f7aacaa2d0f62",
+          "0x00000000000000000000000059c2e86db7dd6f963db4c4e0fdc87197c75b4c1e",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x000000000000000000000000856caab76248212eb2e2e4e7c6afac9d4e8bc995"
+        ],
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000065000000000000000000000000000000000000000000000000000000000000000c",
+        "event": "TransferSingle",
+        "args": [
+          "0x59c2E86db7dD6f963DB4c4E0Fdc87197c75b4c1e",
+          "0x0000000000000000000000000000000000000000",
+          "0x856CaAB76248212EB2E2e4e7C6AFaC9d4E8bc995",
+          "101",
+          "12"
+        ]
+      },
+      {
+        "address": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "topics": [
+          "0xc3d58168c5ae7397731d063d5bbf3d657854427343f4c083240f7aacaa2d0f62",
+          "0x00000000000000000000000059c2e86db7dd6f963db4c4e0fdc87197c75b4c1e",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x000000000000000000000000856caab76248212eb2e2e4e7c6afac9d4e8bc995"
+        ],
+        "data": "0x00000000000000000000000000000000000000000000000000000000000000660000000000000000000000000000000000000000000000000000000000000008",
+        "event": "TransferSingle",
+        "args": [
+          "0x59c2E86db7dD6f963DB4c4E0Fdc87197c75b4c1e",
+          "0x0000000000000000000000000000000000000000",
+          "0x856CaAB76248212EB2E2e4e7C6AFaC9d4E8bc995",
+          "102",
+          "8"
+        ]
+      },
+      {
+        "address": "0x916ED71d5313e30d27b165A504Dde42B51fed922",
+        "topics": [
+          "0xf720ec1616959b36c18456ab38551cd11b1af37e625ba3e9247de197322b1fbe",
+          "0x3955b18ac484bc8a377da63762acfe2b66f8619510148fb0ea4d5b5418482c8f",
+          "0x000000000000000000000000856caab76248212eb2e2e4e7c6afac9d4e8bc995"
+        ],
+        "data": "0x000000000000000000000000000000000000000000000000000000000000000c0000000000000000000000000000000000000000000000000000000000000008",
+        "event": "Issued",
+        "args": [
+          "0x3955b18ac484bc8a377da63762acfe2b66f8619510148fb0ea4d5b5418482c8f",
+          "0x856CaAB76248212EB2E2e4e7C6AFaC9d4E8bc995",
+          "12",
+          "8"
+        ]
+      }
+    ]
+  }
+}

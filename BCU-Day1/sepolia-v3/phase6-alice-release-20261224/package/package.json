@@ -1,0 +1,15 @@
+{
+  "name": "bcu-alice-issue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./alice.mjs"
+  },
+  "files": [
+    "alice.mjs"
+  ],
+  "dependencies": {
+    "ethers": "6.15.0"
+  }
+}

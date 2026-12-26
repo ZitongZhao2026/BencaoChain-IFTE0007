@@ -1,0 +1,14 @@
+{
+  "source": "Visible result from the local MetaMask identity page, confirmed by operator report. No proof of signing authority.",
+  "origin": "http://127.0.0.1:18784",
+  "observedUTC": "2026-12-25T15:48:52.241Z",
+  "chainId": 11155111,
+  "accounts": [
+    "0xff91779312f2bd0a21c6878c0b5eff33ad2dd768"
+  ],
+  "matchedRole": "VERIFIER",
+  "scope": "IDENTITY_ONLY",
+  "registrationApproved": false,
+  "submitted": false,
+  "pageManifestSHA256": "95269b67ad46f96e2090bf611d7d6f964d7d4a757339a5b10b3352af5405fe31"
+}

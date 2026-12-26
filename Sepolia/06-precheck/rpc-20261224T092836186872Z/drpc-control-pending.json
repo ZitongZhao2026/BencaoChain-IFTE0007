@@ -1,0 +1,38 @@
+{
+ "provider": "drpc",
+ "url": "https://sepolia.drpc.org",
+ "keys": [
+  "control-pending"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_call",
+   "params": [
+    {
+     "to": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+     "data": "0x7ae176ff"
+    },
+    "pending"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:45.013601+00:00",
+   "finish": "2026-12-24T09:28:45.192360+00:00",
+   "http": "500",
+   "code": 0,
+   "stderr": "",
+   "response": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "error": {
+     "message": "Temporary internal error. Please retry, trace-id: 2b86326e45359e47ba195d751ddb4a0d",
+     "code": 19
+    }
+   }
+  }
+ ]
+}

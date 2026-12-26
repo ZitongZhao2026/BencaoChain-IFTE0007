@@ -1,0 +1,17 @@
+{
+  "result": "ALLOW_ETH_CALL_ONLY",
+  "digest": "0xef064fdc35243077d50368f224d19c91378d1afe5f2ea2c1be9ff4b64fbba06e",
+  "dataHash": "0x160df0d7fc958b8897eb68dd4fd4491ceef5faa784a9736a06489b71f9c39bed",
+  "at": 1797757260,
+  "decoded": [
+    "0x856CaAB76248212EB2E2e4e7C6AFaC9d4E8bc995",
+    "12",
+    "8",
+    "0x3955b18ac484bc8a377da63762acfe2b66f8619510148fb0ea4d5b5418482c8f",
+    "0x57f86a0f08f403bfea01e699cd322248e9e13dc6ac798d21610386174038c67f",
+    "0x23ddee69dd4fb941fb6f26d2ff6318b9850de559a25da2b098f7039e8edd79d9",
+    "1",
+    "1797897600"
+  ],
+  "realExecutionAuthorized": false
+}

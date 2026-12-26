@@ -1,0 +1,42 @@
+{
+  "status": "PARTIAL_SNAPSHOT_STOPPED",
+  "originalStop": "unexpected contract state",
+  "common": {
+    "block": 12409831,
+    "hash": "0x8fd32080bd5059a53e314819e80f2874dac9c3d12eb2064d4d7c4062d7328e81",
+    "estimate": 1354392,
+    "minimumWithMargin": 1625271,
+    "verifierWei": "97986146368428238"
+  },
+  "obs": {
+    "publicnode": {
+      "responses": 47,
+      "attestSimulations": 3,
+      "matchedReadings": 90,
+      "missingReadings": 0
+    },
+    "nodies": {
+      "responses": 45,
+      "attestSimulations": 3,
+      "matchedReadings": 58,
+      "missingReadings": 32
+    },
+    "tenderly": {
+      "responses": 45,
+      "attestSimulations": 3,
+      "matchedReadings": 58,
+      "missingReadings": 32
+    }
+  },
+  "fixedContractPriceLimitWei": "2000000000",
+  "proposedVerifierPriceLimitWei": "1500000000",
+  "pending": [
+    "missing groups",
+    "event history",
+    "closing block and nonce",
+    "fresh two-round gate",
+    "separate human authorization"
+  ],
+  "walletRelease": false,
+  "submitted": false
+}

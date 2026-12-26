@@ -1,0 +1,15 @@
+{
+  "scope": "DEPLOYMENT_ONLY",
+  "requestUTC": "2026-12-20T23:44:44.447366+00:00",
+  "promptSeenUTC": "2026-12-20T23:46:10.300180+00:00",
+  "operatorReportedConfirmation": "Original Chrome deployment page http://127.0.0.1:18768/ after user reported clicking Confirm in MetaMask",
+  "independentApprovalTimestamp": null,
+  "blockUTC": "2026-12-20T23:48:24.000Z",
+  "transaction": "0xa5465443b7d44cf4d2ab9038235fb317270bc08687a24926a6821cd998c7207c",
+  "contract": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "priorCode": "0x",
+  "runtimeBytes": 12177,
+  "receiptsMatched": 2,
+  "authorisedIssuanceEstablished": false,
+  "approvedTokenLifecycleActionEstablished": false
+}

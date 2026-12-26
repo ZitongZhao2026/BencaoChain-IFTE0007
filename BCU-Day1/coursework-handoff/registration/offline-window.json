@@ -1,0 +1,18 @@
+{
+  "scope": "Offline only. Unpopulated storage, identical code. No live confirmation or execution.",
+  "matchedRegroupedBytes": 2528,
+  "serviceGetters": 71,
+  "unchangedGateGetters": 19,
+  "previousRejectionUTC": "2026-12-25T17:58:55.593Z",
+  "measuredInitialMs": 15889,
+  "assumedUpdateMs": [
+    12000,
+    24000
+  ],
+  "projectedWindowsMs": [
+    15889,
+    25333,
+    42000
+  ],
+  "assumption": "Same start phase, regular blocks and two completed checks each 12 seconds apart. No credit before all checks pass."
+}

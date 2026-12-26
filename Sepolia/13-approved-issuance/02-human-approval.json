@@ -1,0 +1,15 @@
+{
+  "mode": "HUMAN_APPROVED_EXECUTION",
+  "executionAuthorized": true,
+  "approverAddress": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "approvedAtUTC": "2026-12-25T19:06:26.053Z",
+  "targetContract": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "method": "issue(address,uint256,uint256,bytes32,bytes32,bytes32,uint256,uint256)",
+  "callDigest": "0xf7bec411bec6113fc6e77197a4d4bca7b7ff56f54171edb6468458cf1835528d",
+  "request": "0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff",
+  "recipient": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+  "allocation": {
+    "base101": 12,
+    "reward102": 8
+  }
+}

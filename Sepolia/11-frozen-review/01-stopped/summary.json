@@ -1,0 +1,116 @@
+{
+  "session": "0xf1ed5a064577f20ccbf76b70ecdc672b15ad110c589a7d326f866da9e146a16b",
+  "scope": "Sepolia v3.5 single read-only diagnostic for Alice G1-03",
+  "startedUTC": "2026-12-24T21:01:36.123Z",
+  "stoppedUTC": "2026-12-24T21:02:50.151Z",
+  "outcome": "STOPPED_AT_PRE_DECISION_CLOSING_TIP",
+  "reason": "stopped: changed closing tip",
+  "first": {
+    "anchor": {
+      "number": 12405349,
+      "hash": "0x0852e41be8c07c81da0454fa4f115f1b3a3039df2ba3cad22c92ebb7b5040ef0",
+      "parentHash": "0xf39a09463868712ce38b07f8c54a2770bee1f7f6edd4922cace7b5b2e33bd6ce",
+      "timestamp": 1798146072,
+      "baseFeePerGas": "124375"
+    },
+    "highest": {
+      "number": 12405350,
+      "hash": "0x499627c2210dd6acbf48a97da7d06a2a2f0c708170fd5f0af6aec596312cf244",
+      "parentHash": "0x0852e41be8c07c81da0454fa4f115f1b3a3039df2ba3cad22c92ebb7b5040ef0",
+      "timestamp": 1798146084,
+      "baseFeePerGas": "124255"
+    },
+    "durationMs": 9060,
+    "quotesWeiPerGas": {
+      "publicnode": "123722",
+      "nodies": "123722",
+      "tenderly": "123722"
+    },
+    "resultsByProvider": {
+      "publicnode": 88,
+      "nodies": 88,
+      "tenderly": 22
+    },
+    "rawDigest": "0xb67c8879f26fc0584b4a76740e64b1cbb9330ba101163014689c921a170fe21a"
+  },
+  "second": {
+    "anchor": {
+      "number": 12405355,
+      "hash": "0x1040defb9439277adfc724473b3e02f0b85bb5592590d7ca181be008ef5b4db4",
+      "parentHash": "0x2828e3093ecbe5216b1f54c719154d3566c0f99d80c5a6584e6023fb2351e89b",
+      "timestamp": 1798146144,
+      "baseFeePerGas": "124519"
+    },
+    "highest": {
+      "number": 12405356,
+      "hash": "0x62168a0d20a635140342dde97873934605e9671caf2149de0702f16366039409",
+      "parentHash": "0x1040defb9439277adfc724473b3e02f0b85bb5592590d7ca181be008ef5b4db4",
+      "timestamp": 1798146156,
+      "baseFeePerGas": "123600"
+    },
+    "durationMs": 9123,
+    "quotesWeiPerGas": {
+      "publicnode": "123602",
+      "nodies": "123602",
+      "tenderly": "124521"
+    },
+    "resultsByProvider": {
+      "publicnode": 88,
+      "nodies": 88,
+      "tenderly": 22
+    },
+    "rawDigest": "0x8a181f0c42c6ac50153d1c3304fef39d91e8c48363d00d5b8cf5009168b9c3c5"
+  },
+  "startGapMs": 61005,
+  "matchedAcrossRounds": true,
+  "viewsPerNodePerRound": 71,
+  "estimateGas": 614225,
+  "issuerNonce": 9,
+  "observedAtFixedBlocks": {
+    "aliceAward": [
+      12,
+      8,
+      false
+    ],
+    "aliceBalances": [
+      0,
+      0
+    ],
+    "requestUsed": false,
+    "cumulative": 0,
+    "limit": 75
+  },
+  "continuity": {
+    "from": 12405349,
+    "to": 12405356,
+    "headers": 8,
+    "events": 0,
+    "allProvidersAgreed": true
+  },
+  "openingTip": {
+    "number": 12405356,
+    "hash": "0x62168a0d20a635140342dde97873934605e9671caf2149de0702f16366039409",
+    "parentHash": "0x1040defb9439277adfc724473b3e02f0b85bb5592590d7ca181be008ef5b4db4",
+    "timestamp": 1798146156,
+    "baseFeePerGas": "123600"
+  },
+  "closing": {
+    "publicnode": {
+      "number": 12405357,
+      "hash": "0x2b786da1c71a2804f6fa213aa08eb782fdc3e1778134ddde6bbde8041f1a6745",
+      "parentHash": "0x62168a0d20a635140342dde97873934605e9671caf2149de0702f16366039409",
+      "timestamp": 1798146168,
+      "baseFeePerGas": "122656"
+    },
+    "nodies": null,
+    "tenderly": null
+  },
+  "limitation": "PublicNode returned the direct successor at the last read. Null means no closing response was archived. The session cannot be reused for approval or execution.",
+  "retries": 0,
+  "approvalRequested": false,
+  "executionAuthorized": false,
+  "walletConnected": false,
+  "signed": false,
+  "submitted": false,
+  "issued": false
+}

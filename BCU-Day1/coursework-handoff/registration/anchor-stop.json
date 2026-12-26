@@ -1,0 +1,32 @@
+{
+  "scope": "HISTORICAL_STOP_ONLY",
+  "startedUTC": "2026-12-25T13:08:57.652Z",
+  "elapsedMs": 1715,
+  "head": {
+    "number": 12409869,
+    "hash": "0xe6a1310a707d36e6ca326b830ec459bb09860c48771c806995822f83592d7d62",
+    "parentHash": "0xb2af74d4bf0f87b249dbca3881a4761df87f76a805d4984ec97c33bc0a52805e",
+    "time": 1798204128
+  },
+  "requestedBlock": 12409868,
+  "results": {
+    "publicnode": {
+      "calls": 5,
+      "blockHash": "0xb2af74d4bf0f87b249dbca3881a4761df87f76a805d4984ec97c33bc0a52805e"
+    },
+    "nodies": {
+      "calls": 4,
+      "blockHash": null
+    },
+    "tenderly": {
+      "calls": 4,
+      "blockHash": "0xb2af74d4bf0f87b249dbca3881a4761df87f76a805d4984ec97c33bc0a52805e"
+    }
+  },
+  "failure": "Nodies returned null for the fixed block",
+  "originalStop": "review expired or stopped",
+  "stateChecks": 0,
+  "simulations": 0,
+  "eventQueries": 0,
+  "release": false
+}

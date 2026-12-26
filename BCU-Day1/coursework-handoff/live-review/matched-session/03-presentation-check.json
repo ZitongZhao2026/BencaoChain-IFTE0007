@@ -1,0 +1,19 @@
+{
+  "timeMs": 1798203117644,
+  "remainingMs": 19011,
+  "unsignedHash": "0x399022fa8324bcd6293e1b4c8edcbfe076197741e137438bc6c2c9fc27012c2e",
+  "wallet": {
+    "latest": "9",
+    "pending": "9",
+    "balance": "1708028573207873807",
+    "gateEmpty": true,
+    "childEmpty": true,
+    "runtime": "0xb07ad05067f753ffece591c01a8baba36c20167c4c8fe2a289790096d0cc072b",
+    "estimate": "37365940"
+  },
+  "seal": "bf88597cde2742c2798bcb4ea3ad5bf705b6014aa17d6c6b4ce094e1fc73a362",
+  "head": "0x9d68a9fba87c099a8e23ea454e115b91fd865070bf2870e0cf2e2776334e047b",
+  "account": "0x9b6e09eaff847d20f299be6824fea336931a06db",
+  "creationHash": "0x3d4030ce4d293c6946a59e8b72ec12f5ba5c85587cd6a24bcf6f66506c1b6261",
+  "scope": "Permission to show the reviewed creation in the wallet only. No signature or receipt observed."
+}

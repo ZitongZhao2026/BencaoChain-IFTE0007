@@ -1,0 +1,32 @@
+{
+ "provider": "tenderly",
+ "url": "https://sepolia.gateway.tenderly.co",
+ "keys": [
+  "balance"
+ ],
+ "requests": [
+  {
+   "jsonrpc": "2.0",
+   "id": 1,
+   "method": "eth_getBalance",
+   "params": [
+    "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "0xbd3db4"
+   ]
+  }
+ ],
+ "attempts": [
+  {
+   "start": "2026-12-24T09:28:36.778763+00:00",
+   "finish": "2026-12-24T09:28:36.830530+00:00",
+   "http": "200",
+   "code": 0,
+   "stderr": "",
+   "response": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": "0x17b422f01445c90f"
+   }
+  }
+ ]
+}

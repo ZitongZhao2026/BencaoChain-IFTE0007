@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import vm from 'node:vm';
+import assert from 'node:assert/strict';
+const load=f=>fs.readFileSync(new URL(f,import.meta.url),'utf8');
+const q=vm.runInNewContext(load('quantities.js')+'\nwalletQuantity',Object.create(null));
+const sample=JSON.parse(load('diagnosis/comparison.json'));
+assert.notEqual(sample.pendingNonce,'0x9');
+for(const v of [sample.latestNonce,sample.pendingNonce])assert.equal(q(v),9n);
+for(const v of [8,10,'0xa','0x8'])assert.notEqual(q(v),9n);
+for(const v of ['9',null,undefined,true,9.2,-1,Number.MAX_SAFE_INTEGER+1,'0x09',{},'0x9 '])assert.throws(()=>q(v));
+console.log('Offline only. Both observed nonces map to 9. Different and malformed inputs cannot match.');

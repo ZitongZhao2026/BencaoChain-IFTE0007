@@ -1,0 +1,52 @@
+{
+  "contract": "0x4600FA8b5ED2FfcFE04D976972242af8Db4431da",
+  "totalCumulativeIssued": "75",
+  "newIssuanceTransactions": [
+    {
+      "recipientName": "Team Bob",
+      "recipientAddress": "0x12D2c18B32CA3280fe81A912FC8197281828c31f",
+      "base101": "12",
+      "reward102": "17",
+      "requestId": "0xcd57519212a93f82dd6ed1c4932843a19f02d4e02e26778ac484000937d8bf74",
+      "txHash": "0xfb1197f00a45a41a28d101f9af08165523f30b5c69df45ef757b8b8a427e07d2",
+      "blockNumber": 12411741,
+      "gasUsed": "499830"
+    },
+    {
+      "recipientName": "Team Carol",
+      "recipientAddress": "0x3BB0218cEfC019411fF4a794ba631AEe849E872b",
+      "base101": "12",
+      "reward102": "14",
+      "requestId": "0xfcc26f08074e1e8a163b012df1f8aed5e564ddd2237a07151b93348c62dda27c",
+      "txHash": "0x62b3b5ded47e865082a9438886b75cc3de4aa6e229eba8a9a27f5726af4bd2ef",
+      "blockNumber": 12411742,
+      "gasUsed": "499842"
+    }
+  ],
+  "allParticipantBalances": [
+    {
+      "name": "Team Alice",
+      "address": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+      "base101": "12",
+      "reward102": "8"
+    },
+    {
+      "name": "Team Bob",
+      "address": "0x12D2c18B32CA3280fe81A912FC8197281828c31f",
+      "base101": "12",
+      "reward102": "17"
+    },
+    {
+      "name": "Team Carol",
+      "address": "0x3BB0218cEfC019411fF4a794ba631AEe849E872b",
+      "base101": "12",
+      "reward102": "14"
+    },
+    {
+      "name": "Buyer (D)",
+      "address": "0x51eB393d83A197b488A286D8b0E71C2d73dc046f",
+      "base101": "0",
+      "reward102": "0"
+    }
+  ]
+}

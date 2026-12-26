@@ -1,0 +1,290 @@
+{
+  "scope": "Offline, public entry held. No wallet or network.",
+  "count": 71,
+  "results": [
+    {
+      "name": "package allowlist",
+      "outcome": "two files, one export"
+    },
+    {
+      "name": "hold",
+      "outcome": "no fee or handoff"
+    },
+    {
+      "name": "subpath labReview",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath enterAlice",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath collect",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath once",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath entry",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath package.json",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath alice.mjs",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath store",
+      "outcome": "not exported"
+    },
+    {
+      "name": "subpath ../phase6-alice-control/entry.mjs",
+      "outcome": "not exported"
+    },
+    {
+      "name": "nodes",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "approval",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "signature",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "signer",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "tx",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "callback",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "clock",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "store",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "provider",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "lab",
+      "outcome": "injection blocked"
+    },
+    {
+      "name": "valid quote shape",
+      "outcome": "offline hold"
+    },
+    {
+      "name": "missing and copied store",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display to frozen callback",
+      "outcome": "one synthetic handoff"
+    },
+    {
+      "name": "repeat and restart",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback chainId",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback from",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback to",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback data",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback value",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback nonce",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback gasLimit",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback maxFeePerGas",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback maxPriorityFeePerGas",
+      "outcome": "blocked"
+    },
+    {
+      "name": "callback extraField",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display chainId",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display from",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display to",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display alice",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display method",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display base",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display reward",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display value",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display nonce",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display gasLimit",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display maxFeePerGas",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display maxPriorityFeePerGas",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display cost",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display cap",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display request",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display schedule",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display proof",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display version",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display proofExpiry",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display deadline",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display block",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display anchor",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display expires",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display callDigest",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display approval",
+      "outcome": "blocked"
+    },
+    {
+      "name": "display data",
+      "outcome": "blocked"
+    },
+    {
+      "name": "identity",
+      "outcome": "blocked"
+    },
+    {
+      "name": "digest",
+      "outcome": "blocked"
+    },
+    {
+      "name": "choice",
+      "outcome": "blocked"
+    },
+    {
+      "name": "displayHash",
+      "outcome": "blocked"
+    },
+    {
+      "name": "extra",
+      "outcome": "blocked"
+    },
+    {
+      "name": "cancel",
+      "outcome": "blocked"
+    },
+    {
+      "name": "during read",
+      "outcome": "blocked"
+    },
+    {
+      "name": "expires",
+      "outcome": "blocked"
+    },
+    {
+      "name": "after reserve",
+      "outcome": "blocked"
+    },
+    {
+      "name": "nonce drift",
+      "outcome": "blocked"
+    }
+  ]
+}
