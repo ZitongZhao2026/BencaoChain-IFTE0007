@@ -1,0 +1,18 @@
+{
+  "tool": "notice",
+  "output": {
+    "notice": {
+      "synthetic": true,
+      "issuedAt": "2026-12-16T16:00:00Z",
+      "centre": "B",
+      "starts": "2026-12-24T00:00:00Z",
+      "ends": "2026-12-25T00:00:00Z",
+      "effect": "all G1 equipment unavailable during maintenance"
+    },
+    "service": [
+      "2027-01-10T00:00:00Z",
+      "2027-01-12T00:00:00Z"
+    ],
+    "overlap": false
+  }
+}

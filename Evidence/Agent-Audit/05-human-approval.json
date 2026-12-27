@@ -1,0 +1,19 @@
+{
+  "source": "Sepolia/15-signed-backing/approve.json",
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "intent": "0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524",
+  "approval": {
+    "step": "approve",
+    "transactionHash": "0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49",
+    "number": 12422652,
+    "time": 1798367916,
+    "hash": "0x3fc6723d43a9cc772891193642d4b719702d39598e76b95602ea4331a33bea53",
+    "nonce": 15,
+    "events": [
+      "HumanApproval"
+    ],
+    "paidWei": "790928508910320",
+    "evidence": "0x2a65704212416f9c7949f3eb193c51e1f0861760dd0c6c9d31370b59d16a5a62"
+  },
+  "scope": "Issuer authorisation on chain. A preview is not consent. Identity of the key operator cannot be inferred."
+}

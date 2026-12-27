@@ -1,0 +1,112 @@
+[
+  {
+    "step": "deploy",
+    "phase": "checking",
+    "time": 1798367316337
+  },
+  {
+    "step": "deploy",
+    "phase": "rechecking",
+    "time": 1798367335043
+  },
+  {
+    "step": "deploy",
+    "phase": "verified",
+    "time": 1798367415101
+  },
+  {
+    "step": "deploy",
+    "phase": "wallet-preview",
+    "time": 1798367415810
+  },
+  {
+    "step": "deploy",
+    "phase": "processing",
+    "time": 1798367482814
+  },
+  {
+    "step": "deploy",
+    "phase": "awaiting-receipt",
+    "time": 1798367482819
+  },
+  {
+    "step": "deploy",
+    "phase": "verified-result",
+    "time": 1798367484
+  },
+  {
+    "step": "approve",
+    "phase": "checking",
+    "time": 1798367628595
+  },
+  {
+    "step": "approve",
+    "phase": "rechecking",
+    "time": 1798367640385
+  },
+  {
+    "step": "approve",
+    "phase": "verified",
+    "time": 1798367712804
+  },
+  {
+    "step": "approve",
+    "phase": "wallet-preview",
+    "time": 1798367713439
+  },
+  {
+    "step": "approve",
+    "phase": "processing",
+    "time": 1798367906707
+  },
+  {
+    "step": "approve",
+    "phase": "awaiting-receipt",
+    "time": 1798367907018
+  },
+  {
+    "step": "approve",
+    "phase": "verified-result",
+    "time": 1798367916
+  },
+  {
+    "step": "execute",
+    "phase": "checking",
+    "time": 1798367984813
+  },
+  {
+    "step": "execute",
+    "phase": "rechecking",
+    "time": 1798367996519
+  },
+  {
+    "step": "execute",
+    "phase": "verified",
+    "time": 1798368068927
+  },
+  {
+    "step": "execute",
+    "phase": "wallet-preview",
+    "time": 1798368069471
+  },
+  {
+    "step": "execute",
+    "phase": "processing",
+    "time": 1798368340401
+  },
+  {
+    "step": "execute",
+    "phase": "awaiting-receipt",
+    "time": 1798368340406
+  },
+  {
+    "step": "execute",
+    "phase": "verified-result",
+    "time": 1798368348
+  },
+  {
+    "step": "execute",
+    "phase": "complete",
+    "time": 1798368384330
+  }
+]

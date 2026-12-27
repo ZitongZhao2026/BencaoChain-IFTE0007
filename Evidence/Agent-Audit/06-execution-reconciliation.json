@@ -1,0 +1,54 @@
+{
+  "source": "Sepolia/15-signed-backing/execute.json",
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "intent": "0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524",
+  "execution": {
+    "step": "execute",
+    "transactionHash": "0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304",
+    "number": 12422684,
+    "time": 1798368348,
+    "hash": "0x6bceef1e003679cdc6ef2885864e4ba95c4630b42d6f0dd72afbb947ab673cfd",
+    "nonce": 16,
+    "events": [
+      "TransferSingle",
+      "TransferSingle",
+      "Issued",
+      "Completed"
+    ],
+    "paidWei": "823364478641745",
+    "evidence": "0xcc7eb7a3fb7d3a99356d785afaff584eb7d7a1eaff8794332022f5db99be081c"
+  },
+  "seconds": 432,
+  "observed": {
+    "approved": {
+      "block": 12422683,
+      "liveLimit": 75,
+      "cumulative": 0,
+      "escrow": 30000,
+      "burned": 0,
+      "used": false,
+      "token101": 0,
+      "token102": 0,
+      "phase": 1,
+      "approvalBlock": 12422652,
+      "expires": 1798369716,
+      "available": 75
+    },
+    "issued": {
+      "block": 12422684,
+      "liveLimit": 75,
+      "cumulative": 20,
+      "escrow": 30000,
+      "burned": 0,
+      "used": true,
+      "token101": 12,
+      "token102": 8,
+      "phase": 2,
+      "approvalBlock": 12422652,
+      "expires": 1798369716,
+      "available": 55
+    }
+  },
+  "unusedBacking": 55,
+  "additionalIssueThroughThisGate": 0
+}

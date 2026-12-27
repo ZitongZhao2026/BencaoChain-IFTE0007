@@ -1,0 +1,424 @@
+{
+  "mode": "Offline Shanghai EVM, simulated sender and time. No broadcast or service.",
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "tokenCodeHash": "0x5aa759ebaa1ad8b245f0b7863f3600d32e867610e7d6432342a0fb1b9d21e88d",
+  "columns": [
+    "Alice101",
+    "Alice102",
+    "Bob102",
+    "AlicePence",
+    "BobPence",
+    "issued",
+    "burned",
+    "escrowPence",
+    "creditPence",
+    "reservedA",
+    "lockedBob102",
+    "deliveredA"
+  ],
+  "original": {
+    "scope": "Archived constructor and approval calls, exact three runtimes. Modelled callers. Local extension through rebooking.",
+    "trace": [
+      {
+        "name": "deploy",
+        "epoch": 1798367484,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Evidence"
+        ]
+      },
+      {
+        "name": "no prior approval",
+        "epoch": 1798367916,
+        "expected": "no earlier live approval",
+        "observed": "no earlier live approval",
+        "events": []
+      },
+      {
+        "name": "approve",
+        "epoch": 1798367916,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "HumanApproval"
+        ]
+      },
+      {
+        "name": "execute",
+        "epoch": 1798368348,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "TransferSingle",
+          "TransferSingle",
+          "Issued",
+          "Completed"
+        ]
+      },
+      {
+        "name": "used approval",
+        "epoch": 1798368348,
+        "expected": "no earlier live approval",
+        "observed": "no earlier live approval",
+        "events": []
+      },
+      {
+        "name": "list",
+        "epoch": 1798368360,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Listed"
+        ]
+      },
+      {
+        "name": "buy",
+        "epoch": 1798368372,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "TransferSingle",
+          "Settled"
+        ]
+      },
+      {
+        "name": "book",
+        "epoch": 1798368384,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Confirmed"
+        ]
+      },
+      {
+        "name": "cancel",
+        "epoch": 1798368396,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Cancelled"
+        ]
+      },
+      {
+        "name": "book",
+        "epoch": 1798368408,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Confirmed"
+        ]
+      }
+    ],
+    "snapshots": [
+      {
+        "stage": "issue",
+        "values": [
+          12,
+          8,
+          0,
+          0,
+          10000,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "sale",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "book",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "stage": "cancel",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "rebook",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          5,
+          5,
+          0
+        ]
+      }
+    ]
+  },
+  "fixture": {
+    "scope": "Test verifier only in Terms.sol and Backing.sol. Same Lifecycle runtime.",
+    "trace": [
+      {
+        "name": "deploy",
+        "epoch": 1798367484,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Evidence"
+        ]
+      },
+      {
+        "name": "no prior approval",
+        "epoch": 1798367916,
+        "expected": "no earlier live approval",
+        "observed": "no earlier live approval",
+        "events": []
+      },
+      {
+        "name": "approve",
+        "epoch": 1798367916,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "HumanApproval"
+        ]
+      },
+      {
+        "name": "execute",
+        "epoch": 1798368348,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "TransferSingle",
+          "TransferSingle",
+          "Issued",
+          "Completed"
+        ]
+      },
+      {
+        "name": "used approval",
+        "epoch": 1798368348,
+        "expected": "no earlier live approval",
+        "observed": "no earlier live approval",
+        "events": []
+      },
+      {
+        "name": "list",
+        "epoch": 1798368360,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Listed"
+        ]
+      },
+      {
+        "name": "buy",
+        "epoch": 1798368372,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "TransferSingle",
+          "Settled"
+        ]
+      },
+      {
+        "name": "book",
+        "epoch": 1798368384,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Confirmed"
+        ]
+      },
+      {
+        "name": "cancel",
+        "epoch": 1798368396,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Cancelled"
+        ]
+      },
+      {
+        "name": "book",
+        "epoch": 1798368408,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "Confirmed"
+        ]
+      },
+      {
+        "name": "17999 seconds",
+        "epoch": 1799557199,
+        "expected": "too early",
+        "observed": "too early",
+        "events": []
+      },
+      {
+        "name": "18000 seconds",
+        "epoch": 1799557200,
+        "expected": "success",
+        "observed": "success",
+        "events": [
+          "TransferSingle",
+          "Fulfilled"
+        ]
+      },
+      {
+        "name": "repeat same delivery",
+        "epoch": 1799557212,
+        "expected": "inactive",
+        "observed": "inactive",
+        "events": []
+      }
+    ],
+    "snapshots": [
+      {
+        "stage": "issue",
+        "values": [
+          12,
+          8,
+          0,
+          0,
+          10000,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "sale",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "book",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "stage": "cancel",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "stage": "rebook",
+        "values": [
+          12,
+          3,
+          5,
+          2750,
+          7250,
+          20,
+          0,
+          30000,
+          0,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "stage": "delivery",
+        "values": [
+          12,
+          3,
+          0,
+          2750,
+          7250,
+          20,
+          5,
+          28000,
+          2000,
+          0,
+          0,
+          5
+        ]
+      }
+    ]
+  }
+}

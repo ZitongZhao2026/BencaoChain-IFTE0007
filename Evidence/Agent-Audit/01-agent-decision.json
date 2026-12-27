@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-27",
+  "agent": "Supervised OpenAI Codex (GPT-6)",
+  "scope": "Retrospective check. The tool views exclude receipts. The reviewer already knew the outcome. No contemporaneous AI decision is inferred.",
+  "calls": [
+    {
+      "call": "node evidence-review.mjs terms",
+      "output": "terms.json"
+    },
+    {
+      "call": "node evidence-review.mjs notice",
+      "output": "notice.json"
+    },
+    {
+      "call": "node evidence-review.mjs inspect",
+      "output": "inspect.json"
+    }
+  ],
+  "rationale": "The backing file references M-17. Its maintenance ended before the January service window. The historical proposal protects all twelve Base hours. Substituting eight would expose four guaranteed hours to resale.",
+  "recommendation": "The historical 12/8 award was suitable for NCT review at the recorded check time. Do not resubmit this consumed request.",
+  "executionAuthorized": false,
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "intent": "0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524"
+}

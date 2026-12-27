@@ -1,0 +1,45 @@
+{
+  "tool": "terms",
+  "output": {
+    "batch": "G1-SIGNED-BACKING",
+    "asOf": "2026-12-26T20:00:00Z",
+    "award": [
+      12,
+      8
+    ],
+    "holder": "alice",
+    "backing": {
+      "id": "G1-SIGNED-BACKING",
+      "version": 1,
+      "synthetic": true,
+      "asOf": "2026-12-26T20:00:00Z",
+      "expires": "2027-01-10T00:00:00Z",
+      "qualifiedFrom": "2027-01-10T00:00:00Z",
+      "qualifiedUntil": "2027-01-12T00:00:00Z",
+      "centres": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "hours": [
+        25,
+        25,
+        25,
+        25
+      ],
+      "bondPence": [
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "escrowPence": 30000,
+      "capacityFeePence": 10000,
+      "bondPerHour": 200,
+      "usePerHour": 400,
+      "bulletin": "M-17",
+      "scope": "Separate synthetic service window, capacity, funds and bonds. No reuse of G1-03, G1-COURSE-DEMO or G1-CONTROLLED-DEMO resources. No physical service or custody."
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 One BCU is the right to request one whole hour of G1 GPU service. A centre keeps its equipment. Base (101) protects a minimum allocation. Only Reward (102) can move through a sale. This prototype uses synthetic records, test assets and a model of sterling settlement.
 
-**Start with the [narrated walkthrough](Walkthrough.mp4)** (4 min 15 s, H.264/AAC) and the [public evidence](Sepolia/13-approved-issuance/05-chain-replay.json). The submitted ZIP is the definitive implementation snapshot. No wallet, signing key, paid provider or AI account is needed to review it.
+**Start with the [narrated walkthrough](Walkthrough.mp4)** (4 min 49 s, H.264/AAC) and the [public evidence](Sepolia/13-approved-issuance/05-chain-replay.json). The submitted ZIP is the definitive implementation snapshot. No wallet, signing key, paid provider or AI account is needed to review it.
 
 | Time | Demonstration | Evidence |
 |---|---|---|
@@ -13,7 +13,13 @@ One BCU is the right to request one whole hour of G1 GPU service. A centre keeps
 | 02:33 | Adverse cases | [Agent matrix](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/matrix.md) |
 | 02:50 | Proposed BCU-2 allocation | [Scenario only](token_allocation_pie.png) and [replay comparison](verification.json) |
 | 03:07 | Registration mismatch and independent approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
-| 03:58 | Offline verification | [Replay script](BCU-Day1/signed-backing/replay-public.mjs) |
+| 03:58 | Historical proposals and retrospective review | [Evidence index](Evidence/Agent-Audit/) |
+| 04:15 | Integrated local service test | [Test scope and results](Evidence/Integration/) |
+| 04:32 | Offline verification | [Replay script](BCU-Day1/signed-backing/replay-public.mjs) |
+
+## Evidence guide for the revised submission
+
+Read the [agent evidence index](Evidence/Agent-Audit/README.md) for original calls, the separate rejection, the public decision and the later review. [Integration results](Evidence/Integration/README.md) distinguish the unchanged contracts through rebooking from the test verifier used for delivery. Appendix E gives the corresponding observations. The earlier project notes below remain historical records.
 
 ## Separate Sepolia trials
 
@@ -29,7 +35,7 @@ All records below use chain 11155111. Each trial has its own budget, service per
 | [Prior approval](https://sepolia.etherscan.io/tx/0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49) | 12,422,652 | HumanApproval | [Three-node reads](Sepolia/15-signed-backing/approve.json) |
 | [Execution](https://sepolia.etherscan.io/tx/0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304) | 12,422,684 | TransferSingle, TransferSingle, Issued, Completed | [Three-node reads](Sepolia/15-signed-backing/execute.json) |
 
-Approval contract [0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd](https://sepolia.etherscan.io/address/0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd) and token [0xb2F3738f19BCd9c401b6534921b9723BF47b9579](https://sepolia.etherscan.io/address/0xb2F3738f19BCd9c401b6534921b9723BF47b9579). The approval left balances unchanged. After 432 seconds, execution consumed the same request. Alice received 12 Base and 8 Reward. Issued units rose from 0 to 20, leaving 55 of 75 available. The two issuer transactions prove the order of authorisations. They cannot establish who controlled the key or guarantee delivery.
+Approval contract [0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd](https://sepolia.etherscan.io/address/0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd) and token [0xb2F3738f19BCd9c401b6534921b9723BF47b9579](https://sepolia.etherscan.io/address/0xb2F3738f19BCd9c401b6534921b9723BF47b9579). The approval left balances unchanged. After 432 seconds, execution consumed the same request. Alice received 12 Base and 8 Reward. Issued units rose from 0 to 20, leaving 55 hours of unused backing. The approval contract entered Used and permits zero further issues. Archived fields labelled available or remaining measure the backing limit less cumulative issuance. The two issuer transactions prove the order of authorisations. They cannot establish who controlled the key or guarantee delivery.
 
 The [balance comparison](Sepolia/15-signed-backing/balances.json) decodes the states immediately before and after issue. The [deployment](Sepolia/15-signed-backing/explorer/deploy.jpg), [approval](Sepolia/15-signed-backing/explorer/approve.jpg) and [issue](Sepolia/15-signed-backing/explorer/execute.jpg) images are original Etherscan captures. The corresponding JSON extracts record selected fields, URLs and retrieval times. The issuer reported personally confirming each wallet request. The independent on-chain evidence consists of the signed transactions and their events.
 
@@ -45,7 +51,14 @@ node signed-backing/replay-public.mjs > ../signed-replay.json
 diff -u ../Sepolia/15-signed-backing/replay.json ../signed-replay.json
 node signed-backing/balance-audit.mjs > ../balances-check.json
 diff -u ../Sepolia/15-signed-backing/balances.json ../balances-check.json
+npm ci --prefix signed-backing --ignore-scripts --no-audit --no-fund
+cd ..
+node Evidence/Agent-Audit/verify-evidence.mjs
+node BCU-Day1/signed-backing/integrated.mjs > integrated-check.json
+diff -u Evidence/Integration/results.json integrated-check.json
 ```
+
+Both lockfiles are needed for the integrated test. Compare the audit output with [verification.txt](Evidence/Agent-Audit/verification.txt). The integrated result should match byte for byte. All commands above use archived data after installation.
 
 The [offline verifier](BCU-Day1/signed-backing/replay-public.mjs) rebuilds the message from the public deployment input and checks the verifier signature. It reconstructs all three issuer transactions, matches block links, costs and events, then compares the recorded responses to the expected contract state. Each deployed state includes 71 token and 22 approval checks. A successful comparison produces no differences. See [the replay](Sepolia/15-signed-backing/replay.json) and [the isolated rehearsal](BCU-Day1/signed-backing/offline/guarded-rehearsal.json). The rehearsal substitutes a public test vector and is separate from the live data.
 

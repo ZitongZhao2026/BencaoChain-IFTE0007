@@ -1,0 +1,4 @@
+deploy matched original proposal, wallet preview, archived call and event(s): 12422618 Evidence
+approve matched original proposal, wallet preview, archived call and event(s): 12422652 HumanApproval
+execute matched original proposal, wallet preview, archived call and event(s): 12422684 TransferSingle,TransferSingle,Issued,Completed
+Matched three providers, 432 seconds, 0/0 to 12/8, used false to true. Separate refusal retained.

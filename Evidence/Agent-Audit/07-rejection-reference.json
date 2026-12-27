@@ -1,0 +1,5 @@
+{
+  "batch": "G1-03",
+  "path": "Sepolia/03-rejection/02-wallet-rejection.txt",
+  "scope": "Separate wallet rejection. Not a rejection of the later signed-backing request."
+}

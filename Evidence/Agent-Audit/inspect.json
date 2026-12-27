@@ -1,0 +1,23 @@
+{
+  "tool": "inspect",
+  "output": {
+    "chain": 11155111,
+    "operator": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "gate": "0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd",
+    "token": "0xb2F3738f19BCd9c401b6534921b9723BF47b9579",
+    "recipient": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+    "method": "approveAlice",
+    "award": [
+      12,
+      8
+    ],
+    "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+    "intent": "0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524",
+    "proof": "0xe1c571e434d90d35820bfa8e857ed3e6e05906448b7969c5f2b95b3cd2318a59",
+    "cap": 75,
+    "decision": "AUTHORIZED_PREVIEW_ONLY_WALLET_DECIDES",
+    "checkedAt": 1798367712771,
+    "validUntil": 1798368480,
+    "scope": "historical preview only"
+  }
+}

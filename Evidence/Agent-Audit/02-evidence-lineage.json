@@ -1,0 +1,11 @@
+{
+  "originalLocalFileHashes": {
+    "deploy-handoff.json": "25fc9ef8d0b4c9c701395c1d0bdf797e2dcaece0943de95c95fd6b1c1345d5c2",
+    "approve-handoff.json": "a810f61d5b0c3843c58c643f8a9e659e44fdd94f5dc33d8b6bf7da5b1ab9cfb3",
+    "execute-handoff.json": "56d9a6d019320493df5fc1fde37a6610fa8f2ca3de9a5de9b80040949ecbf4ff",
+    "desk-1798367298846.jsonl": "f287530bb4e5d9b0534947f10daeee2985f82ac88da20f57733f434bbe6a47df",
+    "desk-1798367589195.jsonl": "13349b130a9d611dddc862b0d4330e82934b740f1224f43110c7ae291c954112"
+  },
+  "extraction": "Only proposal and review from each handoff pin, and step, phase and time from non-ready desk events. Machine objects matched the archived data. The confirmed pin adds the transaction hash. Source hashes are provenance notes, not third-party timestamps.",
+  "time": "Epoch milliseconds except verified-result which uses block seconds."
+}
