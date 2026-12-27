@@ -1,0 +1,136 @@
+{
+  "batch": "G1-CONTROLLED-DEMO",
+  "scope": "PUBLIC_READ_ONLY_FEASIBILITY",
+  "start": 1798245330034,
+  "hosts": {
+    "publicnode": "ethereum-sepolia-rpc.publicnode.com",
+    "nodies": "ethereum-sepolia-public.nodies.app",
+    "tenderly": "sepolia.gateway.tenderly.co"
+  },
+  "approval": false,
+  "executionAuthorized": false,
+  "wallet": false,
+  "signatures": 0,
+  "submissions": 0,
+  "passed": true,
+  "anchor": {
+    "number": 12413058,
+    "hash": "0xd42284bc207a3b043a21550bc989faca0b0945e2789de8cfa795fb16118cd726",
+    "parentHash": "0x548faae5b1d16a8612244107c0ddbd84aff5a0a2225d462bed1dd1641846a7a2",
+    "time": 1798245312,
+    "gasLimit": 200000000,
+    "baseFee": 726
+  },
+  "accounts": {
+    "nct": {
+      "nonce": 13,
+      "balance": "1670957889953818475"
+    },
+    "verifier": {
+      "nonce": 1,
+      "balance": "97986146368428238"
+    }
+  },
+  "candidate": {
+    "gate": "0x0C8585a9535535a606478DBAaA8fbf91E4A7A023",
+    "token": "0xAd16DfA0EB7B8D8B86841d6C764D38F536f18F68",
+    "gateCodeHash": "0x11e5abaa9ecf49c6e93c4dd8c84e8a42834bcc0ed2d022992f63aae8f97efc5b",
+    "tokenCodeHash": "0x6ec6e0218da875985483b36968e0b2c1faf88888692ba07abfbc7312bfa93d67",
+    "request": "0xcf67313339fc8354018edfaa06e82c2400733b493abb97ad5937850e36e1099d",
+    "intent": "0x8a174a0cfc6428890f7221b4fc70c5fe61e8cb55cb21b510f35115cd088aa281",
+    "initHash": "0xdc3c3436f588c2e4e54aeff7a354f2a5267c89a1095822d5199e4e8aeb636389"
+  },
+  "quotes": {
+    "publicnode": {
+      "estimate": 37832552,
+      "quote": 730
+    },
+    "nodies": {
+      "estimate": 37832552,
+      "quote": 730
+    },
+    "tenderly": {
+      "estimate": 37832552,
+      "quote": 730
+    }
+  },
+  "budget": {
+    "deployLimit": 45399063,
+    "deploymentWei": "90798126000000000",
+    "nctAll": "0.096798126",
+    "verifierAll": "0.0027",
+    "deploymentDigest": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e"
+  },
+  "deploymentMatched": true,
+  "counterfactual": {
+    "anchor": {
+      "number": 12413060,
+      "hash": "0x55374276521d0b109b1814d36ebd36528d4baed508f1ac4bd4a0669d6635fd78",
+      "parentHash": "0xe1ca8b451ca6289a9517e52749d94e21a7f139c463b7b669ec157a0322c6e57a",
+      "time": 1798245336,
+      "gasLimit": 200000000,
+      "baseFee": 728
+    },
+    "description": "NOT real registration or approval. Runtime and storage from isolated EVM. Header references model the prior block only.",
+    "nodes": {
+      "publicnode": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000
+        }
+      },
+      "nodies": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000
+        }
+      },
+      "tenderly": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000
+        }
+      }
+    }
+  },
+  "closing": {
+    "number": 12413060,
+    "hash": "0x55374276521d0b109b1814d36ebd36528d4baed508f1ac4bd4a0669d6635fd78",
+    "parentHash": "0xe1ca8b451ca6289a9517e52749d94e21a7f139c463b7b669ec157a0322c6e57a",
+    "time": 1798245336,
+    "gasLimit": 200000000,
+    "baseFee": 728
+  },
+  "allFutureCallsModeled": true,
+  "status": "READ_ONLY_PREFLIGHT_PASS",
+  "finish": 1798245358304,
+  "logHashes": {
+    "publicnode": "4c93f7b7a7fc83389e4b15ef18cf8a0347933c5e4171c9875fca2a9e2ed7ecc5",
+    "nodies": "006cb0662589c1921a444fa9858c6aeceae34909b78b378a945f4efa485f74f3",
+    "tenderly": "1a8945b596c2b1268a1f26ae97b88640d08ad06a041144bdb5476a5932642690"
+  }
+}

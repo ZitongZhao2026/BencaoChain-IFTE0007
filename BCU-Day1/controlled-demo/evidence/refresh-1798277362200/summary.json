@@ -1,0 +1,75 @@
+{
+  "mode": "DEPLOYMENT_READ_ONLY_TRIAL",
+  "wallet": false,
+  "approved": false,
+  "submissions": 0,
+  "passed": true,
+  "rounds": [
+    {
+      "head": {
+        "number": 12415540,
+        "hash": "0x27087239ec65ff11fd660e1dd82008f751698c63ae694376201ab984c5377ffd",
+        "parentHash": "0xfc823861dd63bead9d8e02ae9aff9108e6e809684b722832d1a2d89a56a8d115",
+        "time": 1798277340,
+        "gasLimit": 200000000,
+        "baseFee": 12234
+      },
+      "started": 1798277362200,
+      "finished": 1798277376516,
+      "digest": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e",
+      "checks": [
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 11511
+        },
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 11511
+        },
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 11511
+        }
+      ]
+    },
+    {
+      "head": {
+        "number": 12415545,
+        "hash": "0xccb09806165421b48752197ef35003ad93187ea4fdf2a21e3af753fcccaff97e",
+        "parentHash": "0xc28d04a510fd19f24ed6a6da4e13e1ec6f7b68e0fd1aaa72749ee8861e615e4a",
+        "time": 1798277400,
+        "gasLimit": 199804307,
+        "baseFee": 12967
+      },
+      "started": 1798277423254,
+      "finished": 1798277437890,
+      "digest": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e",
+      "checks": [
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 13352
+        },
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 13352
+        },
+        {
+          "balance": "0x17306f590955676b",
+          "gas": 37832552,
+          "quote": 12612
+        }
+      ]
+    }
+  ],
+  "reviewHash": "0x1aaae63e2656f0f574ba311f7a64236702ca751d2db51b79d674ee680be6dc55",
+  "logHashes": {
+    "publicnode": "37fae1a67307e59d5578ca237e34c1df645203472e4fd74b5d0f5596e497a5a1",
+    "nodies": "73c8e5a964c06311f5110e7bba8817de31e56bd220c52b30638846501919e511",
+    "tenderly": "a655dfff6f0c576486cb40d6e3c5a9dec8eff3c9733608c885715d857e51223f"
+  }
+}

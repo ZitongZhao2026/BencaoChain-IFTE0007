@@ -1,0 +1,21 @@
+{
+  "mode": "OFFLINE_COMPARISONS_ONLY",
+  "wallet": false,
+  "approval": false,
+  "signed": false,
+  "submission": false,
+  "previousNctReceiptReplayed": "0xe4b9aa1eb99517f7c4f5b5534609d10ba89b98f3185f6ff7da9974ccea44df98",
+  "previousVerifierEnvelopeWasDifferent": true,
+  "priorDelegationMatched": true,
+  "absentProofStopsDeployment": true,
+  "nonType2Rejected": true,
+  "verifiedClientComparisons": [
+    "typed message",
+    "approval",
+    "execution"
+  ],
+  "changedNonceAndNonzeroValueRejected": true,
+  "unsignedDigest": "0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9",
+  "preflightBlock": 12418765,
+  "modeledStates": 93
+}

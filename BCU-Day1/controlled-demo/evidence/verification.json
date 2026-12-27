@@ -1,0 +1,92 @@
+{
+  "mode": "OFFLINE_ARCHIVE_REPLAY",
+  "baseline": "evidence/read-1798274218864",
+  "history": {
+    "deployment": {
+      "hash": "0xaa9c1ce1c3d6c6420b75c9cb6b13e873bd073188b5b48551f5e17f6e974042ed",
+      "nonce": 9
+    },
+    "prior": [
+      {
+        "nonce": 10,
+        "hash": "0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4",
+        "block": 12411523,
+        "recipient": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+        "base": 12,
+        "reward": 8
+      },
+      {
+        "nonce": 11,
+        "hash": "0xfb1197f00a45a41a28d101f9af08165523f30b5c69df45ef757b8b8a427e07d2",
+        "block": 12411741,
+        "recipient": "0x12D2c18B32CA3280fe81A912FC8197281828c31f",
+        "base": 12,
+        "reward": 17
+      },
+      {
+        "nonce": 12,
+        "hash": "0x62b3b5ded47e865082a9438886b75cc3de4aa6e229eba8a9a27f5726af4bd2ef",
+        "block": 12411742,
+        "recipient": "0x3BB0218cEfC019411fF4a794ba631AEe849E872b",
+        "base": 12,
+        "reward": 14
+      }
+    ],
+    "nextNct": 13
+  },
+  "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+  "proof": "0x0518aefb58597163b4819550828afd3a6f2198742f1232361b38cda0f293a349",
+  "proposal": {
+    "step": "deploy",
+    "from": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "type": 2,
+    "chainId": 11155111,
+    "nonce": 13,
+    "to": null,
+    "value": 0,
+    "gasLimit": 45399063,
+    "maxFeePerGas": "2000000000",
+    "maxPriorityFeePerGas": "1000000000",
+    "accessList": [],
+    "request": "0xcf67313339fc8354018edfaa06e82c2400733b493abb97ad5937850e36e1099d",
+    "intent": "0x8a174a0cfc6428890f7221b4fc70c5fe61e8cb55cb21b510f35115cd088aa281",
+    "maximumWei": "90798126000000000",
+    "unsignedHash": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e",
+    "initHash": "0xdc3c3436f588c2e4e54aeff7a354f2a5267c89a1095822d5199e4e8aeb636389"
+  },
+  "nodes": {
+    "publicnode": {
+      "reads": 81,
+      "deployRuntimeMatches": 3,
+      "virtualChecks": [
+        91,
+        91,
+        91
+      ],
+      "virtualExecuteCheck": true
+    },
+    "nodies": {
+      "reads": 81,
+      "deployRuntimeMatches": 3,
+      "virtualChecks": [
+        91,
+        91,
+        91
+      ],
+      "virtualExecuteCheck": true
+    },
+    "tenderly": {
+      "reads": 81,
+      "deployRuntimeMatches": 3,
+      "virtualChecks": [
+        91,
+        91,
+        91
+      ],
+      "virtualExecuteCheck": true
+    }
+  },
+  "modelStops": 21,
+  "approvalGranted": false,
+  "transactionsSent": 0
+}

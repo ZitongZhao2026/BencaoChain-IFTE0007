@@ -1,0 +1,96 @@
+{
+  "review": {
+    "head": {
+      "number": 12409788,
+      "hash": "0x9d68a9fba87c099a8e23ea454e115b91fd865070bf2870e0cf2e2776334e047b",
+      "parentHash": "0xa17380627c4e24e8fa37ffb803930de895d6ca319906b718e4b0bccc89760dc7",
+      "timestamp": 1798203108,
+      "gasLimit": 200000000,
+      "baseFee": "50"
+    },
+    "pathRows": [
+      {
+        "number": 12409781,
+        "hash": "0x5c550b6e917c008d995e679219ad182204409663d7c9dc7a8cfdcd2e03677cc9",
+        "parentHash": "0xa3511c014b122da8550e5a18e07eb427d1f5b53ec65f614053e844f77f9b7337",
+        "timestamp": 1798203024,
+        "gasLimit": 200000000,
+        "baseFee": "54"
+      },
+      {
+        "number": 12409782,
+        "hash": "0xe1b40cf8c2fd70bf2a60d5b40631d250f0fb09b43fdc3c017927e6fc437cc1ef",
+        "parentHash": "0x5c550b6e917c008d995e679219ad182204409663d7c9dc7a8cfdcd2e03677cc9",
+        "timestamp": 1798203036,
+        "gasLimit": 200000000,
+        "baseFee": "54"
+      },
+      {
+        "number": 12409783,
+        "hash": "0x98d3202cf0c723cbc1849e62b4801d751fcc7bfcd58875113e535ea0cf880092",
+        "parentHash": "0xe1b40cf8c2fd70bf2a60d5b40631d250f0fb09b43fdc3c017927e6fc437cc1ef",
+        "timestamp": 1798203048,
+        "gasLimit": 200000000,
+        "baseFee": "53"
+      },
+      {
+        "number": 12409784,
+        "hash": "0x75424501709e69f310164aa83795d644456299b5c391b59939596228c1bb604f",
+        "parentHash": "0x98d3202cf0c723cbc1849e62b4801d751fcc7bfcd58875113e535ea0cf880092",
+        "timestamp": 1798203060,
+        "gasLimit": 200000000,
+        "baseFee": "53"
+      },
+      {
+        "number": 12409785,
+        "hash": "0x8cd72e71eb1943980acf7741fdfc8711919953efef9209ae2660c5ed46979cd4",
+        "parentHash": "0x75424501709e69f310164aa83795d644456299b5c391b59939596228c1bb604f",
+        "timestamp": 1798203072,
+        "gasLimit": 199804689,
+        "baseFee": "52"
+      },
+      {
+        "number": 12409786,
+        "hash": "0x871b834618d881b077d66309ff89e222e44e130fa85aafc432252729e09f0dfd",
+        "parentHash": "0x8cd72e71eb1943980acf7741fdfc8711919953efef9209ae2660c5ed46979cd4",
+        "timestamp": 1798203084,
+        "gasLimit": 199999809,
+        "baseFee": "51"
+      },
+      {
+        "number": 12409787,
+        "hash": "0xa17380627c4e24e8fa37ffb803930de895d6ca319906b718e4b0bccc89760dc7",
+        "parentHash": "0x871b834618d881b077d66309ff89e222e44e130fa85aafc432252729e09f0dfd",
+        "timestamp": 1798203096,
+        "gasLimit": 200000000,
+        "baseFee": "50"
+      },
+      {
+        "number": 12409788,
+        "hash": "0x9d68a9fba87c099a8e23ea454e115b91fd865070bf2870e0cf2e2776334e047b",
+        "parentHash": "0xa17380627c4e24e8fa37ffb803930de895d6ca319906b718e4b0bccc89760dc7",
+        "timestamp": 1798203108,
+        "gasLimit": 200000000,
+        "baseFee": "50"
+      }
+    ],
+    "firstMs": 1798203045652,
+    "secondMs": 1798203106655,
+    "firstAnchor": {
+      "number": 12409781,
+      "hash": "0x5c550b6e917c008d995e679219ad182204409663d7c9dc7a8cfdcd2e03677cc9",
+      "parentHash": "0xa3511c014b122da8550e5a18e07eb427d1f5b53ec65f614053e844f77f9b7337",
+      "timestamp": 1798203024,
+      "gasLimit": 200000000,
+      "baseFee": "54"
+    },
+    "balance": "0x17b422f01445c90f",
+    "estimate": "0x23a28b4",
+    "checkedMs": 1798203117161,
+    "expiresMs": 1798203136655,
+    "creationHash": "0x3d4030ce4d293c6946a59e8b72ec12f5ba5c85587cd6a24bcf6f66506c1b6261",
+    "maxCostWei": "89678256000000000",
+    "status": "READS_ONLY_NO_WALLET_RELEASE"
+  },
+  "sha256": "bf88597cde2742c2798bcb4ea3ad5bf705b6014aa17d6c6b4ce094e1fc73a362"
+}

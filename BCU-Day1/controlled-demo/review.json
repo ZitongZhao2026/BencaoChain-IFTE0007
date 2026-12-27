@@ -1,0 +1,135 @@
+{
+  "status": "OFFLINE_PREPARATION_ONLY",
+  "walletAccess": false,
+  "executionAuthorized": false,
+  "independentOf": [
+    "G1-03",
+    "G1-COURSE-DEMO"
+  ],
+  "batch": "G1-CONTROLLED-DEMO",
+  "dates": {
+    "id": "G1-CONTROLLED-DEMO",
+    "purpose": "SEPARATE_SYNTHETIC_COURSE_DEMONSTRATION",
+    "network": "Sepolia",
+    "chainId": 11155111,
+    "synthetic": true,
+    "asOf": "2026-12-26T00:00:00Z",
+    "tradeEnd": "2027-01-05T12:00:00Z",
+    "cancelEnd": "2027-01-06T12:00:00Z",
+    "bookEnd": "2027-01-08T00:00:00Z",
+    "deliveryEnd": "2027-01-10T00:00:00Z",
+    "issueBefore": "2027-01-05T12:00:00Z",
+    "holders": [
+      "alice",
+      "chen",
+      "david",
+      "bob"
+    ],
+    "awards": [
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "ids": [
+      101,
+      102
+    ],
+    "buyerPence": 10000,
+    "allowedIssue": "alice",
+    "unit": "One synthetic G1 service hour. Separate capacity and budget. No claim on another batch.",
+    "specification": {
+      "durationSeconds": 3600,
+      "minimumDeviceMemoryGiB": 24,
+      "reference": "One dedicated reference device on a fixed synthetic workload, throughput at least the calibrated reference rate.",
+      "interruption": "Replace any interrupted hour in full. Count only verified complete hours.",
+      "status": "Proposed service terms only. Neither hardware nor benchmark performance was measured."
+    }
+  },
+  "terms": {
+    "approvalSeconds": 1800,
+    "reviewSeconds": 900,
+    "chainId": 11155111,
+    "batchID": "0xc7fbf8daf3bc67ce6b406aba9f7175ac7ebd8b089987b30466ac4d76c2212bb9",
+    "schedule": "0xd0edd4ed2890c97940ce74482ef1e9c33048f3a200770a7fbe8e1454775dbc31",
+    "proof": "0x0518aefb58597163b4819550828afd3a6f2198742f1232361b38cda0f293a349",
+    "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+    "alice": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+    "base": 12,
+    "reward": 8,
+    "cap": 75,
+    "escrowPence": 30000,
+    "deadline": 1799150400,
+    "proofExpiry": 1799366400,
+    "gasLimit": 1500000,
+    "maxFeePerGas": "2000000000",
+    "maxPriorityFeePerGas": "1000000000",
+    "maxCostWei": "3000000000000000"
+  },
+  "budgetStatus": "PROPOSED_NOT_APPROVED",
+  "compilation": {
+    "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+    "evm": "shanghai",
+    "runs": 200,
+    "gate": {
+      "initBytes": 26412,
+      "runtimeBytes": 10693,
+      "creationHash": "0xdc3c3436f588c2e4e54aeff7a354f2a5267c89a1095822d5199e4e8aeb636389"
+    },
+    "token": {
+      "initBytes": 14139,
+      "runtimeBytes": 12428,
+      "creationHash": "0xef0a4fce31c9f827b993488d9023cd858db60321a2d99fca1c92804d5166268a"
+    },
+    "sourceSHA256": "8fc6f194fb23a2db831e92fcf05570c7111dfa3e75e1a153c4bd80a4f8052c4f",
+    "termsSHA256": "74e54d7926edb25683aed62c8c73ff690154850c6474d653813f7d074332fd5e",
+    "warnings": []
+  },
+  "requiredOrder": [
+    "NCT creates the handoff and its child in one deployment",
+    "Verifier independently registers backing on the child",
+    "NCT approves the exact intent in a separate block",
+    "NCT executes after verification of the prior approval"
+  ],
+  "expectedOnly": {
+    "before": {
+      "alice": [
+        0,
+        0
+      ],
+      "cumulative": 0,
+      "available": 75,
+      "claimed": false,
+      "used": false
+    },
+    "after": {
+      "alice": [
+        12,
+        8
+      ],
+      "cumulative": 20,
+      "available": 55,
+      "claimed": true,
+      "used": true
+    }
+  },
+  "absent": [
+    "current node checks",
+    "wallet approval",
+    "receipts",
+    "actual post-state"
+  ]
+}

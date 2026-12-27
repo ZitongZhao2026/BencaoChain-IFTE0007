@@ -1,0 +1,67 @@
+{
+  "scope": "DEPLOYMENT_ONLY",
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "operator": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "batch": "G1-CONTROLLED-DEMO",
+  "approvedDigest": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e",
+  "decisionUTC": "2026-12-26T09:34:31.665Z",
+  "decisionRecordSHA256": "3f686741dfc3b5313ed9b7f6983a6fc7018179acdd3b3111caf426e962c9cfc9",
+  "handoffUTC": "2026-12-26T09:40:28.654Z",
+  "walletReturnedUTC": "2026-12-26T09:41:40.484Z",
+  "includedUTC": "2026-12-26T09:41:48.000Z",
+  "hash": "0xe4b9aa1eb99517f7c4f5b5534609d10ba89b98f3185f6ff7da9974ccea44df98",
+  "block": 12415600,
+  "blockHash": "0x828f072b8a9683ff75d145d762ae4f2cd4b964f599a2ce97657c7b09dadd22b6",
+  "nonce": 13,
+  "maximumFeeSepoliaETH": "0.090798126",
+  "actualFeeSepoliaETH": "0.0375338493993515",
+  "valueWei": 0,
+  "approvalContract": "0x0C8585a9535535a606478DBAaA8fbf91E4A7A023",
+  "tokenContract": "0xAd16DfA0EB7B8D8B86841d6C764D38F536f18F68",
+  "codeHashes": [
+    "0x11e5abaa9ecf49c6e93c4dd8c84e8a42834bcc0ed2d022992f63aae8f97efc5b",
+    "0x6ec6e0218da875985483b36968e0b2c1faf88888692ba07abfbc7312bfa93d67"
+  ],
+  "checksPerProvider": 91,
+  "expectedAndVerified": {
+    "gatePhase": "Pending",
+    "proofRegistered": false,
+    "liveLimit": 0,
+    "escrow": 0,
+    "cumulative": 0,
+    "aliceBase": 0,
+    "aliceReward": 0,
+    "requestUsed": false,
+    "issuanceApproved": false
+  },
+  "nodes": [
+    {
+      "node": "publicnode",
+      "reads": 10,
+      "success": true,
+      "successorHash": "0xa7187fbb8a1375063053df1d0c1a678e4ef16c7ca0034812e3ee6ab95b427150",
+      "gasUsed": 37533500,
+      "effectiveGasPriceWei": 1000009309,
+      "events": 0
+    },
+    {
+      "node": "nodies",
+      "reads": 10,
+      "success": true,
+      "successorHash": "0xa7187fbb8a1375063053df1d0c1a678e4ef16c7ca0034812e3ee6ab95b427150",
+      "gasUsed": 37533500,
+      "effectiveGasPriceWei": 1000009309,
+      "events": 0
+    },
+    {
+      "node": "tenderly",
+      "reads": 10,
+      "success": true,
+      "successorHash": "0xa7187fbb8a1375063053df1d0c1a678e4ef16c7ca0034812e3ee6ab95b427150",
+      "gasUsed": 37533500,
+      "effectiveGasPriceWei": 1000009309,
+      "events": 0
+    }
+  ]
+}

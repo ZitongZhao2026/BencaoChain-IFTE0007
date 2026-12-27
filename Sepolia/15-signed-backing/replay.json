@@ -1,0 +1,65 @@
+{
+  "network": 11155111,
+  "batch": "G1-SIGNED-BACKING",
+  "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+  "digest": "0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9",
+  "proof": "0xe1c571e434d90d35820bfa8e857ed3e6e05906448b7969c5f2b95b3cd2318a59",
+  "gate": "0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd",
+  "token": "0xb2F3738f19BCd9c401b6534921b9723BF47b9579",
+  "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "recipient": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "intent": "0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524",
+  "records": [
+    {
+      "step": "deploy",
+      "transactionHash": "0xaf3175af8cea82a54dd5e839caf40f76c7ef9b9a35fd2e981fdcf4d01238adcd",
+      "number": 12422618,
+      "time": 1798367484,
+      "hash": "0x6315e8e46f4411fc5523335ed9195d1ca19c6f4301313e7fbcc503fc714b07ce",
+      "nonce": 14,
+      "events": [
+        "Evidence"
+      ],
+      "paidWei": "40203243748563168",
+      "evidence": null
+    },
+    {
+      "step": "approve",
+      "transactionHash": "0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49",
+      "number": 12422652,
+      "time": 1798367916,
+      "hash": "0x3fc6723d43a9cc772891193642d4b719702d39598e76b95602ea4331a33bea53",
+      "nonce": 15,
+      "events": [
+        "HumanApproval"
+      ],
+      "paidWei": "790928508910320",
+      "evidence": "0x2a65704212416f9c7949f3eb193c51e1f0861760dd0c6c9d31370b59d16a5a62"
+    },
+    {
+      "step": "execute",
+      "transactionHash": "0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304",
+      "number": 12422684,
+      "time": 1798368348,
+      "hash": "0x6bceef1e003679cdc6ef2885864e4ba95c4630b42d6f0dd72afbb947ab673cfd",
+      "nonce": 16,
+      "events": [
+        "TransferSingle",
+        "TransferSingle",
+        "Issued",
+        "Completed"
+      ],
+      "paidWei": "823364478641745",
+      "evidence": "0xcc7eb7a3fb7d3a99356d785afaff584eb7d7a1eaff8794332022f5db99be081c"
+    }
+  ],
+  "secondsFromApproval": 432,
+  "balances": {
+    "base": 12,
+    "reward": 8
+  },
+  "issued": 20,
+  "remaining": 55,
+  "combinedFeeWei": "41817536736115233"
+}

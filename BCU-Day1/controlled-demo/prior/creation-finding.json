@@ -1,0 +1,31 @@
+{
+  "pin": "0xaa9c1ce1c3d6c6420b75c9cb6b13e873bd073188b5b48551f5e17f6e974042ed",
+  "block": "0xb7f71177fab14104b3e0e8668252caefbfc7d673ae64a96465e92e8c621b9878",
+  "number": 12409794,
+  "parent": "0xa7d0b4dd011ad5823dfa9f624bc75939bc1e28c2a4b1ee7dc2b3da7bea5915b7",
+  "confirmed": "0xb318f54f31a105f8974786d7ac861b65396dda29ceca0b8f09cd69498968f2b3",
+  "operator": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "gate": "0xCFE4774cCBD2149399622d83357338E9c9F435f8",
+  "token": "0x6875d48866b31FE6BCF5c41B951d5703494450EC",
+  "paidWei": "37070563779386976",
+  "budgetMatch": true,
+  "returnedInWindow": false,
+  "tokenChecks": 71,
+  "gateChecks": 12,
+  "providers": [
+    "publicnode",
+    "nodies",
+    "tenderly"
+  ],
+  "readsPerProvider": 30,
+  "conditionalRequest": "2026-12-25T12:50:40.265Z",
+  "presentation": "2026-12-25T12:51:57.644Z",
+  "expiry": "2026-12-25T12:52:16.655Z",
+  "walletResponse": "2026-12-25T12:52:49.995Z",
+  "lateMs": 33340,
+  "blockUTC": "2026-12-25T12:53:00.000Z",
+  "independentSigningTime": null,
+  "stopped": "Review fee or wallet timing before proceeding",
+  "status": "CHAIN_CREATION_CONFIRMED_WALLET_RESPONSE_LATE",
+  "authorizesNextAction": false
+}

@@ -1,0 +1,58 @@
+{
+  "status": "UNSIGNED_REVIEW_ONLY",
+  "batch": "G1-CONTROLLED-DEMO",
+  "step": "deploy",
+  "network": "Ethereum Sepolia",
+  "from": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+  "expectedContracts": {
+    "approval": "0x0C8585a9535535a606478DBAaA8fbf91E4A7A023",
+    "token": "0xAd16DfA0EB7B8D8B86841d6C764D38F536f18F68"
+  },
+  "effects": "Create Handoff and its Lifecycle child only. No attestation, approval, issuance or transfer.",
+  "reviewStartedUTC": "2026-12-26T09:29:22.200Z",
+  "reviewEndedUTC": "2026-12-26T09:30:37.890Z",
+  "previousIdentityCheckUTC": "2026-12-26T09:28:17.443Z",
+  "walletAccessThisReview": false,
+  "personalApproval": false,
+  "executionAuthorized": false,
+  "submissions": 0,
+  "blocks": [
+    12415540,
+    12415545
+  ],
+  "providers": [
+    "publicnode",
+    "nodies",
+    "tenderly"
+  ],
+  "estimates": [
+    37832552,
+    37832552,
+    37832552,
+    37832552,
+    37832552,
+    37832552
+  ],
+  "quotesWei": [
+    11511,
+    13352,
+    11511,
+    13352,
+    11511,
+    12612
+  ],
+  "runtimeMatches": 18,
+  "gasLimit": 45399063,
+  "maximumFeeSepoliaETH": "0.090798126",
+  "valueWei": "0",
+  "chainId": 11155111,
+  "nonce": 13,
+  "initCodeBytes": 26412,
+  "initCodeHash": "0xdc3c3436f588c2e4e54aeff7a354f2a5267c89a1095822d5199e4e8aeb636389",
+  "gateCodeHash": "0x11e5abaa9ecf49c6e93c4dd8c84e8a42834bcc0ed2d022992f63aae8f97efc5b",
+  "tokenCodeHash": "0x6ec6e0218da875985483b36968e0b2c1faf88888692ba07abfbc7312bfa93d67",
+  "unsignedHash": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e",
+  "reviewHash": "0x1aaae63e2656f0f574ba311f7a64236702ca751d2db51b79d674ee680be6dc55",
+  "summarySHA256": "f11113d66465b823efc311456004758cce02577dc688e1dc77c88fc6b83c9189",
+  "requiredBeforeHandoff": "Fresh unmodified chain checks and explicit personal approval of the same exact transaction. No reuse of this review for authorisation."
+}

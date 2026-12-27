@@ -1,0 +1,101 @@
+{
+  "batch": "G1-SIGNED-BACKING",
+  "network": 11155111,
+  "recipient": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+  "request": "0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383",
+  "approvalBlock": 12422652,
+  "issueBlock": 12422684,
+  "elapsedSeconds": 432,
+  "observations": {
+    "publicnode": {
+      "approved": {
+        "block": 12422683,
+        "liveLimit": 75,
+        "cumulative": 0,
+        "escrow": 30000,
+        "burned": 0,
+        "used": false,
+        "token101": 0,
+        "token102": 0,
+        "phase": 1,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 75
+      },
+      "issued": {
+        "block": 12422684,
+        "liveLimit": 75,
+        "cumulative": 20,
+        "escrow": 30000,
+        "burned": 0,
+        "used": true,
+        "token101": 12,
+        "token102": 8,
+        "phase": 2,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 55
+      }
+    },
+    "nodies": {
+      "approved": {
+        "block": 12422683,
+        "liveLimit": 75,
+        "cumulative": 0,
+        "escrow": 30000,
+        "burned": 0,
+        "used": false,
+        "token101": 0,
+        "token102": 0,
+        "phase": 1,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 75
+      },
+      "issued": {
+        "block": 12422684,
+        "liveLimit": 75,
+        "cumulative": 20,
+        "escrow": 30000,
+        "burned": 0,
+        "used": true,
+        "token101": 12,
+        "token102": 8,
+        "phase": 2,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 55
+      }
+    },
+    "tenderly": {
+      "approved": {
+        "block": 12422683,
+        "liveLimit": 75,
+        "cumulative": 0,
+        "escrow": 30000,
+        "burned": 0,
+        "used": false,
+        "token101": 0,
+        "token102": 0,
+        "phase": 1,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 75
+      },
+      "issued": {
+        "block": 12422684,
+        "liveLimit": 75,
+        "cumulative": 20,
+        "escrow": 30000,
+        "burned": 0,
+        "used": true,
+        "token101": 12,
+        "token102": 8,
+        "phase": 2,
+        "approvalBlock": 12422652,
+        "expires": 1798369716,
+        "available": 55
+      }
+    }
+  }
+}

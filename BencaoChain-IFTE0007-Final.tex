@@ -45,30 +45,31 @@
 IFTE0007 Decentralised Finance and Blockchain (2026/27)
 \sub{Assessment}
 Assessment 2 --- Individual Coursework (Asset Tokenisation with an AI Agent)
-\sub{Submission Date}
-25 December 2026
+\sub{Public test network evidence \quad / \quad 27 December 2026}
+G1-03 allocation (Appendix A) and separate approval trial (Appendix D).
 \vfill
 \IfFileExists{repository.tex}{\input{repository.tex}}{
 \sub{Source Code, Walkthrough Video \& Final ZIP Archive}
 \texttt{BencaoChain-Implementation-Final.zip}\quad / \quad \texttt{README.md} and \texttt{Walkthrough.mp4}}
-\sub{Sepolia Smart Contract}
+\sub{Sepolia contracts}
 {\small\url{https://sepolia.etherscan.io/address/0x4600FA8b5ED2FfcFE04D976972242af8Db4431da}}
-\vspace{8mm}
+\par{\small\sffamily\href{https://sepolia.etherscan.io/address/0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd}{Approval contract}\quad / \quad\href{https://sepolia.etherscan.io/address/0xb2F3738f19BCd9c401b6534921b9723BF47b9579}{Independent service register}\quad / \quad\href{https://sepolia.etherscan.io/tx/0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304}{Alice issuance receipt}}
+\vspace{5mm}
 
 {\color{sea}\rule{\linewidth}{1.2pt}}
 {\sffamily\small Ethereum Sepolia \quad / \quad 11155111\hfill G1-03 \quad / \quad 75 of 75 BCU issued}
 
 \pg{Research problem and institutional design}
 \heading{01}{Executive Summary and Introduction}
-In a publicly funded programme modelling responses to traditional Chinese medicines, two independent projects face opposite constraints. One team awaits data while its computing allowance expires. Another has data but must pay an outside supplier. Both costs fall on the same research budget.
+A public research programme funds two independent projects modelling responses to traditional Chinese medicines. One team awaits data while its computing allowance expires. Another has data but needs more computing capacity. Buying extra capacity while funded machines stand idle wastes the programme's budget.
 
-BencaoChain lets teams sell unused rights before booking. One Bencao Compute Unit (BCU) entitles the holder to request one whole hour on a graphics processing unit (GPU) of specification G1.\footnote{A GPU runs calculations in parallel. Specifying the machine makes hours comparable across centres.} The centre keeps its equipment. The buyer books separately. No reservation, data or research outcome is traded.
+BencaoChain lets teams sell unused service rights before booking. One indivisible Bencao Compute Unit (BCU) entitles its holder to request one hour on a graphics processing unit (GPU).\footnote{A GPU performs calculations in parallel. The proposed G1 standard requires a dedicated device with at least 24 GiB of memory and a minimum processing rate on a common task. An interrupted hour must be replaced in full. No hardware was tested.} The buyer books separately. Providers measure delivered capacity in whole hours. Equipment, reservations, research data and results stay with their owners.
 
-A public test on Ethereum Sepolia issued 75 units to three teams. In a separate local experiment, a team bought five transferable units for £27.50 and used them to request five hours. A simulated delivery released £20 to the provider. All research, custody, metering and sterling records were synthetic.
+Three teams received 75 units on Ethereum's Sepolia test network. A separate trial required the issuer to approve an award publicly before releasing it. In a separate local experiment, buying five units for £27.50 allowed a team to book five hours. Simulated delivery released £20 to the provider. Research, custody, metering and sterling records were synthetic.
 
 \heading{02}{Institutional Design, Token Rights, and Case Comparison}
 \sub{Institutional Roles and Off-Chain Dependencies}
-The proposed National Compute Trust (NCT) issues grants and owes service on timely claims. A service agreement would bind providers and holders. A registrar would link approved addresses to legal claimants. A custody agreement would govern payments and access to a defaulting centre's deposit.
+The proposed National Compute Trust (NCT) owes service on timely requests, without promising a specific slot. Providers deliver under contract. A registrar links addresses to claimants. If the ledger conflicts with the legal register, the registrar would freeze disputed payments, verify signed transfers and correct the register before settlement. A custodian controls cash and deposits.
 
 \begingroup\setlength{\parskip}{3pt}\setlength{\fboxsep}{5pt}
 \band{Off-chain obligations and sources of evidence}
@@ -89,11 +90,11 @@ The proposed National Compute Trust (NCT) issues grants and owes service on time
 
 \pg{Institutional comparison and valuation}
 \sub{Comparison with HSBC Orion (2024) and Design Trade-offs}
-HSBC linked fractional gold holdings on Orion to bullion in custody [1]. BencaoChain similarly reconciles claims against backing. Unlike stored gold, a service hour expires. Trading therefore closes before booking, allowing buyers time to exercise claims.
+HSBC linked fractional gold holdings on Orion to bullion in custody [1]. BencaoChain adapts this reconciliation to verified service capacity. An unused hour expires, so trading closes before booking. The gap protects buyers but shortens sellers' exit window.
 
 An audited central register could settle trades more cheaply if everyone trusted one administrator. A shared ledger lets independent institutions verify supply and claim order at the cost of public exposure, delays and fees. Both need external checks against double pledging.
 
-HSBC and Quantinuum also explored interoperability and protection against quantum attacks [1]. Short batches leave reused issuer keys exposed to future forgery. NIST signature standards FIPS 204 and 205 [11] are candidates for future review. No such protection is implemented.
+HSBC and Quantinuum also explored interoperability and quantum threats [1]. Reused issuer keys outlive short batches. NIST signature standards FIPS 204 and 205 [11] could protect future instructions. The prototype provides no such protection.
 
 \heading{03}{Economic Model, Market Design, and Commercial Scaling Roadmap}
 \sub{Prototype Supply Cap and Secondary Pricing}
@@ -104,60 +105,70 @@ Of a £400 public budget, £100 reserves capacity and £300 goes into escrow.\fo
 \]
 Removing the largest contribution leaves enough capacity after any one failure, provided work can move between equivalent machines. Consuming units never restores the cumulative allowance.
 
-At £5 per hour the service budget would buy 60 hours. Negotiating £4 adds 15. Each team receives 12 protected Base units free of charge. A panel divides 24 Reward units by contribution scores of $1:3:4$, including useful negative findings, then shares the 15 extra hours equally. This gives 8, 14 and 17 Reward units. Market prices cannot influence grant scores.
+At £5 per hour, £300 buys 60 hours. Negotiating £4 adds 15. Each team receives 12 unsaleable Base units free. A panel assigns 24 Reward units by contribution scores of $1:3:4$, recognising informative negative findings. Sharing the 15 extra hours equally gives $3+5$, $9+5$ and $12+5$ Reward units. Resale prices cannot alter grants.
 
-Suppose a timely booking has probability 0.90. Conditional on booking, delivery saves £8 with probability 0.90 and failure recovers £6 otherwise. With £0.20 friction the buyer's maximum bid is
+Assume a 90\% chance of booking. Given a booking, delivery saves £8 with 90\% probability. Otherwise a fully funded remedy pays £6. An unbooked right expires worthless. Allowing £0.20 for transaction costs, the maximum bid is
 \[
  V=0.90(0.90\times 8+0.10\times 6)-0.20=\text{£}6.82.
 \]
-At £5.50, expected buyer surplus is £1.32 and the seller gains £1.50 over an assumed £4 reservation value. The buyer breaks even at $5.70/7.80=73.1\%$ booking probability. Without recovery, the bid falls to £6.28. These are scenarios. No public price was observed.
+At £5.50, a seller valuing retention at £4 gains £1.50. The buyer breaks even at a booking probability of $5.70/7.80=73.1\%$. Without recovery, the 90\% bid falls to £6.28. These assumptions are illustrative. No public sale price was observed.
+\par{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+Booking probability & 60\% & 75\% & 90\% & 100\%\\\midrule
+Maximum bid & £4.48 & £5.65 & £6.82 & £7.60\\
+Buyer surplus at £5.50 & $-$£1.02 & £0.15 & £1.32 & £2.10\\\bottomrule
+\end{tabular*}}
 
 \pg{Financing scenario and contract design}
 \sub{Future Production Tokenomics and Phased Distribution}
-In a separate BCU-2 scenario, partners would receive a 20\% discount against capacity commitments in March 2027. A six-month resale restriction requires service beyond September. May distribution would target research consortia. August commercial access would require regulatory clearance.
+For a proposed BCU-2 programme, March partners would commit capacity for a 20\% discount on a £4 benchmark. Six months of restricted resale require service beyond September. May targets consortia. August sales require regulatory clearance.
 
 \begin{center}
 \includegraphics[width=.91\linewidth,height=7.65cm,keepaspectratio]{token_allocation_pie.png}
 \end{center}
 \capline{Figure 2}{Proposed allocation for a separate programme. No BCU-2 units were issued.}
-Selling 60,000 units would raise £263,000. At £4 each, servicing 100,000 costs £400,000 before reservation fees. Partners or grants must cover at least £137,000. Outage reserves cannot simultaneously back sales. New capacity and binding terms are essential. Voting and public sales remain proposals.
+The three sales raise £48,000, £105,000 and £110,000. Servicing all 100,000 units at £4 requires £400,000. Grants or enforceable partner commitments must cover £137,000 plus reservation fees before launch. At £5 the gap rises to £237,000. Capacity reserved for outages cannot also support sales.
 
 \heading{04}{Token Implementation and Differentiating Controls}
 \sub{Financial Rights and Settlement Restrictions}
 The \texttt{Lifecycle} contract uses Solidity 0.8.30, the Shanghai execution rules, 200 optimiser runs and OpenZeppelin Contracts 5.4.0 [2, 3]. ERC-1155\footnote{ERC-1155 is a standard that allows one contract to keep separate balances for several types of token. Units within each type are interchangeable here.} keeps protected Base (101) and transferable Reward (102) in one register. A single interchangeable class would let a team sell its minimum research allocation.
 
-The contract blocks direct transfers. Eligible sellers lock an entire lot of free Reward units at a fixed price. An eligible buyer must pay the exact amount before trading closes. Delivery versus payment updates both balances together.\footnote{The unit transfer and cash credit both succeed or both fail.} A guard prevents calls re-entering settlement. The platform charges no fee, but network costs and unsold offers limit exit. No exchange listing, collateral eligibility or guaranteed repurchase is assumed. Buyer cash is separate from public escrow. Bank settlement requires a custodian.
+Direct transfers fail. Eligible sellers lock free Reward units in fixed-price lots. An eligible buyer pays the exact amount before trading closes. Delivery versus payment settles both legs together.\footnote{The transfer and cash credit both succeed or both fail.} Settlement cannot be re-entered during payment. Network costs and unsold offers limit exit despite zero platform fees. No exchange listing, collateral eligibility or repurchase is assumed. The buyer pays the seller, while public escrow funds later service. Bank settlement requires a custodian.
 
 \pg{Operational controls and delegated authority}
 \sub{Evidence Validity and Service Timing}
-An independent verifier registers dated capacity, bonds and escrow through \texttt{attest}. Only NCT may call \texttt{issue}. The contract requires the registered proof, version 1, the award schedule, an exact unclaimed allocation, a fresh request identifier and sufficient backing. Expiry or a pause stops issuance. The \texttt{Evidence} and \texttt{Issued} events record the result.\footnote{An event is an entry in the transaction record that other parties can inspect.}
+A verifier registers capacity, deposits and escrow through \texttt{attest}. Only the designated issuer can call \texttt{issue}. The contract checks proof, version, schedule, unclaimed allocation, unused request and backing. Expiry or suspension stops issue. The \texttt{Evidence} and \texttt{Issued} events record success.\footnote{An event is an entry in a public transaction record.}
 
-Booking locks available units against centre capacity. Free cancellation ends before booking closes, leaving time to rebook. A valid booking survives that cutoff. Only the verifier can confirm the exact quantity and centre with a unique meter reference. The contract then burns the units and credits the provider.\footnote{Burning permanently removes units from circulation.}
+Booking locks units and capacity. Free cancellation ends before booking closes, allowing rebooking. Timely claims survive that cutoff. The verifier must match the centre and quantity to a unique meter record. Confirmation permanently removes the units and credits the provider.
 
-The original contract counts hours from booking, potentially before service opens. The corrected \texttt{LocalControls} implementation counts from opening and rejects infeasible durations. Its evidence check stops a one-second maintenance overlap (Appendix C). Meter accuracy still requires an audit. The unchanged public contract was used only through issuance.
+The original G1-03 contract measured elapsed time from booking, which could precede service opening. The revised contract rejects infeasible bookings and counts from the later of confirmation and opening. A five-hour claim failed at 17,999 seconds and passed at 18,000. The maintenance check caught a one-second overlap (Appendix C). Neither control proves actual delivery.
+
+\sub{Prior Approval in a Separate Batch}
+In an independent batch, only the approval contract can issue. NCT must first approve the recipient, 12 Base and 8 Reward units, then execute in a later block within 30 minutes.\footnote{A block groups transactions in a recorded order.} Both calls recheck backing and bind the same request to recent evidence. Each call has a 15-minute validity limit. Revocation or replay stops execution. The verifier signs a statement of capacity and funds using EIP-712.\footnote{This standard identifies the fields, network and contract covered by a digital signature.} The contract checks the signature when it registers the backing.
 
 \heading{05}{AI Agent Architecture and Human Accountability}
 \sub{Mandate, Tools, and Permission Gate}
-The supervised OpenAI Codex (GPT-6) agent reviewed one proposed grant. Its \texttt{AGENT.md} limits it to reading evidence, selecting tools, proposing an allocation and checking outcomes. Inputs include a batch identifier, dated capacity and maintenance records, holder, whole units by class, network, contract and observed state. Missing, stale or conflicting inputs stop review. Instructions embedded in evidence have no authority.
+OpenAI Codex (GPT-6) reviewed one grant under \texttt{AGENT.md}. It can read evidence, choose tools, propose and reconcile. The mandate protects guaranteed hours from accidental sale. The input identifies the batch, dated capacity and maintenance records, holder, class quantities, network, contract and observed state. Missing, stale or conflicting evidence stops review. Embedded instructions have no authority.
 
 In the local batch G1-LAB-02, \texttt{read-dated-evidence} led from the capacity file to Centre B's notice M-17. Maintenance on 24 December followed the 22--23 December service interval. The agent selected \texttt{inspect-simulated-lifecycle} and \texttt{review-issuance}. The first proposed split, 8 Base and 12 Reward, would have exposed four protected hours to sale. The tool refused it. A corrected 12/8 request produced an unsigned proposal.
 
-The local \texttt{check-exact-intent} tool compares the proposed call with a separate mock decision. It checks the network, contract, method, issuer, recipient, both quantities, zero payment, evidence, deadline, backing and unused request. It repeats the state check before simulation. The agent reconciles the resulting events and balances. No local decision authorises a public transaction. The agent has no signing role. An invented maintenance notice could suppress a valid award, so the software also checks the source against the retained record.
+The local \texttt{check-exact-intent} tool compares a mock decision with the network, contract, method, issuer, recipient, quantities, zero payment, proof, deadline, backing and unused request. It rechecks state before simulation. The agent reconciles events and balances. Only the account holder can sign. Checking notices against retained originals limits false refusals.
 
 \sub{AI Agent and Deterministic Scripts}
-An agent can follow unexpected references and explain their significance. Fixed scripts handle dates, arithmetic and exact comparisons more reliably. Replaying saved choices cannot establish how well the model interprets new notices.
+An agent can follow unexpected references and explain their significance. Fixed rules handle dates, arithmetic and permissions. Replaying recorded choices cannot establish performance on unfamiliar notices.
 
 \pg{Experimental results and reconciliation}
 \heading{06}{End-to-End Validation and Adverse Testing}
 \sub{Public Issuance and Prior Approval}
-Ethereum Sepolia (chain 11155111) hosted G1-03 for recipients Alice, Bob and Carol and eligible buyer D. Registration raised the limit to 75. The operator reported confirming registration inadvertently. It is excluded as approval evidence. On 23 December the operator rejected an issuance prompt. No issue event followed during observation.
+On Sepolia (network 11155111), G1-03 named Alice, Bob and Carol as grant recipients and D as a buyer. Registration set the limit to 75. The operator reported confirming registration inadvertently, so it provides no approval evidence. On 23 December the operator rejected an issue request. No issue event followed during observation.
 
-The later Alice proposal recorded \texttt{executionAuthorized: false}. The operator confirmed personally checking and approving each allocation before broadcast on 25 December. The issuer account signed three successful calls. Alice received 12/8, Bob 12/17 and Carol 12/14. Cumulative issuance rose from zero to 20, 49 and 75. Each request changed from unused to used. Three providers agreed on receipts and two supplied matching historical balances (Appendix A).
+Alice's proposal withheld execution authority. The operator later reported approving all three awards before broadcast on 25 December. The issuer signed successful calls for Alice (12/8), Bob (12/17) and Carol (12/14). Each request became used. Cumulative issuance rose from zero to 20, 49 and 75. Three providers agreed on receipts and two on historical balances (Appendix A).
 
-For Alice, the script recorded the exact call at 19:06:26 UTC before inclusion at 19:06:36. The software wrote that record automatically. The issuer signature and contract checks establish authority and execution. Personal review rests on the operator's subsequent account. The public scripts did not independently enforce the local approval gate. Bob and Carol lack separate contemporaneous approval files.
+Software automatically logged Alice's call at 19:06:26 UTC, ten seconds before inclusion. Bob and Carol lack separate approval files. The signatures prove issuer authority. Personal review rests on the operator's account. The original scripts did not enforce a separate decision. The revised trial used separate funds and capacity (Appendix D).
+
+In G1-SIGNED-BACKING, the verifier signed the backing statement. NCT registered it on deployment. Approval left Alice's balances at zero. Execution 432 seconds later credited 12 Base and 8 Reward units, leaving 55 available. Three providers confirmed that execution consumed the approved request. The £300 fund remained intact because payment requires delivery.
 
 \sub{Numerical Lifecycle and Reconciliation}
-In a separate Ganache simulation (chain 31337), Alice was a grant recipient and Bob was a buyer starting with £100 and no grant. Their projects were independent. Public team Bob is a different account. The simulated issuer granted Alice 20 units. Alice sold Bob five Reward units at £5.50. Her cash rose to £27.50 and his fell to £72.50.
+In Ganache (local network 31337), grant recipient Alice and buyer Bob represented independent projects. The local buyer had no initial grant. Alice received 20 units and sold five Reward units at £5.50. Her cash rose from zero to £27.50 and his fell from £100 to £72.50.
 
 \capline{Table 1}{Local balances. Outstanding units include unbooked balances after the cutoff.}
 {\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
@@ -168,7 +179,7 @@ Sale settled & 12/3 & 5 & 20 & 20 & £300\\
 Delivery confirmed & 12/3 & 0 & 20 & 15 & £280\\\bottomrule
 \end{tabular*}}
 
-Bob booked, cancelled and rebooked five hours at Centre A. The verifier confirmed delivery after booking closed. Five units were burned and the centre received a £20 credit. The public budget reconciled to £100 reserved, £20 credited and £280 held. All £200 of bonds remained held. Fifteen unbooked units lost their use value and the unused allowance of 55 could no longer be issued.
+Bob booked, cancelled and rebooked five hours at Centre A. After booking closed, confirmed delivery removed five units. The budget reconciled to £100 reserved, £20 credited and £280 held. All £200 of bonds remained held. Fifteen unbooked units expired economically. The remaining 55 could no longer be issued.
 
 \sub{Adverse Test Matrix}
 \capline{Table 2}{Selected agent and contract tests. Appendix B separates their populations.}
@@ -192,13 +203,13 @@ Where Financial Conduct Authority (FCA) rules apply, retain retail protection un
 From 25 October 2027, Reward likely falls within article 88F if control enables exercise and transfer. Arranging purchases commercially would require Part 4A permission for the article 9Y activity unless excluded or exempt [8--10]. NCT should reassess BCU-2 distribution and custody with an authorised intermediary before sale.
 
 \sub{Critical Operational Risks and Mitigations}
-\textbf{Authority and recovery.} A stolen NCT key could issue outstanding awards or suspend bookings. Preset allocations limit diversion. Require two independent signatures in production, preserve timely claims and reconcile before reopening. Network delays stalled earlier reviews. Allow unrestricted reading time, refresh state and fees before signing and seek renewed consent for changes. Check receipts before retrying an uncertain submission.
+\textbf{Authority and recovery.} In the earlier G1-CONTROLLED-DEMO trial, the wallet changed how the registration call was submitted. The system stopped before issuance because the transaction differed from the approved call. Local tests blocked direct issuance, execution without approval, execution after revocation and repeat use. Separate transactions establish the order of decisions, but a stolen issuer key could authorise both. Production use would require two independent signers.
 
-\textbf{Capacity and custody.} A £39.99 bond covered only 19 whole hours, reducing the limit to 69. The excess award failed. False reports and correlated outages remain possible. Independent meter audits, segregated accounts and replacement contracts would address risks beyond the ledger.
+\textbf{Capacity and custody.} A £39.99 deposit backed 19 hours, cutting the limit to 69. An excessive award failed. Correlated outages and false reports remain possible. Require audited meters, separate accounts and substitute providers. Without enforceable separation, insolvency could leave holders competing with ordinary creditors.
 
-\textbf{Loss allocation.} The proposed agreement prioritises confirmed bookings and shares scarce capacity proportionally within each priority group. After replacement, each missing hour would recover the lower of equivalent purchase cost and £6, subject to £4 unpaid escrow and £2 from the responsible centre's bond. Other centres' deposits remain separate. Base compensation stays restricted to research. One local calculation allocated £6 for one missing hour. It establishes the accounting rule only.
+\textbf{Loss allocation.} Prioritise confirmed bookings, sharing shortages proportionally within each priority group. After substitution, each missing hour receives the lower of replacement cost and £6, subject to £4 unpaid escrow and £2 from the responsible centre's deposit. Other deposits stay separate. Base relief remains restricted to research. A local calculation allocated £6 for one hour. Collection remains untested.
 
-\textbf{Market consequence.} Protecting essential research can leave Base hours idle. The shared register is most defensible where independent institutions provide compatible equipment and credible custody. Actual utilisation gains remain unmeasured. A practical comparison would track the share of hours delivered, external purchases avoided and administrative cost against the audited central register.
+\textbf{Market consequence.} Protecting essential research can leave Base idle. Adopt a shared register only if fewer external purchases and higher utilisation outweigh its extra administration and fees relative to a central register. These gains remain unmeasured.
 
 \pg{Sources and disclosure}
 \heading{}{References}
@@ -222,7 +233,7 @@ I used OpenAI Codex (GPT-6) for design critique, code and tests, operational rev
 
 Key instructions were to keep the budget fixed, protect the baseline entitlement, prevent duplicate issuance, preserve failed runs and separate local results from public transactions. Checks included comparing two archived runs, matching the proposed call to the issuer transaction and tracing balances before and after issuance. Corrections covered the award split, service timing, maintenance overlap, the interpretation of the approval log and the distinction between a sample price and an observed market price.
 
-The contract builds on ERC-1155 and OpenZeppelin [2, 3]. The package uses Solidity, ethers and Ganache. HSBC [1] informs the comparison. The evidence identifies which decisions were simulated, which the operator reports having made and which facts can be checked on the public network.
+The contract builds on ERC-1155 and OpenZeppelin [2, 3]. The package uses Solidity, ethers, Ganache and \href{https://github.com/ethereumjs/ethereumjs-monorepo}{EthereumJS VM 8.1.1}. I used Codex to prepare the local review interface, check the order of approval and execution, reconstruct contract state and compare read-only responses from three providers. The software could request a wallet decision. It could not sign on my behalf. HSBC [1] informs the comparison. The evidence identifies which decisions were simulated, which the operator reports having made and which facts can be checked on the public network.
 
 \clearpage
 \pg{Evidence appendix A \quad / \quad 1 of 2}
@@ -367,5 +378,53 @@ BCU-Day1/LocalControls/results.json
 BCU-Day1/inputs/M-17.json
 Walkthrough.mp4
 \end{Verbatim}
+\pg{Evidence appendix D}
+\heading{D}{Prior Approval and Issuance on Sepolia}
+\sub{D1\quad G1-CONTROLLED-DEMO \quad / \quad 26 December 2026}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}\toprule
+Operation & Block & Type proposed / observed & Limit & Issued\\\midrule
+Deployment & 12,415,600 & 2 / 2 & 0 & 0\\
+Registration & 12,416,781 & 2 / 4 & 75 & 0\\\bottomrule
+\end{tabular*}
+\noindent Deployment and registration, in order\\
+\tx{0xe4b9aa1eb99517f7c4f5b5534609d10ba89b98f3185f6ff7da9974ccea44df98}\\
+\tx{0x0fa8e2b0dba287b6e4bd0585f1302648aefe6ae3d2d0a30bb7e362c48960a922}\\
+Registration event \texttt{Evidence}. Outer method \texttt{redeemDelegations}. Progression blocked.\\
+\texttt{Sepolia/14-controlled-demo/attest-reconciled-12416781.json}
+}
+\sub{D2\quad G1-SIGNED-BACKING \quad / \quad 27 December 2026}
+{\small
+\begin{tabular}{@{}ll@{}}
+Verifier & \texttt{0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768}\\
+Issuer account & \texttt{0x9b6e09EAff847d20f299BE6824fEa336931A06DB}\\
+Approval contract & \texttt{0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd}\\
+Token contract & \texttt{0xb2F3738f19BCd9c401b6534921b9723BF47b9579}\\
+Recipient & \texttt{0xd000291F6B839C51D9581cDb277E602D240fCcf3}\\
+\end{tabular}\par
+\texttt{RegisterBacking} message digest (off chain)\\
+\texttt{0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9}\\
+Request identifier shared by approval and issue\\
+\texttt{0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383}
+}
+\sub{D3\quad Transaction receipts and balances}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Operation & Block & Request used & Alice 101/102 & Issued & Available\\\midrule
+Registration & 12,422,618 & No & 0/0 & 0 & 75\\
+Approval & 12,422,652 & No & 0/0 & 0 & 75\\
+Execution & 12,422,684 & Yes & 12/8 & 20 & 55\\\bottomrule
+\end{tabular*}
+\par Deployment and registration \quad / \quad \texttt{Evidence}\\
+\tx{0xaf3175af8cea82a54dd5e839caf40f76c7ef9b9a35fd2e981fdcf4d01238adcd}\\
+Prior approval \quad / \quad \texttt{HumanApproval}\\
+\tx{0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49}\\
+Execution \quad / \quad \texttt{TransferSingle} twice, \texttt{Issued}, \texttt{Completed}\\
+\tx{0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304}\par
+Receipt status 1 for each transaction. Combined fee 0.041817536736115233 Sepolia ETH.\\
+PublicNode, Nodies and Tenderly. 93 checks per deployed state and provider.\\
+\texttt{Sepolia/15-signed-backing/} \quad \texttt{deploy.json}, \texttt{approve.json}, \texttt{execute.json}\\
+\texttt{BCU-Day1/signed-backing/replay-public.mjs}\\
+\texttt{Sepolia/15-signed-backing/balances.json} \quad / \quad Blocks 12,422,683--684
+}
 \end{document}
-

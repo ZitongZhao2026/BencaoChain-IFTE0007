@@ -1,0 +1,141 @@
+{
+  "status": "OFFLINE_PREPARATION_ONLY",
+  "walletAccess": false,
+  "executionAuthorized": false,
+  "independentOf": [
+    "G1-03",
+    "G1-COURSE-DEMO",
+    "G1-CONTROLLED-DEMO"
+  ],
+  "batch": "G1-SIGNED-BACKING",
+  "dates": {
+    "id": "G1-SIGNED-BACKING",
+    "purpose": "SEPARATE_SYNTHETIC_COURSE_DEMONSTRATION",
+    "network": "Sepolia",
+    "chainId": 11155111,
+    "synthetic": true,
+    "asOf": "2026-12-26T20:00:00Z",
+    "tradeEnd": "2027-01-05T12:00:00Z",
+    "cancelEnd": "2027-01-06T12:00:00Z",
+    "bookEnd": "2027-01-10T00:00:00Z",
+    "deliveryEnd": "2027-01-12T00:00:00Z",
+    "issueBefore": "2027-01-05T12:00:00Z",
+    "holders": [
+      "alice",
+      "chen",
+      "david",
+      "bob"
+    ],
+    "awards": [
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "ids": [
+      101,
+      102
+    ],
+    "buyerPence": 10000,
+    "allowedIssue": "alice",
+    "unit": "One G1 service hour. Separate synthetic capacity, budget and bonds. No claim on any previous batch.",
+    "specification": {
+      "durationSeconds": 3600,
+      "minimumDeviceMemoryGiB": 24,
+      "reference": "One dedicated reference device on a fixed synthetic workload, throughput at least the calibrated reference rate.",
+      "interruption": "Replace any interrupted hour in full. Count only verified complete hours.",
+      "status": "Proposed service terms only. Neither hardware nor benchmark performance was measured."
+    }
+  },
+  "terms": {
+    "approvalSeconds": 1800,
+    "reviewSeconds": 900,
+    "chainId": 11155111,
+    "batchID": "0x0e8591875df78c5044ce0dad85bbcfed13d54727de86aae2317ce949586953aa",
+    "schedule": "0x50922d9813eeea670d6e3ebefd91b848f09432f16b21b66e4ddbf3779c65fdfe",
+    "proof": "0xe1c571e434d90d35820bfa8e857ed3e6e05906448b7969c5f2b95b3cd2318a59",
+    "issuer": "0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "verifier": "0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768",
+    "alice": "0xd000291F6B839C51D9581cDb277E602D240fCcf3",
+    "base": 12,
+    "reward": 8,
+    "cap": 75,
+    "escrowPence": 30000,
+    "deadline": 1799150400,
+    "proofExpiry": 1799539200,
+    "gasLimit": 1500000,
+    "maxFeePerGas": "2000000000",
+    "maxPriorityFeePerGas": "1000000000",
+    "maxCostWei": "3000000000000000"
+  },
+  "budgetStatus": "PROPOSED_NOT_APPROVED",
+  "compilation": {
+    "compiler": "0.8.30+commit.73712a01.Emscripten.clang",
+    "evm": "shanghai",
+    "runs": 200,
+    "gate": {
+      "initBytes": 29901,
+      "runtimeBytes": 8584,
+      "creationHash": "0x3a3cec4b13f6d5597e2767e80ee4bf99b38fd282889fdb30bfd25c7908ff699b"
+    },
+    "adapter": {
+      "initBytes": 3134,
+      "runtimeBytes": 2797,
+      "creationHash": "0x0e289222a0560a4777f858d1b90cdc58aa0ed947793e30700d7a83c25802ba1e"
+    },
+    "token": {
+      "initBytes": 14139,
+      "runtimeBytes": 12428,
+      "creationHash": "0xef0a4fce31c9f827b993488d9023cd858db60321a2d99fca1c92804d5166268a"
+    },
+    "sourceSHA256": "9f168a525254e711ca03b34bc0a528f4014c2675e61c9f080e6093b1ba4958d1",
+    "termsSHA256": "0e36b71ddd8a5ae2973226d004c285af0d9e0bf0699ba685556952afb9238ef2",
+    "warnings": []
+  },
+  "requiredOrder": [
+    "Verifier signs a scoped backing statement",
+    "NCT creates the gate, adapter and token with that statement",
+    "NCT approves the exact intent in a separate block",
+    "NCT executes after verification of the prior approval"
+  ],
+  "expectedOnly": {
+    "before": {
+      "alice": [
+        0,
+        0
+      ],
+      "cumulative": 0,
+      "available": 75,
+      "claimed": false,
+      "used": false
+    },
+    "after": {
+      "alice": [
+        12,
+        8
+      ],
+      "cumulative": 20,
+      "available": 55,
+      "claimed": true,
+      "used": true
+    }
+  },
+  "absent": [
+    "current node checks",
+    "wallet approval",
+    "receipts",
+    "actual post-state"
+  ]
+}

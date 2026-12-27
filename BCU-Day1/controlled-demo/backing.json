@@ -1,0 +1,33 @@
+{
+  "id": "G1-CONTROLLED-DEMO",
+  "version": 1,
+  "synthetic": true,
+  "asOf": "2026-12-26T00:00:00Z",
+  "expires": "2027-01-08T00:00:00Z",
+  "qualifiedFrom": "2027-01-08T00:00:00Z",
+  "qualifiedUntil": "2027-01-10T00:00:00Z",
+  "centres": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "hours": [
+    25,
+    25,
+    25,
+    25
+  ],
+  "bondPence": [
+    5000,
+    5000,
+    5000,
+    5000
+  ],
+  "escrowPence": 30000,
+  "capacityFeePence": 10000,
+  "bondPerHour": 200,
+  "usePerHour": 400,
+  "bulletin": "M-17",
+  "scope": "New synthetic capacity, funds and bonds independent of G1-03 and G1-COURSE-DEMO. No physical services or real custody."
+}

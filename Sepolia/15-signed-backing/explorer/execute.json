@@ -1,0 +1,26 @@
+{
+  "source": "https://sepolia.etherscan.io/tx/0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304",
+  "retrievedUTC": "2026-12-27T10:46:03.798134+00:00",
+  "htmlSHA256": "f1e08d5e22172fb1dd80cb3c81280072e5754b84ee65dbdfa62bca66ca446046",
+  "description": "Mint 20 of ERC-1155 to 0xd000291F...D240fCcf3 | Success | Dec-27-2026 10:45:48 AM (UTC)",
+  "selectedRows": [
+    "Transaction Hash: 0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304",
+    "Status:Success",
+    "Block: 124226841 Block Confirmation",
+    "Timestamp: Dec-27-2026 10:45:48 AM +UTC 15 secs agoDec-27-2026 10:45:48 AM +UTCTime FormatsUTCLocalUnix Timestamp",
+    "From: 0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "Interacted With (To): 0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd",
+    "Value: 0 ETH",
+    "Transaction Fee: 0.000823364478641745 ETH",
+    "Gas Price: 1.000546203 Gwei (0.000000001000546203 ETH)",
+    "Gas Limit & Usage by Txn: 1,500,000 | 822,915 (54.86%)",
+    "Other Attributes: Txn Type: 2 (EIP-1559) Nonce: 16 Position In Block: 123"
+  ],
+  "crossChecks": [
+    "transaction hash",
+    "success",
+    "block",
+    "sender",
+    "fee"
+  ]
+}

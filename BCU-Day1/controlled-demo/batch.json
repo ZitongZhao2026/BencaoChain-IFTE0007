@@ -1,0 +1,51 @@
+{
+  "id": "G1-CONTROLLED-DEMO",
+  "purpose": "SEPARATE_SYNTHETIC_COURSE_DEMONSTRATION",
+  "network": "Sepolia",
+  "chainId": 11155111,
+  "synthetic": true,
+  "asOf": "2026-12-26T00:00:00Z",
+  "tradeEnd": "2027-01-05T12:00:00Z",
+  "cancelEnd": "2027-01-06T12:00:00Z",
+  "bookEnd": "2027-01-08T00:00:00Z",
+  "deliveryEnd": "2027-01-10T00:00:00Z",
+  "issueBefore": "2027-01-05T12:00:00Z",
+  "holders": [
+    "alice",
+    "chen",
+    "david",
+    "bob"
+  ],
+  "awards": [
+    [
+      12,
+      8
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      12,
+      17
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "ids": [
+    101,
+    102
+  ],
+  "buyerPence": 10000,
+  "allowedIssue": "alice",
+  "unit": "One synthetic G1 service hour. Separate capacity and budget. No claim on another batch.",
+  "specification": {
+    "durationSeconds": 3600,
+    "minimumDeviceMemoryGiB": 24,
+    "reference": "One dedicated reference device on a fixed synthetic workload, throughput at least the calibrated reference rate.",
+    "interruption": "Replace any interrupted hour in full. Count only verified complete hours.",
+    "status": "Proposed service terms only. Neither hardware nor benchmark performance was measured."
+  }
+}

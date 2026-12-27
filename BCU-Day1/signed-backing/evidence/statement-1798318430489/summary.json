@@ -1,0 +1,198 @@
+{
+  "mode": "UNSIGNED_STATEMENT_READ_ONLY",
+  "signed": false,
+  "approved": false,
+  "wallet": false,
+  "passed": true,
+  "data": {
+    "payload": {
+      "types": {
+        "RegisterBacking": [
+          {
+            "name": "batch",
+            "type": "bytes32"
+          },
+          {
+            "name": "gate",
+            "type": "address"
+          },
+          {
+            "name": "token",
+            "type": "address"
+          },
+          {
+            "name": "operator",
+            "type": "address"
+          },
+          {
+            "name": "schedule",
+            "type": "bytes32"
+          },
+          {
+            "name": "proof",
+            "type": "bytes32"
+          },
+          {
+            "name": "version",
+            "type": "uint256"
+          },
+          {
+            "name": "hoursPerCentre",
+            "type": "uint256"
+          },
+          {
+            "name": "bondPencePerCentre",
+            "type": "uint256"
+          },
+          {
+            "name": "escrowPence",
+            "type": "uint256"
+          },
+          {
+            "name": "cap",
+            "type": "uint256"
+          },
+          {
+            "name": "expiry",
+            "type": "uint256"
+          },
+          {
+            "name": "submitBefore",
+            "type": "uint256"
+          }
+        ],
+        "EIP712Domain": [
+          {
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "name": "version",
+            "type": "string"
+          },
+          {
+            "name": "chainId",
+            "type": "uint256"
+          },
+          {
+            "name": "verifyingContract",
+            "type": "address"
+          }
+        ]
+      },
+      "domain": {
+        "name": "BCU synthetic evidence only",
+        "version": "1",
+        "chainId": "0xaa36a7",
+        "verifyingContract": "0x6aeb0fbb55053f2ddf6719c838e19604b320a308"
+      },
+      "primaryType": "RegisterBacking",
+      "message": {
+        "batch": "0x0e8591875df78c5044ce0dad85bbcfed13d54727de86aae2317ce949586953aa",
+        "gate": "0x98aa15652035acbcf099f2ca4771ef71bfaa04bd",
+        "token": "0xb2f3738f19bcd9c401b6534921b9723bf47b9579",
+        "operator": "0x9b6e09eaff847d20f299be6824fea336931a06db",
+        "schedule": "0x50922d9813eeea670d6e3ebefd91b848f09432f16b21b66e4ddbf3779c65fdfe",
+        "proof": "0xe1c571e434d90d35820bfa8e857ed3e6e05906448b7969c5f2b95b3cd2318a59",
+        "version": "1",
+        "hoursPerCentre": "25",
+        "bondPencePerCentre": "5000",
+        "escrowPence": "30000",
+        "cap": "75",
+        "expiry": "1799539200",
+        "submitBefore": "1798394400"
+      }
+    },
+    "digest": "0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9",
+    "until": 1798394400
+  },
+  "rounds": [
+    {
+      "head": {
+        "number": 12418783,
+        "hash": "0xe2ae91e7a9b9bb31f64f95e0696f0a9ac18c1ddd05b9399d74de330096c316e0",
+        "parentHash": "0x307d714df342b37d1ce89a7caa04e8049074723eeb69a4b3ccf824428632589e",
+        "time": 1798318416,
+        "gasLimit": 200000000,
+        "baseFee": 523
+      },
+      "started": 1798318430489,
+      "checkedAt": 1798318447539,
+      "nct": {
+        "nonce": 14,
+        "balance": "1633424040554466975"
+      },
+      "records": [
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 531
+        },
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 531
+        },
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 531
+        }
+      ],
+      "digest": "0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9"
+    },
+    {
+      "head": {
+        "number": 12418785,
+        "hash": "0xf06d845c1388a268ea5b9e5f53301e7ab12816ac32570d8e34a3bc2056fabfa4",
+        "parentHash": "0x1a3ab558d6153ee0b0a891cc5581b2011d1872603a69605c022911e2a1892a9c",
+        "time": 1798318452,
+        "gasLimit": 200000000,
+        "baseFee": 513
+      },
+      "started": 1798318491542,
+      "checkedAt": 1798318508543,
+      "nct": {
+        "nonce": 14,
+        "balance": "1633424040554466975"
+      },
+      "records": [
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 532
+        },
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 532
+        },
+        {
+          "account": {
+            "nonce": 14,
+            "balance": "1633424040554466975"
+          },
+          "gas": 40951925,
+          "price": 532
+        }
+      ],
+      "digest": "0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9"
+    }
+  ],
+  "logSHA256": "b0169ae23eeb72fbd78ee0d71be0f764b51d591c63aee6d87a9b7eba591d260a"
+}

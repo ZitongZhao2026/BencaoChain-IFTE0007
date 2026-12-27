@@ -1,0 +1,26 @@
+{
+  "source": "https://sepolia.etherscan.io/tx/0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49",
+  "retrievedUTC": "2026-12-27T10:38:47.877776+00:00",
+  "htmlSHA256": "9d8e564d90d4c859833bfa45fa6f6608fba7041debbbcd550d0b98732f4ecdbb",
+  "description": "0x9b6e09EA...6931A06DB Call 0xd3e0b708 Method on 0x98aa1565...1BFaa04Bd | Success | Dec-27-2026 10:38:36 AM (UTC)",
+  "selectedRows": [
+    "Transaction Hash: 0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49",
+    "Status:Success",
+    "Block: 124226521 Block Confirmation",
+    "Timestamp: Dec-27-2026 10:38:36 AM +UTC 11 secs agoDec-27-2026 10:38:36 AM +UTCTime FormatsUTCLocalUnix Timestamp",
+    "From: 0x9b6e09EAff847d20f299BE6824fEa336931A06DB",
+    "To: 0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd",
+    "Value: 0 ETH",
+    "Transaction Fee: 0.00079092850891032 ETH",
+    "Gas Price: 1.000523088 Gwei (0.000000001000523088 ETH)",
+    "Gas Limit & Usage by Txn: 1,500,000 | 790,515 (52.7%)",
+    "Other Attributes: Txn Type: 2 (EIP-1559) Nonce: 15 Position In Block: 44"
+  ],
+  "crossChecks": [
+    "transaction hash",
+    "success",
+    "block",
+    "sender",
+    "fee"
+  ]
+}

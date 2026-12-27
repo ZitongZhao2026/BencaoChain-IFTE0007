@@ -1,0 +1,163 @@
+{
+  "batch": "G1-CONTROLLED-DEMO",
+  "scope": "PUBLIC_READ_ONLY_FEASIBILITY",
+  "start": 1798274218864,
+  "hosts": {
+    "publicnode": "ethereum-sepolia-rpc.publicnode.com",
+    "nodies": "ethereum-sepolia-public.nodies.app",
+    "tenderly": "sepolia.gateway.tenderly.co"
+  },
+  "approval": false,
+  "executionAuthorized": false,
+  "wallet": false,
+  "signatures": 0,
+  "submissions": 0,
+  "passed": true,
+  "anchor": {
+    "number": 12415295,
+    "hash": "0x4f0aacd610e14b00b147efcba67961ea7fd39300d2951732a9cbdb5931618d49",
+    "parentHash": "0xdda112d9fa6eafc47b311379c110939c6ef2ee89670043632aac56402741d715",
+    "time": 1798274184,
+    "gasLimit": 199802785,
+    "baseFee": 453359
+  },
+  "accounts": {
+    "nct": {
+      "nonce": 13,
+      "balance": "1670957889953818475"
+    },
+    "verifier": {
+      "nonce": 1,
+      "balance": "97986146368428238"
+    }
+  },
+  "candidate": {
+    "gate": "0x0C8585a9535535a606478DBAaA8fbf91E4A7A023",
+    "token": "0xAd16DfA0EB7B8D8B86841d6C764D38F536f18F68",
+    "gateCodeHash": "0x11e5abaa9ecf49c6e93c4dd8c84e8a42834bcc0ed2d022992f63aae8f97efc5b",
+    "tokenCodeHash": "0x6ec6e0218da875985483b36968e0b2c1faf88888692ba07abfbc7312bfa93d67",
+    "request": "0xcf67313339fc8354018edfaa06e82c2400733b493abb97ad5937850e36e1099d",
+    "intent": "0x8a174a0cfc6428890f7221b4fc70c5fe61e8cb55cb21b510f35115cd088aa281",
+    "initHash": "0xdc3c3436f588c2e4e54aeff7a354f2a5267c89a1095822d5199e4e8aeb636389"
+  },
+  "quotes": {
+    "publicnode": {
+      "estimate": 37832552,
+      "quote": 449848
+    },
+    "nodies": {
+      "estimate": 37832552,
+      "quote": 449848
+    },
+    "tenderly": {
+      "estimate": 37832552,
+      "quote": 449848
+    }
+  },
+  "budget": {
+    "deployLimit": 45399063,
+    "deploymentWei": "90798126000000000",
+    "nctAll": "0.096798126",
+    "verifierAll": "0.0027",
+    "deploymentDigest": "0x526d0d6b873a8adafec098ef924daa54d11064ed9f5dd347f7c89021edb1704e"
+  },
+  "deploymentMatched": true,
+  "counterfactual": {
+    "anchor": {
+      "number": 12415296,
+      "hash": "0xc3e56a61b7ba0648ad2a202cef0b893140e0babf6e7b1aad968ad66909f8d195",
+      "parentHash": "0x4f0aacd610e14b00b147efcba67961ea7fd39300d2951732a9cbdb5931618d49",
+      "time": 1798274208,
+      "gasLimit": 199997903,
+      "baseFee": 442879
+    },
+    "description": "NOT real registration or approval. Runtime and storage from isolated EVM. Header references model the prior block only.",
+    "nodes": {
+      "publicnode": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000,
+          "matched": 91,
+          "stateDigest": "0x1cd3d2b2bea725c39686ef360542bd0fa7557bcce7985a704c7f00dfd9fb3708",
+          "checkExecution": false
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xa13fc5cf2a6cf3e4addde43846d8bcdb06e303b19556e804bace76a059c4ef16",
+          "checkExecution": false
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xc44d442f55c85e646b9223d92f7c14979dbe0f0bc60413d63f6cfff0fef3af39",
+          "checkExecution": true
+        }
+      },
+      "nodies": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000,
+          "matched": 91,
+          "stateDigest": "0x1cd3d2b2bea725c39686ef360542bd0fa7557bcce7985a704c7f00dfd9fb3708",
+          "checkExecution": false
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xa13fc5cf2a6cf3e4addde43846d8bcdb06e303b19556e804bace76a059c4ef16",
+          "checkExecution": false
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xc44d442f55c85e646b9223d92f7c14979dbe0f0bc60413d63f6cfff0fef3af39",
+          "checkExecution": true
+        }
+      },
+      "tenderly": {
+        "attest": {
+          "ok": true,
+          "gasCeiling": 1800000,
+          "matched": 91,
+          "stateDigest": "0x1cd3d2b2bea725c39686ef360542bd0fa7557bcce7985a704c7f00dfd9fb3708",
+          "checkExecution": false
+        },
+        "approve": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xa13fc5cf2a6cf3e4addde43846d8bcdb06e303b19556e804bace76a059c4ef16",
+          "checkExecution": false
+        },
+        "execute": {
+          "ok": true,
+          "gasCeiling": 1500000,
+          "matched": 91,
+          "stateDigest": "0xc44d442f55c85e646b9223d92f7c14979dbe0f0bc60413d63f6cfff0fef3af39",
+          "checkExecution": true
+        }
+      }
+    }
+  },
+  "closing": {
+    "number": 12415296,
+    "hash": "0xc3e56a61b7ba0648ad2a202cef0b893140e0babf6e7b1aad968ad66909f8d195",
+    "parentHash": "0x4f0aacd610e14b00b147efcba67961ea7fd39300d2951732a9cbdb5931618d49",
+    "time": 1798274208,
+    "gasLimit": 199997903,
+    "baseFee": 442879
+  },
+  "allFutureCallsModeled": true,
+  "status": "READ_ONLY_PREFLIGHT_PASS",
+  "finish": 1798274249365,
+  "logHashes": {
+    "publicnode": "a57cb9c4e7644e7d5776756aa2cee80919b580fc9eeb9ff75d3961c3b60c5ba5",
+    "nodies": "5605107449efd37ca312428de0ada8443dfb780bc8ca343319af2335f85ac133",
+    "tenderly": "a6a10351ee4570112d6b994255b50e7c3e1e2097a70413ff34827bb4f7ca86c1"
+  }
+}

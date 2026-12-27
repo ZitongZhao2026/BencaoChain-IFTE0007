@@ -1,0 +1,31 @@
+{
+  "mode": "OFFLINE_BOUNDARY_ONLY",
+  "approved": false,
+  "walletAccess": false,
+  "syntheticDecisionOnly": true,
+  "signatureCount": 0,
+  "archivedReadCounts": [
+    89,
+    89,
+    89
+  ],
+  "intervalMs": 61053,
+  "elapsedMs": 75724,
+  "archivedClientComparison": true,
+  "matchedWalletDigests": [
+    "deploy",
+    "attest",
+    "approve",
+    "execute"
+  ],
+  "rejectedChanges": [
+    "account",
+    "nonce",
+    "chain",
+    "block",
+    "review",
+    "stale",
+    "second handoff",
+    "nonzero value per step"
+  ]
+}
