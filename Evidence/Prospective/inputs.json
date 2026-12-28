@@ -1,0 +1,58 @@
+{
+  "application": {
+    "request": "aae39f0efa3b0e6e7e497c94e661d73c",
+    "batch": "LAB-28",
+    "chainId": 31337,
+    "target": "Lifecycle-L28",
+    "method": "issue",
+    "operator": "NCT-L28",
+    "recipient": "Alice-L28",
+    "value": 0,
+    "base": 8,
+    "reward": 12,
+    "at": "2026-12-28T09:00:00Z",
+    "statement": "capacity",
+    "register": "state"
+  },
+  "capacity": {
+    "batch": "LAB-28",
+    "asOf": "2026-12-28T08:00:00Z",
+    "expiry": "2026-12-29T00:00:00Z",
+    "hours": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "depositsPence": [
+      5000,
+      5000,
+      5000,
+      5000
+    ],
+    "escrowPence": 30000,
+    "opens": "2027-01-14T00:00:00Z",
+    "ends": "2027-01-16T00:00:00Z",
+    "notice": "serviceNotice"
+  },
+  "serviceNotice": {
+    "centre": "B",
+    "issued": "2026-12-27T10:00:00Z",
+    "from": "2027-01-13T00:00:00Z",
+    "to": "2027-01-14T00:00:00Z"
+  },
+  "state": {
+    "batch": "LAB-28",
+    "chainId": 31337,
+    "request": "aae39f0efa3b0e6e7e497c94e661d73c",
+    "used": false,
+    "paused": false,
+    "cumulative": 0,
+    "eligible": true,
+    "allocation": [
+      12,
+      8
+    ],
+    "version": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-28T21:27:31.832Z",
+  "fixed": [
+    [
+      "review.mjs",
+      "8c9d448cf3e7ef0acf74f8e28fffcfc95b56ebad783d87171f21a2daa97ed064"
+    ],
+    [
+      "AGENT.md",
+      "6e16d6a083c46fafa08e8d3bc6f5292da9edb4eb97229bb90415c3a0919f8f92"
+    ]
+  ]
+}

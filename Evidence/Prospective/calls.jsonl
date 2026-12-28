@@ -1,0 +1,2 @@
+{"at":"2026-12-28T21:27:31.953Z","tool":"application","output":{"request":"aae39f0efa3b0e6e7e497c94e661d73c","batch":"LAB-28","chainId":31337,"target":"Lifecycle-L28","method":"issue","operator":"NCT-L28","recipient":"Alice-L28","value":0,"base":8,"reward":12,"at":"2026-12-28T09:00:00Z","statement":"capacity","register":"state"}}
+{"at":"2026-12-28T21:27:34.673Z","tool":"state","output":{"batch":"LAB-28","chainId":31337,"request":"aae39f0efa3b0e6e7e497c94e661d73c","used":false,"paused":false,"cumulative":0,"eligible":true,"allocation":[12,8],"version":1}}

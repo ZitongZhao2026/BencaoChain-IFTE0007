@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-28T21:27:38.873Z",
+  "request": "aae39f0efa3b0e6e7e497c94e661d73c",
+  "trace": "12d02fe020f0473c7f60c5c6df70f680c9ce2e2f0e458a40e75b767c63d8a7b0",
+  "decision": "DENY_SPLIT",
+  "rationale": "The register assigns Alice 12 protected and 8 transferable hours. The application reverses them. Although the total is still 20 and the identifier is unused, four protected hours would become saleable. Stop before backing review or handoff. The register alone resolves the mismatch.",
+  "executionAuthorized": false
+}

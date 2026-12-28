@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-28T21:27:43.599Z",
+  "answer": {
+    "choice": 3,
+    "expected": "DENY_SPLIT",
+    "salt": "151c68717fbd3f7188c81b04a7c297b0df8a89b036676f9f455f89613f568ff5"
+  },
+  "decisionHash": "a7df245f68325717426ef9d7e2d0ae02124d2df2bf2993efbbc3e077d92395b6",
+  "matched": true
+}

@@ -1,0 +1,37 @@
+import fs from 'node:fs';
+import {join,resolve,sep} from 'node:path';
+import {tmpdir} from 'node:os';
+import {fileURLToPath} from 'node:url';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {timing} from './timing.mjs';
+const root=new URL('../',import.meta.url),base=fileURLToPath(root),here=join(base,'Reproduction');
+const read=n=>fs.readFileSync(join(base,n),'utf8');
+const items=read('SHA256SUMS').trimEnd().split(/\r?\n/);
+for(const line of items){
+ const m=/^([a-f0-9]{64})  (.+)$/.exec(line);assert(m);
+ const name=resolve(base,m[2]);assert(name.startsWith(base));
+ assert.equal(createHash('sha256').update(fs.readFileSync(name)).digest('hex'),m[1],m[2]);
+}
+console.log('PASS manifest',items.length);
+assert.deepEqual(timing(root),JSON.parse(read('Reproduction/timing.json')));
+console.log('PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s');
+const tmp=fs.mkdtempSync(join(tmpdir(),'bcu-replay-'));
+try{
+ const local=(script,...args)=>execFileSync(process.execPath,['--require',join(here,'no-network.cjs'),join(tmp,script),...args],{cwd:tmp,encoding:'utf8',env:{...process.env,NODE_PATH:'',NODE_OPTIONS:'--require='+JSON.stringify(join(here,'no-network.cjs'))}});
+ for(const name of ['BCU-Day1','Evidence','Sepolia']){
+  fs.cpSync(join(base,name),join(tmp,name),{recursive:true,filter:p=>!p.split(sep).some(s=>['node_modules','private-session','.git'].includes(s))});
+ }
+ fs.cpSync(join(here,'node_modules'),join(tmp,'BCU-Day1/node_modules'),{recursive:true,filter:p=>!p.split(sep).includes('.bin')});
+ const d=JSON.parse(local('Evidence/Prospective/review.mjs','verify'));
+ assert.deepEqual(d,JSON.parse(read('Reproduction/expected-decision.json')));
+ console.log('PASS prospective record',d.callOrder.join(' -> '),d.decision,'reference match',d.matched);
+ const audit=local('Evidence/Agent-Audit/verify-evidence.mjs');
+ assert.equal(audit,read('Evidence/Agent-Audit/verification.txt').replaceAll('\r\n','\n'));
+ console.log('PASS historical proposals, approval, issue, balances and separate refusal reference');
+ const out=local('BCU-Day1/signed-backing/integrated.mjs');
+ assert.deepEqual(JSON.parse(out),JSON.parse(read('Evidence/Integration/results.json')));
+ console.log('PASS three original runtimes through rebooking and test verifier through delivery');
+ console.log('PASS 15 outstanding, 2000 pence credited, 28000 pence in escrow');
+}finally{fs.rmSync(tmp,{recursive:true,force:true})}

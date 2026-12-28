@@ -1,0 +1,26 @@
+{
+  "scope": "Historical calls only. Desk computes reference plus 900 seconds. Contract checks submitted expiry and recent hash. Approval lasts 1800 seconds.",
+  "rows": [
+    {
+      "step": "approve",
+      "anchor": 12422626,
+      "block": 12422652,
+      "referenceUTC": "2026-12-27T10:33:00.000Z",
+      "deadlineUTC": "2026-12-27T10:48:00.000Z",
+      "includedUTC": "2026-12-27T10:38:36.000Z",
+      "ageSeconds": 336,
+      "remainingSeconds": 564
+    },
+    {
+      "step": "execute",
+      "anchor": 12422653,
+      "block": 12422684,
+      "referenceUTC": "2026-12-27T10:38:48.000Z",
+      "deadlineUTC": "2026-12-27T10:53:48.000Z",
+      "includedUTC": "2026-12-27T10:45:48.000Z",
+      "ageSeconds": 420,
+      "remainingSeconds": 480
+    }
+  ],
+  "elapsed": 432
+}
