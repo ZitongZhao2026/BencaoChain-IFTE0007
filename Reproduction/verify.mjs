@@ -30,8 +30,19 @@ try{
  const audit=local('Evidence/Agent-Audit/verify-evidence.mjs');
  assert.equal(audit,read('Evidence/Agent-Audit/verification.txt').replaceAll('\r\n','\n'));
  console.log('PASS historical proposals, approval, issue, balances and separate refusal reference');
+ console.log(local('Evidence/Unified-Audit/verify.mjs').trim());
+ const original=join(tmp,'BCU-Day1/signed-backing/integrated.mjs');
+ const runFull=process.argv.includes('--fixture');
+ const expected=JSON.parse(read('Evidence/Integration/results.json'));
+ if(!runFull){
+   // Use the archived constructor and replay the original path only in the temporary copy.
+   const src=fs.readFileSync(original,'utf8'),needle=',fixture:await scenario(true)';
+   assert.equal(src.split(needle).length,2);
+   fs.writeFileSync(original,src.replace(needle,''));
+   delete expected.fixture;
+ }
  const out=local('BCU-Day1/signed-backing/integrated.mjs');
- assert.deepEqual(JSON.parse(out),JSON.parse(read('Evidence/Integration/results.json')));
- console.log('PASS three original runtimes through rebooking and test verifier through delivery');
- console.log('PASS 15 outstanding, 2000 pence credited, 28000 pence in escrow');
+ assert.deepEqual(JSON.parse(out),expected);
+ console.log('PASS three original runtimes through rebooking. Delivery evidence:',runFull?'new isolated fixture':'archived fixture checked, no new signing');
+ console.log('PASS 15 recorded after booking closed, 2000 pence credited, 28000 pence in escrow');
 }finally{fs.rmSync(tmp,{recursive:true,force:true})}

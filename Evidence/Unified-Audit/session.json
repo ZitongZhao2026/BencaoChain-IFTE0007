@@ -1,0 +1,90 @@
+{
+  "source": "Supervised Codex conversation, 27 December 2026. Technical extracts retrieved 28 December. Times bound turns, not individual messages. UTC clock lines from command output. Shell quoting normalised, [session] replaces private directory. Unrelated output omitted. No independent timestamp certification.",
+  "batch": "G1-SIGNED-BACKING",
+  "records": [
+    {
+      "stage": "initial",
+      "turnStartUTC": "2026-12-27T10:31:28.000Z",
+      "turnEndUTC": "2026-12-27T10:37:12.000Z",
+      "tool": "Node.js",
+      "codeExcerpt": "import {restore,d} from './desk/stages.mjs';import {checkState} from './desk/policy.mjs';import {lifecycle} from './prepare.mjs';import fs from 'node:fs';const load=f=>JSON.parse(fs.readFileSync('[session]/'+f+'.json'));const ctx=await restore([load('deploy-confirmed')],load('backing-signed'));const a=checkState(d,'backed');console.log(ctx.completed[0],a.length,a.filter(r=>['cumulative','liveLimit','escrow','used'].includes(r.fn)).map(r=>[r.fn,lifecycle.decodeFunctionResult(r.fn,r.expected)[0]]),d.g,d.a,d.t);",
+      "exit": 0,
+      "outputExcerpt": "{\n  step: 'deploy',\n  transactionHash: '0xaf3175af8cea82a54dd5e839caf40f76c7ef9b9a35fd2e981fdcf4d01238adcd',\n  number: 12422618,\n  time: 1798367484,\n  hash: '0x6315e8e46f4411fc5523335ed9195d1ca19c6f4301313e7fbcc503fc714b07ce',\n  nonce: 14,\n  events: [ 'Evidence' ],\n  paidWei: '40203243748563168',\n  evidence: null\n} 93 [\n  [ 'liveLimit', 75n ],\n  [ 'cumulative', 0n ],\n  [ 'escrow', 30000n ],\n  [ 'used', false ]\n] 0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd 0x6aEB0FbB55053F2ddf6719c838E19604b320A308 0xb2F3738f19BCd9c401b6534921b9723BF47b9579"
+    },
+    {
+      "stage": "award",
+      "turnStartUTC": "2026-12-27T10:31:28.000Z",
+      "turnEndUTC": "2026-12-27T10:37:12.000Z",
+      "tool": "Python",
+      "codeExcerpt": "import json\nx=json.load(open('[session]/desk-1798367589195-approve-preview.json'))['prepared']\nprint({k:x[k] for k in ['method','recipient','base','reward','previous','gate']})\nprint({k:x['p'][k] for k in ['nonce','until','maximumWei','value','intent','request','unsignedHash']})",
+      "exit": 0,
+      "outputExcerpt": "{'method': 'approveAlice', 'recipient': '0xd000291F6B839C51D9581cDb277E602D240fCcf3', 'base': 12, 'reward': 8, 'previous': '0xaf3175af8cea82a54dd5e839caf40f76c7ef9b9a35fd2e981fdcf4d01238adcd', 'gate': '0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd'}\n{'nonce': 15, 'until': 1798368480, 'maximumWei': '3000000000000000', 'value': 0, 'intent': '0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524', 'request': '0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383', 'unsignedHash': '0x4b56596bde4b40f3e8ef8e7f007fdeb7e54d891f24cfbdaf21c3119c1be05442'}\nSun Dec 27 10:34:17 UTC 2026"
+    },
+    {
+      "stage": "scope",
+      "turnStartUTC": "2026-12-27T10:31:28.000Z",
+      "turnEndUTC": "2026-12-27T10:37:12.000Z",
+      "agentExcerpt": "工作台已重新识别 NCT，正在复核 `approveAlice`。这笔调用只批准 Alice 的 12 Base 和 8 Reward，序号为 15，最高费用 0.003 Sepolia ETH。部署记录也已与 Etherscan 的交易哈希、区块、发送方和费用交叉核对。"
+    },
+    {
+      "stage": "approval-review",
+      "turnStartUTC": "2026-12-27T10:31:28.000Z",
+      "turnEndUTC": "2026-12-27T10:37:12.000Z",
+      "agentExcerpt": "**请在 MetaMask 核对并确认 `approveAlice`。** 目标为 `0x98aa…04Bd`，序号 15，转账 0，最高费用 0.003 Sepolia ETH。调用须在伦敦时间 10:48 前入块。若显示升级、代付或其他目标，请拒绝"
+    },
+    {
+      "stage": "approved",
+      "turnStartUTC": "2026-12-27T10:38:29.000Z",
+      "turnEndUTC": "2026-12-27T10:42:45.000Z",
+      "tool": "Node.js",
+      "codeExcerpt": "import {restore,d} from './desk/stages.mjs';import {steps,checkState} from './desk/policy.mjs';import {lifecycle,handoff,roles} from './prepare.mjs';import fs from 'node:fs';import assert from 'node:assert/strict';\nconst load=f=>JSON.parse(fs.readFileSync('[session]/'+f+'.json'));\nconst seq=steps.slice(0,steps.indexOf('approve')+1).map(k=>load(k+'-confirmed'));\nconst ctx=await restore(seq,load('backing-signed'));const a=checkState(d,seq.length===2?'approved':'issued',ctx.completed[1]);\nassert.deepEqual(ctx.completed,seq.map(x=>x.record));\nconsole.log(ctx.completed.at(-1),a.length,new Date((ctx.completed[1].time+1800)*1000).toISOString());\nfor(const r of a.filter(r=>['cumulative','liveLimit','escrow','used','phase','approvalBlock','expires'].includes(r.fn)||r.fn==='balanceOf'&&r.args[0]===roles.alice))console.log(r.fn,r.args?.[1]??'',(r.to===d.g?handoff:lifecycle).decodeFunctionResult(r.fn,r.expected)[0]);\nfor(const r of Object.values(seq.at(-1).logs)){\n const t=r.find(x=>x.request.method==='eth_getTransactionReceipt'&&!x.error).response.result;\n console.log(t.type,t.status,t.logs.length,Number(t.gasUsed));\n}",
+      "exit": 0,
+      "outputExcerpt": "{\n  step: 'approve',\n  transactionHash: '0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49',\n  number: 12422652,\n  time: 1798367916,\n  hash: '0x3fc6723d43a9cc772891193642d4b719702d39598e76b95602ea4331a33bea53',\n  nonce: 15,\n  events: [ 'HumanApproval' ],\n  paidWei: '790928508910320',\n  evidence: '0x2a65704212416f9c7949f3eb193c51e1f0861760dd0c6c9d31370b59d16a5a62'\n} 93 2026-12-27T11:08:36.000Z\nliveLimit  75n\ncumulative  0n\nescrow  30000n\nused  false\nbalanceOf 101 0n\nbalanceOf 102 0n\nphase  1n\napprovalBlock  12422652n\nexpires  1798369716n\n0x2 0x1 1 790515\n0x2 0x1 1 790515\n0x2 0x1 1 790515\nSun Dec 27 10:39:36 UTC 2026"
+    },
+    {
+      "stage": "balance-review",
+      "turnStartUTC": "2026-12-27T10:38:29.000Z",
+      "turnEndUTC": "2026-12-27T10:42:45.000Z",
+      "agentExcerpt": "[事前批准交易](https://sepolia.etherscan.io/tx/0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49)已成功。三个节点都确认区块 12,422,652 记录了 `HumanApproval`，Alice 两类余额仍为 0，请求未使用。批准在伦敦时间 11:08:36 到期，发行调用还会有单独的有效期。"
+    },
+    {
+      "stage": "decode",
+      "turnStartUTC": "2026-12-27T10:38:29.000Z",
+      "turnEndUTC": "2026-12-27T10:42:45.000Z",
+      "tool": "Node.js",
+      "codeExcerpt": "import fs from 'node:fs';import assert from 'node:assert/strict';import {roles,handoff,lifecycle} from './prepare.mjs';import {restore,d,propose} from './desk/stages.mjs';\nconst read=n=>JSON.parse(fs.readFileSync('[session]/'+n+'.json'));const a=read('approve-confirmed');const ctx=await restore([read('deploy-confirmed'),a],read('backing-signed'));\nconst {prepared:t}=read('desk-1798367589195-execute-preview');const tx=t.p;\nassert.deepEqual(tx,propose(ctx,t.anchor,16));const parsed=handoff.parseTransaction(t.tx);assert.equal(parsed.name,'executeAlice');const [intent,prior]=parsed.args;assert.equal(intent,d.intent);assert.equal(prior,a.record.hash);assert.equal(t.previous,a.record.transactionHash);assert.equal(tx.request,a.pin.proposal.request);assert.equal(tx.to,ctx.gate);assert.equal(tx.from,roles.nct);assert.equal(tx.value,0);assert.equal(t.recipient,roles.alice);assert(t.base===12&&t.reward===8);assert(tx.until<=a.record.time+1800);console.log({method:parsed.name,nonce:tx.nonce,destination:tx.to,prior,recipient:t.recipient,quantities:[t.base,t.reward],expires:new Date(tx.until*1000).toISOString(),maximumWei:tx.maximumWei,selector:t.tx.data.slice(0,10),request:tx.request});",
+      "exit": 0,
+      "outputExcerpt": "{\n  method: 'executeAlice',\n  nonce: 16,\n  destination: '0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd',\n  prior: '0x3fc6723d43a9cc772891193642d4b719702d39598e76b95602ea4331a33bea53',\n  recipient: '0xd000291F6B839C51D9581cDb277E602D240fCcf3',\n  quantities: [ 12, 8 ],\n  expires: '2026-12-27T10:53:48.000Z',\n  maximumWei: '3000000000000000',\n  selector: '0x3f4e6dd1',\n  request: '0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383'\n}\nSun Dec 27 10:40:11 UTC 2026"
+    },
+    {
+      "stage": "execution-review",
+      "turnStartUTC": "2026-12-27T10:38:29.000Z",
+      "turnEndUTC": "2026-12-27T10:42:45.000Z",
+      "agentExcerpt": "**请在 MetaMask 核对并确认最后一笔发行交易 `executeAlice`（`0x3f4e6dd1`）。** NCT 序号 16，目标 `0x98aa…04Bd`，转账 0，最高费用 0.003 Sepolia ETH。它引用已核验的批准区块，只向 Alice 发行 12 Base 和 8 Reward，须在伦敦时间 10:53:48 前入块。若参数不符或出现额外授权，请拒绝"
+    },
+    {
+      "stage": "estimates",
+      "turnStartUTC": "2026-12-27T10:38:29.000Z",
+      "turnEndUTC": "2026-12-27T10:42:45.000Z",
+      "tool": "Python",
+      "codeExcerpt": "import json\nd=json.load(open('[session]/execute-handoff.json'))\nfor a in ['first','second']:print(a,d['machine'][a]['head']['number'],[x['gas'] for x in d['machine'][a]['checks']])\nprint(d['pin']['review']['pending'], d['pin']['review']['latest'],d['pin']['proposal']['unsignedHash'])",
+      "exit": 0,
+      "outputExcerpt": "first 12422655 [835693, 835693, 835693]\nsecond 12422659 [835693, 835693, 835693]\n16 16 0xd1124493d8ab81d8fd0f4102dd4ba63037cec0d2a0a26fad750c2de1ef0386b4\n{\"time\":1798368068927,\"step\":\"execute\",\"phase\":\"verified\",\"block\":12422659}\n{\"time\":1798368069471,\"step\":\"execute\",\"phase\":\"wallet-preview\"}\nSun Dec 27 10:41:17 UTC 2026"
+    },
+    {
+      "stage": "issued",
+      "turnStartUTC": "2026-12-27T10:45:49.000Z",
+      "turnEndUTC": "2026-12-27T10:50:14.000Z",
+      "tool": "Node.js",
+      "codeExcerpt": "import {restore,d} from './desk/stages.mjs';import {steps,checkState} from './desk/policy.mjs';import {lifecycle,handoff,roles} from './prepare.mjs';import fs from 'node:fs';import assert from 'node:assert/strict';\nconst load=f=>JSON.parse(fs.readFileSync('[session]/'+f+'.json'));\nconst seq=steps.slice(0,steps.indexOf('execute')+1).map(k=>load(k+'-confirmed'));\nconst ctx=await restore(seq,load('backing-signed'));const a=checkState(d,seq.length===2?'approved':'issued',ctx.completed[1]);\nassert.deepEqual(ctx.completed,seq.map(x=>x.record));\nconsole.log(ctx.completed.at(-1),a.length,new Date((ctx.completed[1].time+1800)*1000).toISOString());\nfor(const r of a.filter(r=>['cumulative','liveLimit','escrow','used','phase','approvalBlock','expires'].includes(r.fn)||r.fn==='balanceOf'&&r.args[0]===roles.alice))console.log(r.fn,r.args?.[1]??'',(r.to===d.g?handoff:lifecycle).decodeFunctionResult(r.fn,r.expected)[0]);\nfor(const r of Object.values(seq.at(-1).logs)){\n const t=r.find(x=>x.request.method==='eth_getTransactionReceipt'&&!x.error).response.result;\n console.log(t.type,t.status,t.logs.length,Number(t.gasUsed));\n}",
+      "exit": 0,
+      "outputExcerpt": "{\n  step: 'execute',\n  transactionHash: '0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304',\n  number: 12422684,\n  time: 1798368348,\n  hash: '0x6bceef1e003679cdc6ef2885864e4ba95c4630b42d6f0dd72afbb947ab673cfd',\n  nonce: 16,\n  events: [ 'TransferSingle', 'TransferSingle', 'Issued', 'Completed' ],\n  paidWei: '823364478641745',\n  evidence: '0xcc7eb7a3fb7d3a99356d785afaff584eb7d7a1eaff8794332022f5db99be081c'\n} 93 2026-12-27T11:08:36.000Z\nliveLimit  75n\ncumulative  20n\nescrow  30000n\nused  true\nbalanceOf 101 12n\nbalanceOf 102 8n\nphase  2n\napprovalBlock  12422652n\nexpires  1798369716n\n0x2 0x1 4 822915\n0x2 0x1 4 822915\n0x2 0x1 4 822915\nSun Dec 27 10:46:34 UTC 2026"
+    },
+    {
+      "stage": "reconciled",
+      "turnStartUTC": "2026-12-27T10:45:49.000Z",
+      "turnEndUTC": "2026-12-27T10:50:14.000Z",
+      "agentExcerpt": "**发行已成功，钱包操作全部结束。** [发行交易](https://sepolia.etherscan.io/tx/0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304)比[事前批准](https://sepolia.etherscan.io/tx/0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49)晚 7 分 12 秒。三个节点的前后状态与离线回放一致，Alice 从 0/0 变为 12/8"
+    }
+  ]
+}

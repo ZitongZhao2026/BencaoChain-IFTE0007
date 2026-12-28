@@ -1,0 +1,7 @@
+{
+  "at": "2026-12-28T22:10:50.334Z",
+  "result": "CLEAR_NOTICE",
+  "why": "C2 was available by noon and supersedes C1 for A-3. Subtracting eight hours gives 22:00 UTC on 9 January to 00:00 UTC on 10 January. The closure ends exactly at the start of service, so no service minute is lost. C3 concerns A-4. This resolves only the notice and confers no approval.",
+  "trace": "5936a580ace0492cae1d4c7372c2f3125554906588dc4bb9b6e558b61051641f",
+  "authorised": false
+}

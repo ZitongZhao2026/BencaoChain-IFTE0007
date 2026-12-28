@@ -1,5 +1,7 @@
 # BencaoChain · IFTE0007
 
+**[Start here](START-HERE.md)** · [Original session evidence and batch map](Evidence/Unified-Audit/README.md)
+
 One BCU is the right to request one whole hour of G1 GPU service. A centre keeps its equipment. Base (101) protects a minimum allocation. Only Reward (102) can move through a sale. This prototype uses synthetic records, test assets and a model of sterling settlement.
 
 **Start with the [narrated walkthrough](Walkthrough.mp4)** (4 min 49 s, H.264/AAC) and the [public evidence](Sepolia/13-approved-issuance/05-chain-replay.json). The submitted ZIP is the definitive implementation snapshot. No wallet, signing key, paid provider or AI account is needed to review it.
@@ -13,7 +15,7 @@ One BCU is the right to request one whole hour of G1 GPU service. A centre keeps
 | 02:33 | Adverse cases | [Agent matrix](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/matrix.md) |
 | 02:50 | Prospective decision with the answer withheld | [LAB-28](Evidence/Prospective/README.md) |
 | 03:07 | Registration mismatch and independent approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
-| 03:58 | Reference block ages and approval timing | [Measured times](Reproduction/timing.json) |
+| 03:58 | Session evidence and reference block ages | [Session extracts](Evidence/Unified-Audit/session.json) and [measured times](Reproduction/timing.json) |
 | 04:15 | Integrated local service test | [Test scope and results](Evidence/Integration/) |
 | 04:32 | Offline verification | [Replay script](BCU-Day1/signed-backing/replay-public.mjs) |
 
@@ -27,7 +29,7 @@ npm ci --ignore-scripts --no-audit --no-fund
 npm run verify
 ```
 
-The core suite passed on [macOS](Reproduction/records/macos.txt) and [Ubuntu](Reproduction/records/ubuntu.txt). Ganache is only needed for the optional historical lab. The ZIP is the authoritative snapshot. If checking a Git checkout, preserve original line endings. All paths below are relative to the extracted root.
+The current replay is checked from the distribution ZIP. See the [Ubuntu runs](https://github.com/ZitongZhao2026/BencaoChain-IFTE0007/actions/workflows/verify-release.yml) for its digest and results. The preceding core suite passed on [macOS](Reproduction/records/macos.txt) and [Ubuntu](Reproduction/records/ubuntu.txt). Ganache is only needed for the optional historical lab. The ZIP is the authoritative snapshot. If checking a Git checkout, preserve original line endings. All paths below are relative to the extracted root.
 
 | Evidence | What it supports |
 |---|---|
@@ -111,10 +113,10 @@ For a new local run in a disposable copy, run `node replay.mjs` inside BCU-Day1/
 
 The [compiler and local deployment harness](BCU-Day1/lifecycle/lab.mjs) creates temporary actors and Lifecycle in a simulated call through Simulation.sol. For the public build inspect [plan.mjs](BCU-Day1/sepolia-v3/plan.mjs), the [batch](Sepolia/batch.json) and [backing](Sepolia/backing.json). The original constructor takes the issuer, separate verifier, holders ordered alice, chen, david, bob, schedule digest, the four Unix cutoffs in trade, cancellation, booking and delivery order, and 10,000 pence of buyer cash. Check the archived deployment input and 12,177-byte runtime against the deployment receipt. Do not redeploy or resend. The original authorisation window and account sequence cannot be reused.
 
-The local experiment sells five Reward units for £27.50. After metered use, 20 cumulative less five burned leaves 15 outstanding. Escrow falls to £280. The [corrected timing checks](BCU-Day1/LocalControls/results.json) concern a separate build. The original G1-03 contract measures duration from the booking timestamp. Do not use it for physical delivery. The archived scripts approve-and-broadcast.mjs and issue-remaining-holders.mjs are historical source only. Do not run them, connect wallets or provide credentials. No private keys are included.
+The local experiment sells five Reward units for £27.50. After metered use, 20 cumulative less five burned leaves 15 recorded after booking closed. Escrow falls to £280. The [corrected timing checks](BCU-Day1/LocalControls/results.json) concern a separate build. The original G1-03 contract measures duration from the booking timestamp. Do not use it for physical delivery. The archived scripts approve-and-broadcast.mjs and issue-remaining-holders.mjs are historical source only. Do not run them, connect wallets or provide credentials. No private keys are included.
 
 ## Report and media
 
-Run `pdflatex -no-shell-escape BencaoChain-IFTE0007-Final.tex` twice from this directory. The report draws the two-centre stress scenario in LaTeX and embeds two original explorer screenshots. The separate LaTeX source bundle supplies repository.tex with the fixed implementation commit. Without that file the cover displays the archive name instead. This avoids embedding a commit hash in its own contents. The ZIP remains usable independently. The old BCU-2 scenario and its artwork remain in the implementation archive for provenance. They are outside the final report and were never issued.
+Run `pdflatex -no-shell-escape BencaoChain-IFTE0007-Final.tex` twice from the extracted LaTeX source directory. The report draws the two-centre stress scenario in LaTeX and embeds two original explorer screenshots. The separate LaTeX source bundle supplies repository.tex with the fixed implementation commit. Without that file the cover displays the archive name instead. This avoids embedding a commit hash in its own contents. The ZIP remains usable independently. The old BCU-2 scenario and its artwork remain in the implementation archive for provenance. They are outside the final report and were never issued.
 
 The historical [allocation chart script](media/allocation.py) uses matplotlib. The [walkthrough script](media/walkthrough.py) uses macOS system voice Daniel, ReportLab, Poppler and FFmpeg. Pass a new output directory to the script. It renders a narrated evidence walkthrough without reconnecting to a chain. Library and design sources are attributed in the report and package lock.

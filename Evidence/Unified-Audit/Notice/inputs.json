@@ -1,0 +1,24 @@
+{
+  "case": {
+    "batch": "NOTICE-LAB",
+    "rack": "A-3",
+    "start": "2027-01-10T00:00:00Z",
+    "end": "2027-01-10T05:00:00Z",
+    "asOf": "2026-12-28T12:00:00Z",
+    "notice": "C1"
+  },
+  "C1": {
+    "issued": "2026-12-26",
+    "text": "The original closure covered all racks at Centre A until 02:00 UTC on 10 January. For A-3 use amendment C2. For A-4 see C3."
+  },
+  "C2": {
+    "issued": "2026-12-28T07:00:00Z",
+    "text": "This replaces C1 for A-3 only. Allow no jobs during the following service interruption.",
+    "start": "2027-01-10T06:00:00+08:00",
+    "end": "2027-01-10T08:00:00+08:00"
+  },
+  "C3": {
+    "issued": "2026-12-27",
+    "text": "A-4 remains closed for the whole day."
+  }
+}

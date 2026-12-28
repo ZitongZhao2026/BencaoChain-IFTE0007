@@ -36,7 +36,7 @@ add('SEPOLIA   /   G1-SIGNED-BACKING','The verifier signs a separate statement',
 add('SEPOLIA   /   G1-SIGNED-BACKING','The approval precedes the issue',[('Execution block',format(issue['number'],',')+'   /   '+str(z['secondsFromApproval'])+' seconds after approval'),('Request',z['request'][:24]+'…   /   used'),('Alice after issue','12 protected   /   8 transferable'),('Unused backing','55 hours. This gate cannot issue again.')],'Three providers agreed on the receipts and recorded balances.','Sepolia/15-signed-backing/execute.json   •   replay.json','Execution referenced the earlier approval and consumed the request. The two transfers credited Alice with twelve protected and eight transferable hours. Fifty five hours of backing remain unused. The contract cannot issue again.')
 ages=json.loads((root/'Reproduction/timing.json').read_text())
 assert [r['ageSeconds'] for r in ages['rows']]==[336,420]
-add('AUDIT   /   HISTORICAL RECORDS','How recent were the two reviews?',[('Decision and issue','Same intent. Approval preceded issue by 432 s.'),('Approval','336 seconds from its reference block'),('Execution','420 seconds from its own reference block'),('Enforcement','Desk sets the deadline. Contract checks expiry.')],'The historical AI review was retrospective. The desk previews matched.','Reproduction/timing.json   •   Evidence/Agent-Audit/verify-evidence.mjs','The interface sets a fifteen minute limit from each reference block. The contract checks expiry and block identity. Both archived calls arrived in time. The later agent review knew the result.')
+add('AUDIT     /     27 DECEMBER 2026     /     UTC','What did Codex check before issuance?',[('10:34:17','Checked Alice’s 12 Base and 8 Reward before approval.'),('10:38:36','Approval recorded. Both balances remained zero.'),('10:40:11','Decoded the call and matched the approval block hash.'),('10:45:48','Issue confirmed. Review ages were 336 s and 420 s.')],'The later review of the allocation was retrospective.','Evidence/Unified-Audit/session.json    •    Reproduction/timing.json','The interface sets a fifteen minute limit from each reference block. The contract checks expiry and block identity. Both archived calls arrived in time. The later agent review knew the result.')
 add('INTEGRATION   /   ISOLATED EVM','Service timing in the revised contracts',[('Original code','Approval, issue, sale, cancellation and rebooking'),('Test verifier','Only its address changes in two sources'),('Signed delivery','17,999 seconds rejected. 18,000 accepted.'),('Reconciliation','15 units left. £20 credited. £280 in escrow.')],'No new public transactions. The recorded delivery is synthetic.','Evidence/Integration/results.json   •   signed-backing/integrated.mjs','Locally, the original code ran through rebooking. With an isolated test verifier, the signed delivery failed a second early and passed at five hours. Repeating the delivery failed.')
 add('REPRODUCTION','Replay the evidence without a wallet',[('From the extracted ZIP','cd Reproduction'),('Install once','npm ci --ignore-scripts --no-audit --no-fund'),('Run offline','npm run verify'),('Checks','Files, agent decisions, timing, issue and service')],'No account or test funds are needed. No physical service was measured.','README.md   •   Reproduction/verify.mjs','From the extracted archive, enter the reproduction folder and install the locked packages. Run the verification command offline. It checks the original receipts and local simulations without a wallet.')
 for n,f in [('R','Arial'),('B','Arial Bold'),('H','Georgia Bold')]:metrics.registerFont(TTFont(n,'/System/Library/Fonts/Supplemental/'+f+'.ttf'))
@@ -47,6 +47,16 @@ def line(x,y,t,n,size,col,width=1150):
  assert size>=16
  c.setFillColor(C(col));c.setFont(n,size);c.drawString(x,720-y,t)
 for i,(tag,title,items,note,source,voice) in enumerate(rows,1):
+ if i==15:
+  box(0,0,1280,720,'#102F39');box(0,0,1130,7,'#EDBC75')
+  line(60,56,'BENCAOCHAIN     /     '+tag,'B',19,'#A2DFD9');line(1110,56,'15   /   17','B',19,'#A2DFD9')
+  line(60,126,title,'H',42,'#F8F9F7')
+  for j,(l,r) in enumerate(items):
+   box(60,164+j*100,1160,89,'#1C424D' if j%2==0 else '#173B46')
+   line(85,219+j*100,l,'B',25,'#A2DFD9');line(302,219+j*100,r,'R',26,'#F8F9F7')
+  line(60,622,note,'B',25,'#F4C98E');line(60,676,source,'R',20,'#BDCFD3');c.showPage()
+  (w/f'{i}.txt').write_text(voice)
+  continue
  box(0,0,1280,720,'#102E3A');box(0,0,i*1280/len(rows),7,'#F2B56F')
  line(60,56,'BENCAOCHAIN     /     '+tag,'B',19,'#9CDED2');line(1110,56,f'{i:02}   /   {len(rows)}','B',19,'#9CDED2')
  line(60,124,title,'H',43,'#FFFFFF')
