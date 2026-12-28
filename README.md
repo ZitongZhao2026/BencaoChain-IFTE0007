@@ -11,11 +11,31 @@ One BCU is the right to request one whole hour of G1 GPU service. A centre keeps
 | 01:08 | Three issues and explorer records | [Issue records and images](Sepolia/13-approved-issuance/) |
 | 01:59 | Local sale, booking, cancellation and use | [Local lifecycle](BCU-Day1/lifecycle/runs/2026-12-19T21-25-15-249Z/matrix.md) |
 | 02:33 | Adverse cases | [Agent matrix](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/matrix.md) |
-| 02:50 | Proposed BCU-2 allocation | [Scenario only](token_allocation_pie.png) and [replay comparison](verification.json) |
+| 02:50 | Prospective decision with the answer withheld | [LAB-28](Evidence/Prospective/README.md) |
 | 03:07 | Registration mismatch and independent approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
-| 03:58 | Historical proposals and retrospective review | [Evidence index](Evidence/Agent-Audit/) |
+| 03:58 | Reference block ages and approval timing | [Measured times](Reproduction/timing.json) |
 | 04:15 | Integrated local service test | [Test scope and results](Evidence/Integration/) |
 | 04:32 | Offline verification | [Replay script](BCU-Day1/signed-backing/replay-public.mjs) |
+
+## Start here for marking
+
+From the root of the extracted ZIP, use the independent [replay environment](Reproduction/README.md). Installation needs the registry or a populated cache. The remaining work runs locally. Do not launch any wallet interface.
+
+```sh
+cd Reproduction
+npm ci --ignore-scripts --no-audit --no-fund
+npm run verify
+```
+
+The core suite passed on [macOS](Reproduction/records/macos.txt) and [Ubuntu](Reproduction/records/ubuntu.txt). Ganache is only needed for the optional historical lab. The ZIP is the authoritative snapshot. If checking a Git checkout, preserve original line endings. All paths below are relative to the extracted root.
+
+| Evidence | What it supports |
+|---|---|
+| [G1-LAB-02](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/tools.jsonl) | Original agent choices, dated inputs, simulated approval and reconciliation |
+| [LAB-28](Evidence/Prospective/README.md) | One fresh decision made before answer disclosure, with an early stop |
+| [G1-03](Sepolia/13-approved-issuance/) | Original 75 issued and a [separate refusal](Sepolia/03-rejection/) |
+| [G1-SIGNED-BACKING](Sepolia/15-signed-backing/) | Prior public authorisation and issue 432 seconds later. Review ages were [336 and 420 seconds](Reproduction/timing.json). |
+| [Service test](Evidence/Integration/) | Local simulations only, with a test verifier for delivery |
 
 ## Evidence guide for the revised submission
 
@@ -39,26 +59,7 @@ Approval contract [0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd](https://sepolia.e
 
 The [balance comparison](Sepolia/15-signed-backing/balances.json) decodes the states immediately before and after issue. The [deployment](Sepolia/15-signed-backing/explorer/deploy.jpg), [approval](Sepolia/15-signed-backing/explorer/approve.jpg) and [issue](Sepolia/15-signed-backing/explorer/execute.jpg) images are original Etherscan captures. The corresponding JSON extracts record selected fields, URLs and retrieval times. The issuer reported personally confirming each wallet request. The independent on-chain evidence consists of the signed transactions and their events.
 
-### Verify the new records without a wallet
-
-Run the following from the extracted root in a disposable copy with Node 18.13.0 and npm. Installation uses the package registry. The replay needs no network, secrets, browser or wallet. No deployment is required. Do not start a signing session to reproduce these results.
-
-```sh
-shasum -a 256 -c SHA256SUMS
-cd BCU-Day1
-npm ci --ignore-scripts --no-audit --no-fund
-node signed-backing/replay-public.mjs > ../signed-replay.json
-diff -u ../Sepolia/15-signed-backing/replay.json ../signed-replay.json
-node signed-backing/balance-audit.mjs > ../balances-check.json
-diff -u ../Sepolia/15-signed-backing/balances.json ../balances-check.json
-npm ci --prefix signed-backing --ignore-scripts --no-audit --no-fund
-cd ..
-node Evidence/Agent-Audit/verify-evidence.mjs
-node BCU-Day1/signed-backing/integrated.mjs > integrated-check.json
-diff -u Evidence/Integration/results.json integrated-check.json
-```
-
-Both lockfiles are needed for the integrated test. Compare the audit output with [verification.txt](Evidence/Agent-Audit/verification.txt). The integrated result should match byte for byte. All commands above use archived data after installation.
+### What the core replay checks
 
 The [offline verifier](BCU-Day1/signed-backing/replay-public.mjs) rebuilds the message from the public deployment input and checks the verifier signature. It reconstructs all three issuer transactions, matches block links, costs and events, then compares the recorded responses to the expected contract state. Each deployed state includes 71 token and 22 approval checks. A successful comparison produces no differences. See [the replay](Sepolia/15-signed-backing/replay.json) and [the isolated rehearsal](BCU-Day1/signed-backing/offline/guarded-rehearsal.json). The rehearsal substitutes a public test vector and is separate from the live data.
 
@@ -82,7 +83,7 @@ The names are synthetic. Match addresses against [the holder list](Sepolia/13-ap
 3. The [operator statement](Sepolia/13-approved-issuance/06-operator-statement.md) records confirmation of prior personal approval of each allocation. Alice's script generated 02 automatically before broadcast. It is not a separately signed human decision. There are no equivalent files for Bob and Carol. The on-chain checks enforce issuer identity, award, limits, proof and uniqueness. The public scripts did not require the separate mock decision used in the lab.
 4. Folders 05–12 document earlier checks, a pre-issue zero-holder image, frozen reviews and deployment observations. The original v3.5 reviewer remains read-only. The independent coursework-handoff trial is a different deployment. Its records do not authorise G1-03. Historical references to earlier appendices or paths in archived files use their original numbering. The current evidence map is A for G1-03, B for local tests, C for timing controls and D for the two additional public trials.
 
-## Reproduce from a fresh extraction
+## Optional historical Ganache lab in a separate fresh copy
 
 Check the manifest from the extracted root before installing dependencies. On Linux replace shasum -a 256 with sha256sum. Each nested manifest retains its original scope. The root manifest covers every file inside the implementation directory except itself. The distribution ZIP is checked separately.
 
@@ -114,6 +115,6 @@ The local experiment sells five Reward units for £27.50. After metered use, 20 
 
 ## Report and media
 
-Run `pdflatex -no-shell-escape BencaoChain-IFTE0007-Final.tex` twice from this directory. The report embeds the chart and two original explorer screenshots. The separate LaTeX source bundle supplies repository.tex with the fixed implementation commit. Without that file the cover displays the archive name instead. This avoids embedding a commit hash in its own contents. The ZIP remains usable independently. The proposed 100,000 BCU-2 distribution is a separate financing scenario. None were issued.
+Run `pdflatex -no-shell-escape BencaoChain-IFTE0007-Final.tex` twice from this directory. The report draws the two-centre stress scenario in LaTeX and embeds two original explorer screenshots. The separate LaTeX source bundle supplies repository.tex with the fixed implementation commit. Without that file the cover displays the archive name instead. This avoids embedding a commit hash in its own contents. The ZIP remains usable independently. The old BCU-2 scenario and its artwork remain in the implementation archive for provenance. They are outside the final report and were never issued.
 
-The [chart script](media/allocation.py) uses matplotlib. The [walkthrough script](media/walkthrough.py) uses macOS system voice Daniel, ReportLab, Poppler and FFmpeg. Pass a new output directory to the script. It renders a narrated evidence walkthrough without reconnecting to a chain. Library and design sources are attributed in the report and package lock.
+The historical [allocation chart script](media/allocation.py) uses matplotlib. The [walkthrough script](media/walkthrough.py) uses macOS system voice Daniel, ReportLab, Poppler and FFmpeg. Pass a new output directory to the script. It renders a narrated evidence walkthrough without reconnecting to a chain. Library and design sources are attributed in the report and package lock.

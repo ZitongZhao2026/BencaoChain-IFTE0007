@@ -17,7 +17,7 @@
 \fancyhead[R]{\sffamily\small\color{ink}\nouppercase{\leftmark}}
 \fancyfoot[L]{\sffamily\footnotesize\color{ink}UCL \quad / \quad Decentralised Finance and Blockchain \quad / \quad 2026--27}
 \fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
-\newcommand{\bodyfont}{\fontsize{10.5pt}{14.05pt}\selectfont}
+\newcommand{\bodyfont}{\fontsize{11pt}{14.65pt}\selectfont}
 \newcommand{\heading}[2]{\par\noindent{\sffamily\bfseries\fontsize{16}{18.5}\selectfont\color{sea}#1\quad\color{ink}#2\par}\vspace{3pt}}
 \newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
 \newcommand{\pg}[1]{\clearpage\markboth{#1}{#1}\bodyfont}
@@ -31,7 +31,7 @@
 \newcommand{\band}[1]{\par\colorbox{ink}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\sffamily\small\bfseries\color{white}#1}}\par}
 \raggedbottom\emergencystretch=1.8em
 \begin{document}
-\color{ink}\bodyfont
+\color{ink}\bodyfont\setlength{\emergencystretch}{2.5em}\rightskip=0pt plus 1.7em\relax
 \thispagestyle{empty}
 {\sffamily\bfseries\color{sea}UCL\hfill IFTE0007 \quad / \quad 2026--27}\par
 {\color{sea}\rule{\linewidth}{1.2pt}}
@@ -61,15 +61,15 @@ G1-03 allocation (Appendix A) and separate approval trial (Appendix D).
 
 \pg{Research problem and institutional design}
 \heading{01}{Executive Summary and Introduction}
-Two independent projects in a public research programme model responses to traditional Chinese medicines. One awaits data while its computing allowance expires. The other has data but lacks computing capacity. The programme may pay twice while funded equipment stands idle.
+Two research teams model responses to traditional Chinese medicines. One awaits data while its computing allowance expires. The other needs more capacity. A public funder may therefore pay twice while equipment stands idle.
 
-BencaoChain lets teams sell unused service rights before booking. Each indivisible Bencao Compute Unit (BCU) entitles its holder to request one hour on a graphics processing unit (GPU).\footnote{A GPU performs calculations in parallel. Under the proposed G1 standard, a dedicated device with at least 24 GiB of memory must match the reference device's throughput on the same synthetic task and software version. Replace interrupted hours in full. No hardware was tested.} The buyer books separately. Equipment, reservations, data and results remain with their owners. The seller gives up a claim on the shared pool. The buyer may use a different centre, so capacity must be comparable across providers.
+BencaoChain lets teams sell unused rights before booking. One indivisible Bencao Compute Unit (BCU) entitles its holder to request one hour on a graphics processing unit (GPU).\footnote{A GPU processes calculations in parallel. A dedicated G1 device would require at least 24 GiB of memory.} The seller relinquishes a claim on pooled capacity. Only Reward units can be sold. Base units protect continuing research. The buyer books separately, possibly elsewhere. Equipment, reservations, data and results stay with their owners.
 
-Three teams received 75 units on Ethereum's Sepolia test network. A separate trial required public approval before issue. Local experiments linked a £27.50 purchase to five hours of simulated service. Research, custody, metering and sterling records were synthetic.
+Three teams received 75 units on Ethereum's Sepolia test network. A separate trial enforced prior approval. A local £27.50 trade supported five hours of simulated service. Research, custody, metering and cash records were synthetic.
 
-\heading{02}{Institutional Design, Token Rights, and Case Comparison}
-\sub{Institutional Roles and Off-Chain Dependencies}
-The proposed National Compute Trust (NCT) owes service on timely requests without promising a specific slot. Centres deliver under contract. A registrar links addresses to claimants. A custodian holds cash and deposits. If records conflict after settlement, the registrar must trace signed instructions and arrange contractual restitution. Correcting a register cannot reverse a completed transfer.
+\heading{02}{Contractual Rights and Institutional Roles}
+
+The proposed National Compute Trust (NCT) owes service on timely requests without promising a particular slot. Centres deliver under contract. A custodian holds funds and deposits. A registrar links addresses to claimants. After settlement, correcting the register cannot reverse a transfer. Disputes require signed records and contractual restitution.
 
 \begingroup\setlength{\parskip}{3pt}\setlength{\fboxsep}{5pt}
 \band{Off-chain obligations and sources of evidence}
@@ -87,91 +87,101 @@ The proposed National Compute Trust (NCT) owes service on timely requests withou
 \role{Exercise}{Lock units, remove used\\units and credit provider}
 \endgroup
 \capline{Figure 1}{Handoff enforces approval. Backing verifies delivery instructions. The public trial ends at issue.}
+\sub{Service equivalence}
+Admission requires $Q_i/Q_{\mathrm{ref}}\geq1$, comparing completed tasks per hour on identical inputs and software against a reference device. Exclude slower machines and replace interrupted hours in full. The verifier would certify only complete hours on the agreed workload. Neither the reference machine nor its performance has been certified in this experiment.
 
 \pg{Institutional comparison and valuation}
-\sub{Comparison with HSBC Orion (2024) and Design Trade-offs}
+\sub{Institutional comparison and adoption costs}
 HSBC linked fractional gold holdings on Orion to bullion in custody [1]. BencaoChain adapts this reconciliation to verified service capacity. An unused hour expires, so trading closes before booking. The gap protects buyers but shortens sellers' exit window.
 
-An audited central register could settle trades more cheaply if everyone trusted one administrator. A shared ledger lets independent institutions verify supply and claim order at the cost of public exposure, delays and fees. Both need external checks against double pledging.
+An audited central register could cost less under one trusted administrator. A shared ledger lets institutions verify supply and claim order independently but exposes activity and adds fees. Both need checks against double pledging.
 
-Let $H$ measure extra hours displacing external purchases relative to central registration. Adoption pays if $H(C_e-C_i)>K$, where $C_e$ is external cost per hour, $C_i$ incremental service cost and $K$ extra administration and network costs. Resale payments redistribute money within the programme. Only additional purchases avoided count as savings. For example, with £8 external cost, £4 incremental cost and £20 overhead, five additional hours break even. The observed trade alone cannot establish that advantage.
+Let $H$ count additional external purchases avoided, in hours, relative to central registration. Adoption pays if $H(C_e-C_i)>K$. At £8 external cost ($C_e$), £4 incremental service cost ($C_i$) and £20 extra overhead ($K$), five hours break even. Resale payments redistribute funds. The trial establishes no incremental savings. If central registration reallocates the same hours, the shared ledger cannot recover its extra cost through avoided purchases alone.
 
 \heading{03}{Capacity, Allocation and Secondary Pricing}
 
-Of a £400 public budget, £100 reserves capacity and £300 goes into escrow.\footnote{Escrow is money held separately until agreed payment conditions are met. A performance bond is the provider's own deposit against default.} Four centres offer 25 hours each and post £50 each. Let $h_i$ denote reported hours, $b_i$ the centre's bond in pounds and $E$ the initial escrow in pounds. The verifier registers a single snapshot. The contract counts whole hours backed by £2 of bond and £4 of escrow per hour.
+Of £400, £100 reserves capacity and £300 enters escrow.\footnote{Escrow holds money separately until payment conditions are met. A bond is a provider's deposit against default.} Four centres each offer 25 hours and deposit £50. For reported hours $h_i$, bond $b_i$ and initial escrow $E$, each whole hour requires £2 of bond and £4 of escrow.
 \[
  q_i=\min(h_i,\lfloor b_i/2\rfloor),\qquad
  L=\min\{75,\ \textstyle\sum_i q_i-\max_i q_i,\ \lfloor E/4\rfloor\}=75.
 \]
-Removing the largest contribution leaves enough capacity after any one failure, provided work can move between equivalent machines. Consuming units never restores the cumulative allowance.
+Reserving the largest centre's contribution protects against one failure if work can move. Consumption never restores issuance capacity.
 
-At £5 per hour, £300 buys 60 hours. Negotiating £4 adds 15. Each team receives 12 unsaleable Base units free. A panel assigns 24 Reward units by contribution scores of $1:3:4$, recognising informative negative findings. Sharing the 15 extra hours equally gives $3+5$, $9+5$ and $12+5$ Reward units. Resale prices cannot alter grants.
+At £5, £300 buys 60 hours. Negotiating £4 adds 15. Each team receives 12 protected Base units. A panel distributes 24 Reward units by contribution scores of $1:3:4$, including informative negative results. Sharing the gain equally gives 8, 14 and 17 Reward units. Prices cannot change grants.
 
 Assume a 90\% chance of booking. Given a booking, delivery saves £8 with 90\% probability. Otherwise a fully funded remedy pays £6. An unbooked right expires worthless. Allowing £0.20 for transaction costs, the maximum bid is
 \[
  V=0.90(0.90\times 8+0.10\times 6)-0.20=\text{£}6.82.
 \]
-At £5.50, a seller valuing retention at £4 gains £1.50. The buyer breaks even at a booking probability of $5.70/7.80=73.1\%$. Without recovery, the 90\% bid falls to £6.28. These assumptions are illustrative. No public sale price was observed.
+At £5.50, a seller valuing retention at £4 gains £1.50. The buyer breaks even at $5.70/7.80=73.1\%$ booking probability. Without recovery, the 90\% bid falls to £6.28. These are assumptions. No public price was observed.
 \par{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
 Booking probability & 60\% & 75\% & 90\% & 100\%\\\midrule
 Maximum bid & £4.48 & £5.65 & £6.82 & £7.60\\
 Buyer surplus at £5.50 & $-$£1.02 & £0.15 & £1.32 & £2.10\\\bottomrule
 \end{tabular*}}
 
-\pg{Financing scenario and contract design}
-\sub{Financing Requirements for a Larger Programme}
-The illustrative BCU-2 programme assumes a £4 benchmark and restricted resale for early partners. Service must extend beyond the restriction.
-
-\begin{center}
-\includegraphics[width=.91\linewidth,height=7.65cm,keepaspectratio]{token_allocation_pie.png}
-\end{center}
-\capline{Figure 2}{Proposed allocation for a separate programme. No BCU-2 units were issued.}
-Proposed sales raise £263,000. Funding 100,000 hours at £4 leaves a £137,000 gap before reservation fees. At £5 the gap reaches £237,000. Launch requires binding commitments and separate outage reserves.
-
-\heading{04}{Token Implementation and Differentiating Controls}
-\sub{Financial Rights and Settlement Restrictions}
+\pg{Market design and service risk}
+\heading{04}{Market Design and Financial Controls}
+\sub{Protected allocations and settlement}
 The \texttt{Lifecycle} contract uses Solidity 0.8.30, the Shanghai execution rules, 200 optimiser runs and OpenZeppelin Contracts 5.4.0 [2, 3]. ERC-1155\footnote{ERC-1155 is a standard that allows one contract to keep separate balances for several types of token. Units within each type are interchangeable here.} keeps protected Base (101) and transferable Reward (102) in one register. A single interchangeable class would let a team sell its minimum research allocation.
-
 Eligible sellers lock Reward units in fixed-price lots. Direct transfers fail. An eligible buyer pays the exact price before trading closes. Delivery versus payment exchanges both assets together.\footnote{The transfer and simulated cash credit both succeed or both fail.} Public escrow pays for later service. A seller may find no buyer before expiry. Network costs further reduce proceeds. Real cash settlement requires a custodian.
+\sub{Liquidity and the value of waiting}
+A team awaiting data may retain units in case work resumes. As expiry approaches, fewer buyers can book. A lower asking price can therefore coincide with a lower probability of sale. The £5.50 example assumes a willing buyer.
+\sub{Exposure to simultaneous failures}
+\begingroup
+\setlength{\fboxsep}{9pt}
+\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep}{\sffamily\small
+\textbf{\color{ink}Service capacity against 75 hours requested}\par\vspace{5pt}
+\newcommand{\supplyrow}[4]{\makebox[.22\linewidth][l]{#1}\makebox[.47\linewidth][l]{\textcolor{sea}{\rule{#2\linewidth}{8pt}}}\makebox[.13\linewidth][r]{#3}\makebox[.16\linewidth][r]{#4}\par}
+\supplyrow{Centres offline}{0}{Hours}{Shortfall}
+\supplyrow{None}{.45}{100}{0}
+\supplyrow{One}{.3375}{75}{0}
+\supplyrow{Two}{.225}{50}{25}
+}}\par\endgroup
+\capline{Figure 2}{Modelled capacity without replacement providers.}
+Two failures leave 25 hours uncovered. At £8 each, replacement costs £200. Even if £100 of unpaid escrow and £50 of responsible centres' deposits are recoverable, the £6 cap leaves holders £50 short. Failed collection increases that loss. Expansion requires separate funding and reserves.
 
-\sub{Liquidity and the Value of Waiting}
-A delayed seller may still need capacity if data arrive tomorrow. Retaining a unit preserves that option. As expiry approaches, fewer buyers can complete a booking. A lower asking price may therefore coincide with a lower probability of sale. The £5.50 example assumes a willing buyer and does not establish a liquid market.
+\sub{Distribution of losses}
+If the two surviving centres deliver all 50 hours, each earns £100. The remaining £100 of escrow could fund relief if accessible. Only the centres responsible for unmet bookings contribute their bonds. Where claims have equal priority, proportional allocation avoids rewarding the fastest submitter. Compensation cannot restore research time. If an outage affects the custodian as well as the centres, even the assumed cash remedy may be inaccessible. This scenario tests the financing assumptions and makes no prediction about outage frequency.
 
 \pg{Operational controls and delegated authority}
-\sub{Evidence Validity and Service Timing}
-The verifier registers capacity, deposits and escrow. Only the designated issuer may issue against a current proof, matching schedule, unclaimed allocation, unused request and sufficient backing. Suspension blocks issue. The contract records registration and issuance as events.\footnote{An event is an entry in a public transaction record.}
+\sub{Service timing and approval}
+The verifier signs a statement of capacity, deposits and escrow. The revised contracts check the EIP-712 signature at registration.\footnote{EIP-712 identifies the message fields, network and contract covered by a signature.} Issuance requires current evidence, an unclaimed allocation, an unused request and sufficient backing. Events record registration and issue.\footnote{An event is a public entry in a transaction record.}
 
-Booking locks units and capacity. Free cancellation ends before booking closes, allowing rebooking. Timely claims survive that cutoff. The verifier must match the centre and quantity to a unique meter record. Confirmation permanently removes the units and credits the provider.
+Booking locks units and capacity. Free cancellation closes before booking ends, allowing rebooking. Timely bookings survive closure. Delivery requires a unique meter record matching centre and quantity.
 
-G1-03 counted service from booking, potentially before opening. The revised contract rejects infeasible bookings and measures from the later of confirmation and opening. A maintenance check detected a one-second overlap (Appendix C). Neither check proves physical delivery.
+G1-03 measured service from booking. The revision rejects infeasible bookings and counts from the later of confirmation and opening. Neither check proves delivery.
 
-\sub{Prior Approval in a Separate Batch}
-Only the approval contract can issue in the revised trial. NCT must approve 12 Base and 8 Reward for one recipient, then execute in a later block within 30 minutes.\footnote{A block groups transactions in a recorded order.} Both calls recheck backing and bind the same request to evidence valid for at most 15 minutes. Revocation prevents execution. At deployment the contract checks the verifier's EIP-712 signature on capacity and funds.\footnote{EIP-712 defines the fields, network and contract covered by a digital signature.}
+Only the approval contract can issue in the revised trial. NCT must approve one 12/8 award and execute it in a later block within 30 minutes.\footnote{A block groups transactions in order. Here 12/8 means 12 Base and 8 Reward.} Revocation stops execution.
 
-\heading{05}{AI Agent Architecture and Human Accountability}
-\sub{Mandate, Tools, and Permission Gate}
-Under \texttt{AGENT.md}, OpenAI Codex (GPT-6) reviews grants to protect guaranteed hours. Inputs specify batch, dated capacity and maintenance evidence, holder, quantities, network, contract and state. Missing, stale or conflicting records stop review. Embedded instructions have no authority.
+The interface caps each review at 900 seconds from its reference block. The contract checks the submitted expiry, hash of a reference block within 96 blocks and current backing. It cannot independently date that block. Approval and execution arrived 336 and 420 seconds after their respective references (Appendix E).
 
-In the local batch G1-LAB-02, \texttt{read-dated-evidence} led from the capacity file to Centre B's notice M-17. Maintenance on 24 December followed the 22--23 December service interval. The agent selected \texttt{inspect-simulated-lifecycle} and \texttt{review-issuance}. The first proposed split, 8 Base and 12 Reward, would have exposed four protected hours to sale. The tool refused it. A corrected 12/8 request produced an unsigned proposal.
+\heading{05}{Agent Decisions and Delegated Authority}
 
-The local \texttt{check-exact-intent} tool compares a simulated decision with the network, contract, method, issuer, recipient, quantities, zero payment, proof, deadline, backing and unused request. It rechecks state before simulation. Codex reconciles events and balances. Only the account holder signs.
+Under \texttt{AGENT.md}, supervised OpenAI Codex (GPT-6) reviews dated evidence, holder allocations and contract state. Missing, stale or conflicting records stop review. Embedded instructions carry no authority.
 
-\sub{Evidence of Delegation and Its Limits}
-The agent follows unexpected references. Fixed rules check dates, quantities and permissions. In a retrospective review of the final request, Codex traced M-17 to maintenance ending before January service. The archived proposals matched the confirmed calls (Appendix E). This establishes consistency. The outcome was already known, and the original tool log covers the local case only. The software recorded permission to display a wallet preview. Only the issuer's later approval transaction enabled execution.
+In G1-LAB-02, Codex used \texttt{read-dated-evidence} to follow notice M-17. Maintenance on 24 December followed the service window. It chose \texttt{inspect-simulated-lifecycle} and \texttt{review-issuance}. The tool rejected 8/12 and returned an unsigned proposal for 12/8.
+
+Fixed rules compare the simulated decision with the network, contract, method, issuer, recipient, quantities, payment, proof, deadline, backing and request status. Codex reconciles balances. Only the account holder can authorise a public issue.
+
+\sub{Prospective and retrospective evidence}
+In one new local draw, Codex compared the application with the register and rejected 8/12 before seeing the answer. The total was correct, but four protected hours would become saleable. I recorded the first decision before revealing the reference result. A check on totals alone would have passed. One familiar error cannot establish general accuracy.
+
+The agent chose which reference to follow. Deterministic checks enforced quantities and permissions. The public proposals matched the completed calls for the separate signed trial. Their later AI review knew the outcome. Preview permission alone could not authorise issuance.
 
 \pg{Experimental results and reconciliation}
-\heading{06}{End-to-End Validation and Adverse Testing}
+\heading{06}{Experimental Results and Reconciliation}
 \sub{Public Issuance and Prior Approval}
-In Sepolia batch G1-03, Alice, Bob and Carol received grants. D was a prospective buyer. The operator reported inadvertent registration. On 23 December the operator rejected an issue request. No issue event followed during observation.
+In Sepolia batch G1-03, Alice, Bob and Carol received grants. D was a prospective buyer. The operator reported accidental registration and rejected an issue request on 23 December. No issue followed during observation.
 
-On 25 December the issuer awarded Alice 12/8, Bob 12/17 and Carol 12/14 in Base/Reward order. Cumulative issuance rose from zero to 20, 49 and 75. Three providers agreed on receipts and two on historical balances (Appendix A).
+On 25 December Alice received 12/8, Bob 12/17 and Carol 12/14. Cumulative issuance reached 20, 49 and 75. Three providers agreed on receipts and two on historical balances (Appendix A).
 
-The operator reported reviewing all three awards. Software logged Alice's call automatically. Bob and Carol lack separate approval files. The scripts did not enforce prior approval.
+The operator reported reviewing all three awards before broadcast. Software logged Alice's call automatically. Bob and Carol lack separate approval files. These scripts did not enforce approval.
 
-G1-SIGNED-BACKING used separate funds and capacity. Approval left Alice's balances at zero. Execution 432 seconds later credited 12 Base and 8 Reward. Three providers confirmed request consumption. The remaining 55 hours of backing were unused. The single-use contract cannot issue again (Appendix D). Its narrow mandate protects the rest of the pool from an erroneous second award. Additional grants would require a new authorisation mechanism.
+G1-SIGNED-BACKING used separate resources. Approval left Alice's balances at zero. Execution 432 seconds later credited 12/8. Three providers confirmed request consumption. The remaining 55 hours of backing were unused. This single-use contract prevents further awards (Appendix D).
 
 \sub{Integrated Validation of the Revised Contracts}
-An isolated simulation replayed the archived calls and matched all three deployed programs byte for byte. It continued through rebooking. Alice sold five Reward units to Bob, here an independent buyer without a grant. Her cash rose from zero to £27.50 and his fell from £100 to £72.50.
+Local replay matched all three deployed programs byte for byte through rebooking. Alice sold five Reward units to Bob, here a buyer without a grant. Her cash rose from zero to £27.50 and his fell from £100 to £72.50.
 
 \capline{Table 1}{Local simulation. Only the verifier address changed for the full delivery run.}
 {\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
@@ -185,7 +195,7 @@ Delivery confirmed & 12/3 & 0 & 20 & 15 & £280\\\bottomrule
 Bob booked, cancelled and rebooked at Centre A. With a test verifier and unchanged token code, signed delivery failed at 17,999 seconds and succeeded at 18,000. Five units were removed. The £400 budget comprised £100 reserved, £20 credited and £280 held. Repeating delivery failed (Appendix E).
 
 \sub{Adverse Test Matrix}
-\capline{Table 2}{Selected agent and contract tests. Appendix B separates their populations.}
+\capline{Table 2}{Selected refusals from the separate suites in Appendix B.}
 {\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
 Case & Input & Expected refusal & Observed reason\\\midrule
 Agent 07 & Expired evidence & stale & stale\\
@@ -198,26 +208,26 @@ Delivery 14 & Reuse meter & meter & meter\\\bottomrule
 
 \pg{Institutional feasibility and risk}
 \heading{07}{Risk Analysis and UK Regulatory Feasibility}
-\sub{UK Regulatory Classification as at 25 December 2026}
-Base confers a non-transferable service right. Reward offers no profit share, but resale and interchangeability warrant financial promotion analysis. NCT must establish who accepts tokens. A claim exercised solely against NCT differs from direct acceptance by independent centres. Few providers alone cannot establish the limited network exclusion [5]. Where covered, invitations need a lawful route such as approval by an appropriately authorised firm [6].
+\sub{UK regulatory classification at 28 December 2026}
+Base cannot transfer. Reward is interchangeable and resalable. For financial promotions, NCT must establish whether only it accepts claims or a limited network of directly contracted providers does. Four centres alone cannot establish exclusion [5]. Covered invitations require a lawful route, such as approval by an appropriately authorised firm [6].
 
-Where Financial Conduct Authority (FCA) rules apply, assess each research institution individually. Retain retail protection unless professional client or eligible counterparty criteria are met [4]. Distinguish record keeping from control of customer keys. Key custodians and sterling exchange arrangers should assess registration under regulation 14A of the Money Laundering Regulations [7].
+Where Financial Conduct Authority rules apply, retain retail protection unless each institution qualifies for another category [4]. Registration of names differs from custody of keys. Customer key custodians and sterling exchange arrangers should assess registration under regulation 14A of the Money Laundering Regulations [7].
 
-From 25 October 2027, Reward likely falls within article 88F if control enables exercise and transfer. If NCT commercially arranges purchases, it should obtain Part 4A permission for the article 9Y activity or use an authorised intermediary unless excluded or exempt [8--10].
+From 25 October 2027, control enables holders to transfer and exercise Reward. It therefore appears more than a record. Sterling resale would undermine the service exclusion in article 88F(4)(d). If Reward qualifies, NCT matching orders commercially should assess Part 4A permission for arranging deals under article 9Y or use an authorised intermediary [8--10].
 
 \sub{Critical Operational Risks and Mitigations}
-\textbf{Authority and recovery.} In G1-CONTROLLED-DEMO the wallet changed the transaction type. Review stopped issuance despite successful registration. A single award limits exposure, yet a stolen issuer key could approve and execute it. Production needs independent signers. Suspension blocks new bookings with no reopening function. Existing bookings can still settle. The registrar should preserve balances, arrange substitute service and prevent duplicate recovery before replacing claims.
+\textbf{Authority and recovery.} In G1-CONTROLLED-DEMO the wallet changed the transaction type. Review stopped issuance despite successful registration. One award limits exposure, yet a stolen issuer key could approve and execute it. Production needs independent signers. Suspension blocks new bookings with no reopening function. Existing bookings can still settle. The registrar should preserve balances, arrange substitute service and prevent duplicate recovery before replacing claims.
 
 \textbf{Capacity and custody.} A £39.99 deposit backed 19 hours, cutting the limit to 69. An excessive award failed. Correlated outages and false reports remain possible. Require audited meters, separate accounts and substitute providers. Without enforceable separation, insolvency could leave holders competing with ordinary creditors.
 
 \textbf{Loss allocation.} Prioritise confirmed bookings, sharing shortages proportionally within each priority group. After substitution, each missing hour receives the lower of replacement cost and £6, subject to £4 unpaid escrow and £2 from the responsible centre's deposit. Other deposits stay separate. Base relief remains restricted to research. A local calculation allocated £6 for one hour. Collection remains untested.
 
-\textbf{Market consequence.} Protecting basic research can leave Base idle. The trials measured neither extra utilisation nor savings relative to central registration.
+\textbf{Agent risk.} False notices could suppress valid grants. Verify provenance before rejecting evidence. Even a valid signature cannot establish that a provider told the truth. A second institution should sample completed jobs against independent records.
 
 \pg{Sources and disclosure}
 \heading{}{References}
 {\small\setlength{\parskip}{4.5pt}
-Online sources consulted on 24--25 December 2026. Titles link to the sources.
+Sources consulted on 24--25 December 2026. UK classification checked again on 28 December.
 \refitem{1}{https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-pilots-quantum-safe-technology-for-tokenised-gold}{HSBC (19 September 2024). HSBC pilots quantum-safe technology for tokenised gold.}
 \refitem{2}{https://eips.ethereum.org/EIPS/eip-1155}{Radomski, W. et al. (17 June 2018). ERC-1155 Multi Token Standard. Ethereum Improvement Proposals.}
 \refitem{3}{https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.4.0}{OpenZeppelin. Contracts v5.4.0. ERC1155 and ReentrancyGuard.}
@@ -226,7 +236,7 @@ Online sources consulted on 24--25 December 2026. Titles link to the sources.
 \refitem{6}{https://www.fca.org.uk/firms/cryptoassets}{FCA (30 June 2026 update). Cryptoassets, routes for financial promotions.}
 \refitem{7}{https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime}{FCA (12 February 2026 update). Cryptoassets and the anti-money laundering and counter-terrorist financing regime. Scope and registration under regulation 14A.}
 \refitem{8}{https://www.legislation.gov.uk/uksi/2026/102}{UK, Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, SI 2026/102, as amended. Regulated Activities Order, articles 88F and 9Y.}
-\refitem{9}{https://handbook.fca.org.uk/handbook/perg18}{FCA. Handbook, PERG 18.4, questions 4.1--4.4 on qualifying cryptoassets.}
+\refitem{9}{https://handbook.fca.org.uk/handbook/perg18}{FCA. Handbook, PERG 18, including 18.4 on qualifying cryptoassets.}
 \refitem{10}{https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do}{FCA (16 September 2026 update). What you need to do when preparing for the new cryptoasset regulatory regime. Commencement and permissions.}
 
 }
@@ -234,7 +244,7 @@ Online sources consulted on 24--25 December 2026. Titles link to the sources.
 \heading{}{AI Use Declaration}
 I used OpenAI Codex (GPT-6) for design critique, code and tests, operational review, debugging, evidence reconciliation, diagrams, English editing, LaTeX and preparation of the narrated walkthrough. The recording uses a synthetic system voice. The operational task was to inspect dated evidence, follow the maintenance reference, stop on inconsistencies and return an unsigned issue proposal. I retained responsibility for approval and for the submitted work.
 
-Key instructions were to keep the budget fixed, protect the baseline entitlement, prevent duplicate issuance, preserve failed runs and separate local results from public transactions. Checks included comparing two archived runs, matching the proposed call to the issuer transaction and tracing balances before and after issuance. Corrections covered the award split, service timing, maintenance overlap, the interpretation of the approval log and the distinction between a sample price and an observed market price. I also checked the archived handoffs against the final calls, distinguished unused backing from permission to issue, and separated local test signatures from public records.
+I instructed Codex to protect basic research, preserve failures, separate simulation from public execution and record the first prospective decision before revealing the answer. Checks covered recorded calls, receipts, three providers' block times, balances and isolated replay on macOS and Ubuntu. Corrections included the award split, timing, the source of the 900-second rule, approval attribution and unused backing.
 
 The contract builds on ERC-1155 and OpenZeppelin [2, 3]. The package uses Solidity, ethers, Ganache and \href{https://github.com/ethereumjs/ethereumjs-monorepo}{EthereumJS VM 8.1.1}. I used Codex to prepare the local review interface, check the order of approval and execution, reconstruct contract state and compare read-only responses from three providers. The software could request a wallet decision. It could not sign on my behalf. HSBC [1] informs the comparison. The evidence identifies which decisions were simulated, which the operator reports having made and which facts can be checked on the public network.
 
@@ -435,22 +445,26 @@ PublicNode, Nodies and Tenderly. 93 checks per deployed state and provider.\\
 \sub{E1\quad G1-SIGNED-BACKING \quad / \quad 27 December 2026}
 {\small
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}\toprule
-Call & Preview (UTC) & Block time (UTC) & Block & Proposal match\\\midrule
-Deployment & 10:30:15 & 10:31:24 & 12,422,618 & Yes\\
-Approval & 10:35:13 & 10:38:36 & 12,422,652 & Yes\\
-Execution & 10:41:09 & 10:45:48 & 12,422,684 & Yes\\\bottomrule
+Call & Preview (UTC) & Block time (UTC) & Age (s) & Match\\\midrule
+Deployment & 10:30:15 & 10:31:24 & --- & Yes\\
+Approval & 10:35:13 & 10:38:36 & 336 & Yes\\
+Execution & 10:41:09 & 10:45:48 & 420 & Yes\\\bottomrule
 \end{tabular*}
 \par Shared intent, approval and execution\\
 \texttt{0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524}\\
 \texttt{Evidence/Agent-Audit/03-unsigned-intent.json} and \texttt{04-handoff-timeline.json}\\
-\texttt{Evidence/Agent-Audit/verify-evidence.mjs} and \texttt{verification.txt}}
-\sub{E2\quad Recorded review outputs}
+\texttt{Reproduction/timing.json} \quad / \quad Reference blocks 12,422,626 and 12,422,653.}
+\sub{E2\quad Recorded outputs \quad / \quad \texttt{Evidence/Prospective/} for LAB-28}
 {\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
 Run & Tool or file & Recorded result\\\midrule
 G1-LAB-02 & \texttt{review-issuance} & 8/12 rejected, 12/8 proposed\\
 Retrospective & \texttt{terms.json} & Alice 12/8, four centres\\
 Retrospective & \texttt{notice.json} & M-17 ends 25 Dec, service opens 10 Jan\\
-Retrospective & \texttt{inspect.json} & Preview only, no execution authority\\\bottomrule
+Retrospective & \texttt{inspect.json} & Preview only, no execution authority\\
+LAB-28, 21:27:31 UTC & \texttt{application} & 8 Base, 12 Reward requested\\
+LAB-28, 21:27:34 UTC & \texttt{state} & 12 Base, 8 Reward allocated\\
+LAB-28, 21:27:38 UTC & \texttt{decision.json} & Deny, class mismatch\\
+LAB-28, 21:27:43 UTC & \texttt{reveal.json} & Reference matched, 28 Dec 2026\\\bottomrule
 \end{tabular*}}
 \sub{E3\quad Isolated execution \quad / \quad revised contracts}
 {\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrll@{}}\toprule

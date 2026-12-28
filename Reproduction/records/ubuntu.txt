@@ -1,0 +1,15 @@
+GitHub Actions, ubuntu-24.04, clean installation. Selected lines, UTC.
+https://github.com/ZitongZhao2026/BencaoChain-IFTE0007/actions/runs/52389648470/job/162050675703
+Commit b2a941d2638b74e4f63ff443e775b4928eb4105a. The manifest count refers to that test tree.
+2026-12-28T21:30:23.8475750Z Ubuntu
+2026-12-28T21:30:23.8476492Z 24.04.5
+2026-12-28T21:30:32.7579355Z b2a941d2638b74e4f63ff443e775b4928eb4105a
+2026-12-28T21:30:38.0468752Z v22.23.5
+2026-12-28T21:30:38.1065770Z 10.9.9
+2026-12-28T21:30:41.6785269Z added 58 packages in 4s
+2026-12-28T21:30:41.9453258Z PASS manifest 664
+2026-12-28T21:30:41.9739070Z PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+2026-12-28T21:30:43.4503642Z PASS prospective record application -> state DENY_SPLIT reference match true
+2026-12-28T21:31:03.9714855Z PASS historical proposals, approval, issue, balances and separate refusal reference
+2026-12-28T21:31:11.4254759Z PASS three original runtimes through rebooking and test verifier through delivery
+2026-12-28T21:31:11.4255379Z PASS 15 outstanding, 2000 pence credited, 28000 pence in escrow

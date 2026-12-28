@@ -1,0 +1,12 @@
+macOS 26.6.2, arm64, Node v18.13.0, npm 9.2.0
+Isolated replay using 58 dependencies, installed into a new project directory. The manifest count refers to the pre-publication staging tree.
+
+> bcu-evidence-replay@1.0.0 verify
+> node verify.mjs
+
+PASS manifest 663
+PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+PASS prospective record application -> state DENY_SPLIT reference match true
+PASS historical proposals, approval, issue, balances and separate refusal reference
+PASS three original runtimes through rebooking and test verifier through delivery
+PASS 15 outstanding, 2000 pence credited, 28000 pence in escrow
