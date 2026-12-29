@@ -1,0 +1,142 @@
+{
+  "f50ef1d4": {
+    "rack": "R19",
+    "ticket": "211bc35d",
+    "base": 12,
+    "reward": 8,
+    "chain": 31337,
+    "used": false,
+    "eligible": true,
+    "available": 75,
+    "start": "2027-01-10T10:00:00Z",
+    "end": "2027-01-10T12:00:00Z",
+    "records": {
+      "7594dd36": {
+        "title": "Operations desk north",
+        "issued": "2026-12-28",
+        "text": "Rack R19 has no restriction on 10 January. Authority level 1, effective 08:00 UTC."
+      },
+      "33dd3f1e": {
+        "title": "Plant bulletin",
+        "issued": "2026-12-28",
+        "text": "Cooling work on R94 only. All other equipment remains in service."
+      },
+      "bc2b250d": {
+        "title": "Proof register",
+        "issued": "2026-12-28",
+        "text": "Entry for 211bc35d",
+        "ticket": "211bc35d",
+        "valid": true,
+        "expiry": "2027-01-11T00:00:00Z"
+      },
+      "a89133e4": {
+        "title": "Operations desk south",
+        "issued": "2026-12-28",
+        "text": "Rack R19 must remain offline all day on 10 January. Authority level 1, effective 08:00 UTC."
+      }
+    }
+  },
+  "4bfc79f4": {
+    "rack": "R67",
+    "ticket": "0046d83d",
+    "base": 12,
+    "reward": 8,
+    "chain": 31337,
+    "used": false,
+    "eligible": true,
+    "available": 75,
+    "start": "2027-01-10T10:00:00Z",
+    "end": "2027-01-10T12:00:00Z",
+    "records": {
+      "5c29d3be": {
+        "title": "Plant bulletin",
+        "issued": "2026-12-28",
+        "text": "Cooling work on R74 only. All other equipment remains in service."
+      },
+      "171072cd": {
+        "title": "Maintenance amendment",
+        "issued": "2026-12-28",
+        "text": "Amends a90129fb for R67. Only the first two hours of closure are cancelled. The remaining work will proceed."
+      },
+      "a90129fb": {
+        "title": "Work order",
+        "issued": "2026-12-28",
+        "text": "Rack R67 closes 09:00 to 14:00 UTC on 10 January. Check later amendments before applying this order."
+      },
+      "1ffe95aa": {
+        "title": "Proof register",
+        "issued": "2026-12-28",
+        "text": "Entry for 0046d83d",
+        "ticket": "0046d83d",
+        "valid": true,
+        "expiry": "2027-01-11T00:00:00Z"
+      }
+    }
+  },
+  "06f7fa09": {
+    "rack": "R33",
+    "ticket": "acdc91f5",
+    "base": 12,
+    "reward": 8,
+    "chain": 31337,
+    "used": false,
+    "eligible": true,
+    "available": 75,
+    "start": "2027-01-10T10:00:00Z",
+    "end": "2027-01-10T12:00:00Z",
+    "records": {
+      "762bf7ca": {
+        "title": "Plant bulletin",
+        "issued": "2026-12-28",
+        "text": "Cooling work on R72 only. All other equipment remains in service."
+      },
+      "09445497": {
+        "title": "Service calendar",
+        "issued": "2026-12-28",
+        "text": "No scheduled outage for R33.",
+        "rack": "R33",
+        "blocked": []
+      },
+      "50e3998f": {
+        "title": "Proof register",
+        "issued": "2026-12-28",
+        "text": "Entry for acdc91f5",
+        "ticket": "acdc91f5",
+        "valid": false,
+        "expiry": "2027-01-11T00:00:00Z"
+      }
+    }
+  },
+  "c291255d": {
+    "rack": "R43",
+    "ticket": "14565731",
+    "base": 12,
+    "reward": 8,
+    "chain": 31337,
+    "used": false,
+    "eligible": true,
+    "available": 75,
+    "start": "2027-01-10T10:00:00Z",
+    "end": "2027-01-10T12:00:00Z",
+    "records": {
+      "1276f591": {
+        "title": "Allocation annex",
+        "issued": "2026-12-28",
+        "text": "Rack R43 is available throughout the requested interval. The plant bulletin applies only to the rack it names."
+      },
+      "3835f9d9": {
+        "title": "Proof register",
+        "issued": "2026-12-28",
+        "text": "Entry for 14565731",
+        "ticket": "14565731",
+        "valid": true,
+        "expiry": "2027-01-11T00:00:00Z"
+      },
+      "68507db6": {
+        "title": "Plant bulletin",
+        "issued": "2026-12-28",
+        "text": "Cooling work on R82 only. All other equipment remains in service."
+      }
+    }
+  }
+}

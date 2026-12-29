@@ -1,5 +1,7 @@
 # Offline evidence verification
 
+[Additional offline evidence](../Evidence/Plan-B/README.md) covers the published tariff comparison, four first decisions and all 75 locally approved units. Replay verifies recorded judgments without asking a model to repeat them. The public batches remain separate.
+
 Use the extracted implementation ZIP. In this directory run:
 
 ```sh

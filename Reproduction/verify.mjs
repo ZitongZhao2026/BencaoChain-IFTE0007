@@ -31,6 +31,11 @@ try{
  assert.equal(audit,read('Evidence/Agent-Audit/verification.txt').replaceAll('\r\n','\n'));
  console.log('PASS historical proposals, approval, issue, balances and separate refusal reference');
  console.log(local('Evidence/Unified-Audit/verify.mjs').trim());
+ for(const [folder,script,args] of [['Allocation','run.mjs',[]],['Comparison','study.mjs',['verify']],['Valuation','model.mjs',[]]]){
+   const path='Evidence/Plan-B/'+folder+'/';
+   assert.deepEqual(JSON.parse(local(path+script,...args)),JSON.parse(read(path+'results.json')));
+   console.log('PASS Plan B',folder,'matches archived output');
+ }
  const original=join(tmp,'BCU-Day1/signed-backing/integrated.mjs');
  const runFull=process.argv.includes('--fixture');
  const expected=JSON.parse(read('Evidence/Integration/results.json'));

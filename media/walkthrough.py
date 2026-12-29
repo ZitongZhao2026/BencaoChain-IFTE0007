@@ -39,6 +39,35 @@ assert [r['ageSeconds'] for r in ages['rows']]==[336,420]
 add('AUDIT     /     27 DECEMBER 2026     /     UTC','What did Codex check before issuance?',[('10:34:17','Checked Alice’s 12 Base and 8 Reward before approval.'),('10:38:36','Approval recorded. Both balances remained zero.'),('10:40:11','Decoded the call and matched the approval block hash.'),('10:45:48','Issue confirmed. Review ages were 336 s and 420 s.')],'The later review of the allocation was retrospective.','Evidence/Unified-Audit/session.json    •    Reproduction/timing.json','The interface sets a fifteen minute limit from each reference block. The contract checks expiry and block identity. Both archived calls arrived in time. The later agent review knew the result.')
 add('INTEGRATION   /   ISOLATED EVM','Service timing in the revised contracts',[('Original code','Approval, issue, sale, cancellation and rebooking'),('Test verifier','Only its address changes in two sources'),('Signed delivery','17,999 seconds rejected. 18,000 accepted.'),('Reconciliation','15 units left. £20 credited. £280 in escrow.')],'No new public transactions. The recorded delivery is synthetic.','Evidence/Integration/results.json   •   signed-backing/integrated.mjs','Locally, the original code ran through rebooking. With an isolated test verifier, the signed delivery failed a second early and passed at five hours. Repeating the delivery failed.')
 add('REPRODUCTION','Replay the evidence without a wallet',[('From the extracted ZIP','cd Reproduction'),('Install once','npm ci --ignore-scripts --no-audit --no-fund'),('Run offline','npm run verify'),('Checks','Files, agent decisions, timing, issue and service')],'No account or test funds are needed. No physical service was measured.','README.md   •   Reproduction/verify.mjs','From the extracted archive, enter the reproduction folder and install the locked packages. Run the verification command offline. It checks the original receipts and local simulations without a wallet.')
+ext=root/'Evidence/Plan-B'
+alloc,study,model=[json.loads((ext/k/'results.json').read_text()) for k in ['Allocation','Comparison','Valuation']]
+assert [a['after']['cumulative'] for a in alloc['trace'] if a['action']=='execute' and a['observed']=='pass']==[20,49,75]
+assert [study[k]['matches'] for k in ['fixed','agent']]==[2,4]
+assert model['minimumWholePenceCost']==638
+rows[5]=('LOCAL EVM   /   SIMULATED APPROVALS','Can one approval authorise another award?',[
+ ('Exact approvals','Alice 12 + 8      •      Bob 12 + 17      •      Carol 12 + 14'),
+ ('Issued in sequence','0   →   20   →   49   →   75     /     36 Base + 39 Reward'),
+ ('Blocked','Missing approval, different recipient and reuse'),
+ ('Each refusal','Balances and approval records unchanged')],
+ 'This tests a new local gate. It cannot prove who approved the earlier issues.',
+ 'Evidence/Plan-B/Allocation   •   BatchLab.sol and results.json',
+ 'In a separate local test, three simulated approvals released all seventy five units. The contract blocked missing, mismatched and repeated approvals. This cannot prove historical consent.')
+rows[6]=('VALUATION   /   GBP PER GPU HOUR','When would a buyer pay £5.50?',[
+ ('Edinburgh H100','£1.96985 public research tariff before VAT'),
+ ('Implied bid','£1.57 if the service were interchangeable'),
+ ('Break-even cost','£6.38 at whole-penny precision'),
+ ('Urgent case','£8 assumed outside cost gives a £6.82 bid')],
+ 'Both probabilities are assumed at 90%. An urgent premium remains unverified.',
+ 'Evidence/Plan-B/Valuation   •   eidf.ed.ac.uk/access   •   9 November 2026',
+ 'A published Edinburgh rate implies a bid below two pounds if the service is comparable. The simulated sale requires a much more expensive alternative. No urgency premium was observed.')
+rows[10]=('SUPERVISED REVIEW   /   FOUR SYNTHETIC CASES','Which cases need a person to resolve them?',[
+ ('Fixed rules','2 of 4 matched      •      3 referrals      •      12 reads'),
+ ('Agent','4 of 4 matched      •      1 referral      •      11 reads'),
+ ('Difference','Other rack cleared. Partial closure blocked.'),
+ ('Both groups','Referred a conflict. Stopped a revoked proof.')],
+ 'No unsafe clearance in either group. The reviewer helped design the cases.',
+ 'Evidence/Plan-B/Comparison   •   events.jsonl, seal.json and results.json',
+ 'Both approaches referred the conflicting notices and stopped the revoked proof. The agent resolved two additional cases by reading the text. Four constructed examples cannot establish general accuracy.')
 for n,f in [('R','Arial'),('B','Arial Bold'),('H','Georgia Bold')]:metrics.registerFont(TTFont(n,'/System/Library/Fonts/Supplemental/'+f+'.ttf'))
 c=Canvas(str(w/'frames.pdf'),pagesize=(1280,720))
 def box(x,y,a,b,col):c.setFillColor(C(col));c.rect(x,720-y-b,a,b,fill=1,stroke=0)

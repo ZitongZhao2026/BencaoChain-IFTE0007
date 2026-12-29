@@ -1,7 +1,7 @@
 name: Verify coursework ZIP on Ubuntu
 on:
   push:
-    branches: [release-c-20261228, main]
+    branches: [release-b-20261229, main]
     paths:
       - BencaoChain-Implementation-Final.zip
       - .github/workflows/verify-release.yml

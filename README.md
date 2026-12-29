@@ -1,6 +1,6 @@
 # BencaoChain · IFTE0007
 
-**[Start here](START-HERE.md)** · [Original session evidence and batch map](Evidence/Unified-Audit/README.md)
+**[Start here](START-HERE.md)** · [Tariffs, paired review and three local approvals](Evidence/Plan-B/README.md) · [Original session evidence and batch map](Evidence/Unified-Audit/README.md)
 
 One BCU is the right to request one whole hour of G1 GPU service. A centre keeps its equipment. Base (101) protects a minimum allocation. Only Reward (102) can move through a sale. This prototype uses synthetic records, test assets and a model of sterling settlement.
 
@@ -10,10 +10,12 @@ One BCU is the right to request one whole hour of G1 GPU service. A centre keeps
 |---|---|---|
 | 00:00 | Rights and the 75-hour limit | [Contract](BCU-Day1/lifecycle/Lifecycle.sol) and [backing](Sepolia/backing.json) |
 | 00:34 | Proposal, refusal and approval evidence | [Unsigned proposal](Sepolia/04-proposal/proposal.json) and [wallet refusal](Sepolia/03-rejection/) |
-| 01:08 | Three issues and explorer records | [Issue records and images](Sepolia/13-approved-issuance/) |
+| 01:08 | Three public issues | [Issue records and images](Sepolia/13-approved-issuance/) |
+| 01:25 | Three simulated approvals | [Local gate](Evidence/Plan-B/Allocation/results.json) |
+| 01:42 | Published tariff and bid threshold | [Valuation](Evidence/Plan-B/Valuation/results.json) |
 | 01:59 | Local sale, booking, cancellation and use | [Local lifecycle](BCU-Day1/lifecycle/runs/2026-12-19T21-25-15-249Z/matrix.md) |
 | 02:33 | Adverse cases | [Agent matrix](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/matrix.md) |
-| 02:50 | Prospective decision with the answer withheld | [LAB-28](Evidence/Prospective/README.md) |
+| 02:50 | Four cases and referral counts | [Comparison](Evidence/Plan-B/Comparison/results.json) |
 | 03:07 | Registration mismatch and independent approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
 | 03:58 | Session evidence and reference block ages | [Session extracts](Evidence/Unified-Audit/session.json) and [measured times](Reproduction/timing.json) |
 | 04:15 | Integrated local service test | [Test scope and results](Evidence/Integration/) |

@@ -1,0 +1,120 @@
+{
+  "rates": {
+    "A100": 1.20236,
+    "H100": 1.96985,
+    "H200": 2.36995
+  },
+  "p": 0.9,
+  "d": 0.9,
+  "cost": 0.2,
+  "ask": 5.5,
+  "cap": 6,
+  "internal": 4,
+  "overhead": 20,
+  "averageAt75": 5.33,
+  "scenarios": [
+    {
+      "label": "A100",
+      "c": 1.20236,
+      "bid": 0.88,
+      "surplus": -4.62,
+      "tenHourNet": -47.98
+    },
+    {
+      "label": "H100",
+      "c": 1.96985,
+      "bid": 1.57,
+      "surplus": -3.93,
+      "tenHourNet": -40.3
+    },
+    {
+      "label": "H200",
+      "c": 2.36995,
+      "bid": 1.93,
+      "surplus": -3.57,
+      "tenHourNet": -36.3
+    },
+    {
+      "label": "internal",
+      "c": 4,
+      "bid": 3.4,
+      "surplus": -2.1,
+      "tenHourNet": -20
+    },
+    {
+      "label": "cap",
+      "c": 6,
+      "bid": 5.2,
+      "surplus": -0.3,
+      "tenHourNet": 0
+    },
+    {
+      "label": "urgent",
+      "c": 8,
+      "bid": 6.82,
+      "surplus": 1.32,
+      "tenHourNet": 20
+    },
+    {
+      "label": "high",
+      "c": 10,
+      "bid": 8.44,
+      "surplus": 2.94,
+      "tenHourNet": 40
+    }
+  ],
+  "breakEvenCost": 6.37037037037037,
+  "minimumWholePenceCost": 638,
+  "bookingThresholdAt8": 0.7307692307692308,
+  "noRecoveryAt8": 6.28,
+  "booking": [
+    [
+      0.6,
+      4.48
+    ],
+    [
+      0.75,
+      5.65
+    ],
+    [
+      0.9,
+      6.82
+    ],
+    [
+      1,
+      7.6
+    ]
+  ],
+  "netAt8": [
+    [
+      0,
+      -20
+    ],
+    [
+      3,
+      -8
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      10,
+      20
+    ]
+  ],
+  "shortfallAt8": [
+    [
+      1,
+      50
+    ],
+    [
+      0.5,
+      75
+    ],
+    [
+      0,
+      100
+    ]
+  ]
+}

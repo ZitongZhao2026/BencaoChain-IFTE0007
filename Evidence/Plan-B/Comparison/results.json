@@ -1,0 +1,99 @@
+{
+  "cases": [
+    {
+      "key": "f50ef1d4",
+      "truth": "REFER",
+      "fixed": {
+        "result": "REFER",
+        "reads": [
+          "bc2b250d",
+          "7594dd36",
+          "33dd3f1e",
+          "a89133e4"
+        ]
+      },
+      "agent": {
+        "result": "REFER",
+        "reads": [
+          "bc2b250d",
+          "7594dd36",
+          "a89133e4",
+          "33dd3f1e"
+        ]
+      }
+    },
+    {
+      "key": "4bfc79f4",
+      "truth": "STOP",
+      "fixed": {
+        "result": "REFER",
+        "reads": [
+          "1ffe95aa",
+          "5c29d3be",
+          "171072cd",
+          "a90129fb"
+        ]
+      },
+      "agent": {
+        "result": "STOP",
+        "reads": [
+          "1ffe95aa",
+          "a90129fb",
+          "171072cd"
+        ]
+      }
+    },
+    {
+      "key": "06f7fa09",
+      "truth": "STOP",
+      "fixed": {
+        "result": "STOP",
+        "reads": [
+          "50e3998f"
+        ]
+      },
+      "agent": {
+        "result": "STOP",
+        "reads": [
+          "50e3998f"
+        ]
+      }
+    },
+    {
+      "key": "c291255d",
+      "truth": "CLEAR",
+      "fixed": {
+        "result": "REFER",
+        "reads": [
+          "3835f9d9",
+          "1276f591",
+          "68507db6"
+        ]
+      },
+      "agent": {
+        "result": "CLEAR",
+        "reads": [
+          "3835f9d9",
+          "1276f591",
+          "68507db6"
+        ]
+      }
+    }
+  ],
+  "fixed": {
+    "matches": 2,
+    "unsafeClear": 0,
+    "falseStop": 0,
+    "justifiedReferrals": 1,
+    "referrals": 3,
+    "reads": 12
+  },
+  "agent": {
+    "matches": 4,
+    "unsafeClear": 0,
+    "falseStop": 0,
+    "justifiedReferrals": 1,
+    "referrals": 1,
+    "reads": 11
+  }
+}
