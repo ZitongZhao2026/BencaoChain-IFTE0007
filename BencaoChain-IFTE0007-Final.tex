@@ -1,0 +1,507 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=2.2cm,headheight=15pt,headsep=14pt,footskip=28pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,booktabs,graphicx,amsmath,xcolor,fancyvrb,fancyhdr}
+\definecolor{ink}{HTML}{122F40}
+\definecolor{sea}{HTML}{006960}
+\definecolor{tint}{HTML}{EAF3F2}
+\definecolor{line}{HTML}{A1B9BD}
+\usepackage[colorlinks=true,urlcolor=sea,linkcolor=sea,pdftitle={BencaoChain: Tokenising AI Computing Rights for Public Research},pdfauthor={IFTE0007 Individual Coursework}]{hyperref}
+\urlstyle{same}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.4pt}
+\renewcommand{\arraystretch}{1.22}
+\renewcommand{\headrulewidth}{0.35pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{sea}\textbf{BENCAOCHAIN}\quad / \quad IFTE0007}
+\fancyhead[R]{\sffamily\small\color{ink}\nouppercase{\leftmark}}
+\fancyfoot[L]{\sffamily\footnotesize\color{ink}UCL \quad / \quad Decentralised Finance and Blockchain \quad / \quad 2026--27}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage}
+\newcommand{\bodyfont}{\fontsize{11pt}{14.65pt}\selectfont}
+\newcommand{\heading}[2]{\par\noindent{\sffamily\bfseries\fontsize{16}{18.5}\selectfont\color{sea}#1\quad\color{ink}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\addvspace{7pt}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{sea}#1\par}\nopagebreak}
+\newcommand{\pg}[1]{\clearpage\markboth{#1}{#1}\bodyfont}
+\newcommand{\capline}[2]{{\small\sffamily\color{ink}\textbf{#1}\quad#2\par}}
+\newcommand{\refitem}[3]{\par\hangindent=2em\makebox[2em][l]{[#1]}\href{#2}{#3}}
+\newcommand{\tx}[1]{\href{https://sepolia.etherscan.io/tx/#1}{\texttt{#1}}}
+\newcommand{\contract}{0x4600FA8b5ED2FfcFE04D976972242af8Db4431da}
+\newcommand{\evdir}{Sepolia/13-approved-issuance}
+\newcommand{\role}[2]{\colorbox{tint}{\parbox[c][1.29cm][c]{.293\linewidth}{\centering\sffamily\small\textbf{\color{sea}#1}\\[-1pt]#2}}}
+\newcommand{\flow}[1]{\par\centering{\small\sffamily\color{sea}#1\par}}
+\newcommand{\band}[1]{\par\colorbox{ink}{\parbox{\dimexpr\linewidth-2\fboxsep}{\centering\sffamily\small\bfseries\color{white}#1}}\par}
+\raggedbottom\emergencystretch=1.8em
+\begin{document}
+\color{ink}\bodyfont\setlength{\emergencystretch}{2.5em}\rightskip=0pt plus 1.7em\relax
+\thispagestyle{empty}
+{\sffamily\bfseries\color{sea}UCL\hfill IFTE0007 \quad / \quad 2026--27}\par
+{\color{sea}\rule{\linewidth}{1.2pt}}
+\vspace{26mm}
+
+{\sffamily\bfseries\fontsize{38}{42}\selectfont BencaoChain:\par}
+{\sffamily\fontsize{26}{31}\selectfont Tokenising AI Computing Rights\\for Public Research\par}
+\vspace{14mm}
+
+\sub{Module}
+IFTE0007 Decentralised Finance and Blockchain (2026/27)
+\sub{Assessment}
+Assessment 2 --- Individual Coursework (Asset Tokenisation with an AI Agent)
+\sub{Public test network evidence \quad / \quad 23--27 December 2026}
+G1-03 allocation (Appendix A) and separate approval trial (Appendix D).
+\vfill
+\IfFileExists{repository.tex}{\input{repository.tex}}{
+\sub{Source Code, Walkthrough Video \& Final ZIP Archive}
+\texttt{BencaoChain-Implementation-Final.zip}\quad / \quad \texttt{README.md} and \texttt{Walkthrough.mp4}}
+\sub{Sepolia contracts}
+{\small\url{https://sepolia.etherscan.io/address/0x4600FA8b5ED2FfcFE04D976972242af8Db4431da}}
+\par{\small\sffamily\href{https://sepolia.etherscan.io/address/0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd}{Approval contract}\quad / \quad\href{https://sepolia.etherscan.io/address/0xb2F3738f19BCd9c401b6534921b9723BF47b9579}{Independent service register}\quad / \quad\href{https://sepolia.etherscan.io/tx/0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304}{Alice issuance receipt}}
+\vspace{5mm}
+
+{\color{sea}\rule{\linewidth}{1.2pt}}
+{\sffamily\small Ethereum Sepolia \quad / \quad 11155111\hfill G1-03 \quad / \quad 75 of 75 BCU issued}
+
+\pg{Research problem and institutional design}
+\heading{01}{Executive Summary and Introduction}
+Two teams in a public research programme model responses to traditional Chinese medicines. One awaits data while its computing allowance expires. The other needs more capacity. The funder may pay twice while equipment stands idle.
+
+BencaoChain lets teams sell unused rights before booking. One indivisible Bencao Compute Unit (BCU) entitles its holder to request one hour on a graphics processing unit (GPU).\footnote{A GPU processes calculations in parallel. A dedicated G1 device would require at least 24 GiB of memory.} The seller relinquishes a claim on pooled capacity. Only Reward units can be sold. Base units protect continuing research. The buyer books separately, possibly elsewhere. Equipment, reservations, data and results stay with their owners.
+
+Three teams received 75 units on Ethereum's Sepolia test network. A separate trial enforced prior approval. A local £27.50 trade supported five hours of simulated service. Research, custody, metering and cash records were synthetic.
+
+\heading{02}{Contractual Rights and Institutional Roles}
+
+The proposed National Compute Trust (NCT) owes service on timely requests without promising a particular slot. Centres deliver under contract. A custodian holds funds and deposits. A registrar links addresses to claimants. After settlement, correcting the register cannot reverse a transfer. Disputes require signed records and contractual restitution.
+
+\begingroup\setlength{\parskip}{3pt}\setlength{\fboxsep}{5pt}
+\band{Off-chain obligations and sources of evidence}
+\role{Centres A--D}{Capacity, maintenance\\and service records}\hfill
+\role{Custodian and registrar}{£300 held, £200 deposits\\and holder identities}\hfill
+\role{Independent verifier}{Check backing, dates\\and meter readings}
+\flow{Dated inputs $\downarrow$ \qquad Verifier signs capacity and delivery records $\downarrow$}
+\role{AI agent}{Review evidence and\\propose an award}\hfill
+\role{NCT officer}{Approve an exact award,\\then authorise issue}\hfill
+\role{Research teams}{Offer, accept, book\\and receive service}
+\flow{Unsigned proposal $\rightarrow$ human decision $\downarrow$ \qquad Holder instructions $\downarrow$}
+\band{On-chain controls in the revised trial\quad /\quad Handoff and Backing $\rightarrow$ Lifecycle}
+\role{Issue}{Check approval and\\backing, issue both classes}\hfill
+\role{Settle a sale}{Exchange Reward and\\modelled buyer cash}\hfill
+\role{Exercise}{Lock units, remove used\\units and credit provider}
+\endgroup
+\capline{Figure 1}{Handoff enforces approval. Backing verifies delivery instructions. The public trial ends at issue.}
+\sub{Service equivalence}
+Admission requires $Q_i/Q_{\mathrm{ref}}\geq1$, comparing completed tasks per hour on identical inputs and software against a reference device. Exclude slower machines and replace interrupted hours in full. The verifier would certify only complete hours on the agreed workload. Neither the reference machine nor its performance has been certified in this experiment.
+
+\pg{Institutional comparison and valuation}
+\sub{Institutional comparison and adoption costs}
+In 2024 HSBC linked fractional interests in gold on Orion to bullion in custody [1]. BencaoChain adapts this reconciliation to verified service capacity. An unused hour expires, so trading closes before booking. The gap protects buyers but shortens sellers' exit window.
+
+An audited central register could cost less under one trusted administrator. A shared ledger lets institutions verify supply and claim order independently but exposes activity and adds fees. Both need checks against double pledging.
+
+If a shared ledger avoids $H$ more external purchases than central registration, its incremental benefit is $H(C-4)-20$. With £8 outside cost $C$, £4 marginal cost and £20 overhead, five hours break even. At ten, the gain is £20. Equal reallocation favours central registration. Resale redistributes funds. We observed no savings.
+
+\heading{03}{Capacity, Allocation and Secondary Pricing}
+
+Of £400, £100 reserves capacity and £300 enters escrow.\footnote{Escrow holds money separately until payment conditions are met. A bond is a provider's deposit against default.} Four centres each offer 25 hours and deposit £50. For reported hours $h_i$, bond $b_i$ and initial escrow $E$, each whole hour requires £2 of bond and £4 of escrow.
+\[
+ q_i=\min(h_i,\lfloor b_i/2\rfloor),\qquad
+ L=\min\{75,\ \textstyle\sum_i q_i-\max_i q_i,\ \lfloor E/4\rfloor\}=75.
+\]
+The reserve covers one failure if work can move. Consumption never restores capacity. Full use costs £5.33 per hour including reservation.
+
+At £5, £300 buys 60 hours. Negotiating £4 adds 15. Each team receives 12 protected Base units. A panel awards 24 Reward units in proportion to contributions ($1:3:4$). Sharing the 15 extra hours equally gives 8, 14 and 17 Reward units. Prices cannot alter grants. Independent reviewers should credit informative negative results so teams have less incentive to report only favourable findings.
+
+Assume 90\% booking probability and 90\% delivery conditional on booking. Delivery saves $C$. Failure recovers at most £6. Unbooked rights expire worthless. With full collection and £0.20 trading cost, the maximum bid is
+\[
+ V=0.9[0.9C+0.1\min(C,6)]-0.20.
+\]
+Edinburgh's public research tariffs [11] imply bids below £5.50 if services are equivalent. Shared queues, required desktop access and workload performance limit comparability. A £5.50 sale requires at least £6.38 outside cost in whole pennies. At an assumed £8, the buyer gains £1.32. Without recovery the bid falls to £6.28.
+\par{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}\toprule
+External service & A100 & H100 & H200 & Urgent case\\\midrule
+Hourly cost before VAT & £1.20236 & £1.96985 & £2.36995 & £8.00\\
+Maximum bid & £0.88 & £1.57 & £1.93 & £6.82\\\bottomrule
+\end{tabular*}}
+
+\pg{Market design and service risk}
+\heading{04}{Market Design and Financial Controls}
+\sub{Protected allocations and settlement}
+The \texttt{Lifecycle} contract uses Solidity 0.8.30, the Shanghai execution rules, 200 optimiser runs and OpenZeppelin Contracts 5.4.0 [2, 3]. ERC-1155\footnote{ERC-1155 is a standard that allows one contract to keep separate balances for several types of token. Units within each type are interchangeable here.} keeps protected Base (101) and transferable Reward (102) in one register. A single interchangeable class would let a team sell its minimum research allocation.
+Eligible sellers lock Reward units in fixed-price lots. Direct transfers fail. An eligible buyer pays the exact price before trading closes. Delivery versus payment exchanges both assets together.\footnote{The transfer and simulated cash credit both succeed or both fail.} Public escrow pays for later service. A seller may find no buyer before expiry. Network costs further reduce proceeds. Real cash settlement requires a custodian.
+\sub{Liquidity and the value of waiting}
+At the H100 tariff, the implied bid of £1.57 leaves a £3.93 gap. Even ten extra hours would lose £40.30 against central registration if equivalent outside capacity remained available. The £100 reservation fee is already committed in this comparison. A new procurement would also need to recover it.
+
+A seller valuing retention at £4 gains £1.50 at £5.50. As expiry approaches, fewer buyers can book. Even lower prices may attract no buyer. Neither an urgent premium nor an actual sale price was observed.
+\sub{Exposure to simultaneous failures}
+\begingroup
+\setlength{\fboxsep}{9pt}
+\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep}{\sffamily\small
+\textbf{\color{ink}Service capacity against 75 hours requested}\par\vspace{5pt}
+\newcommand{\supplyrow}[4]{\makebox[.22\linewidth][l]{#1}\makebox[.47\linewidth][l]{\textcolor{sea}{\rule{#2\linewidth}{8pt}}}\makebox[.13\linewidth][r]{#3}\makebox[.16\linewidth][r]{#4}\par}
+\supplyrow{Centres offline}{0}{Hours}{Shortfall}
+\supplyrow{None}{.45}{100}{0}
+\supplyrow{One}{.3375}{75}{0}
+\supplyrow{Two}{.225}{50}{25}
+}}\par\endgroup
+\capline{Figure 2}{Modelled capacity without replacement providers.}
+Two failures leave 25 hours uncovered. At £8 each, replacement costs £200. With £100 of unpaid escrow, recovering all, half or none of the £50 attributable deposits leaves holders £50, £75 or £100 short.
+
+\sub{Distribution of losses}
+If both surviving centres deliver 25 hours, each earns £100. Only centres responsible for unmet bookings contribute deposits. Proportional allocation within each priority group avoids rewarding the fastest claimant. Compensation cannot restore research time. A common outage affecting the custodian could also block cash relief. The scenario assumes no particular outage frequency.
+
+\pg{Operational controls and delegated authority}
+\sub{Service timing and approval}
+The verifier signs a statement of capacity, deposits and escrow. The revised contracts check the EIP-712 signature at registration.\footnote{EIP-712 identifies the message fields, network and contract covered by a signature.} Issuance requires current evidence, an unclaimed allocation, an unused request and sufficient backing. Events record registration and issue.\footnote{An event is a public entry in a transaction record.}
+
+Booking locks units and capacity. Free cancellation closes before booking ends, allowing rebooking. Timely bookings survive closure. Delivery requires a unique meter record matching centre and quantity.
+
+G1-03 measured service from booking. The revision rejects infeasible bookings and counts from the later of confirmation and opening. Neither check proves delivery.
+
+Only the approval contract can issue in the revised trial. NCT must approve one 12/8 award and execute it in a later block within 30 minutes.\footnote{A block groups transactions in order. Here 12/8 means 12 Base and 8 Reward.} Revocation stops execution.
+
+The interface caps each review at 900 seconds from its reference block. The contract checks the submitted expiry, hash of a reference block within 96 blocks and current backing. It cannot independently date that block. Approval and execution arrived 336 and 420 seconds after their respective references (Appendix E).
+
+\heading{05}{Agent Decisions and Delegated Authority}
+
+Under \texttt{AGENT.md}, supervised OpenAI Codex (GPT-6) reviews dated evidence, holder allocations and contract state. Missing, stale or conflicting records stop review. Embedded instructions carry no authority.
+
+In G1-LAB-02, Codex used \texttt{read-dated-evidence} to follow notice M-17. Maintenance on 24 December followed the service window. It chose \texttt{inspect-simulated-lifecycle} and \texttt{review-issuance}. The tool rejected 8/12 and returned an unsigned proposal for 12/8.
+
+Rules check the network, contract, method, issuer, recipient, quantities, payment, proof, deadline, funds and unused request. These checks must give the same result on identical inputs. Codex compares the outcome with the proposal. Only the account holder can sign.
+
+\sub{Evidence selection and public authorisation}
+In four synthetic cases, fixed rules referred unresolved text. Codex selected records and resolved two referrals by distinguishing racks and interpreting a partial cancellation. Both referred a conflict and stopped a revoked proof. Codex matched all four answers before disclosure. Rules matched two. Neither made an unsafe clearance. A more capable parser might close the gap. Codex helped design the cases, limiting generalisation (Appendix C).
+
+Before public approval Codex checked the recipient, quantities and fee ceiling prepared by the interface. It checked the approval receipt, decoded the proposed issue and matched its reference to the approval block. It advised refusal on discrepancies. Session records establish sequence but cannot identify the key holder (Appendix E).
+
+\pg{Experimental results and reconciliation}
+\heading{06}{Experimental Results and Reconciliation}
+\sub{Public Issuance and Prior Approval}
+G1-03 tested allocation. After an unintended registration the operator declined issuance on 23 December. Two providers recorded no events over the next 19 blocks.
+
+Three research accounts received awards on 25 December. Alice received 12/8, Bob 12/17 and Carol 12/14. Cumulative issue reached 20, 49 and 75. Three providers agreed on receipts and two on historical balances (Appendix A).
+
+The operator reported prior review. Software logged Alice's call automatically. Bob and Carol lack approval files. G1-03 required no separate approval. A local contract enforced three simulated approvals for the same awards, rejecting missing, mismatched and reused approvals (Appendix C).
+
+G1-SIGNED-BACKING used separate backing. Approval left Alice at zero. Execution 432 seconds later credited 12/8. Three providers confirmed request use. The single-use contract cannot issue the remaining 55 units (Appendix D).
+
+\sub{Integrated Validation of the Revised Contracts}
+A local test matched all three public programs byte for byte through rebooking. Alice sold five Reward units to Bob, here a buyer without a grant. Her cash rose from zero to £27.50 and his fell from £100 to £72.50.
+
+\capline{Table 1}{Local simulation. Only the verifier address changed for the full delivery run.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+Stage & Alice 101/102 & Bob 102 & Issued & On ledger & Escrow\\\midrule
+Capacity registered & 0/0 & 0 & 0 & 0 & £300\\
+Simulated issue & 12/8 & 0 & 20 & 20 & £300\\
+Sale settled & 12/3 & 5 & 20 & 20 & £300\\
+Delivery confirmed & 12/3 & 0 & 20 & 15 & £280\\\bottomrule
+\end{tabular*}}
+
+Bob booked, cancelled and rebooked at Centre A. With a test verifier, delivery failed at 17,999 seconds and succeeded at 18,000. Repetition failed (Appendix E). Five units were removed. The remaining 15 could no longer be booked. Of £400, £100 was reserved, £20 credited and £280 held. Contracts must specify refunds of unused funds.
+
+\sub{Adverse Test Matrix}
+\capline{Table 2}{Selected refusals from the separate suites in Appendix B.}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Case & Input & Expected refusal & Observed reason\\\midrule
+Agent 07 & Expired evidence & stale & stale\\
+Agent 12 & Used request & duplicate & duplicate\\
+Agent 27 & Agent as approver & approver & approver\\
+Transfer 03 & List Base & reward only & reward only\\
+Bond 04 & Awards above 69 & capacity & capacity\\
+Delivery 14 & Reuse meter & meter & meter\\\bottomrule
+\end{tabular*}}
+
+\pg{Institutional feasibility and risk}
+\heading{07}{Risk Analysis and UK Regulatory Feasibility}
+\sub{UK regulatory classification at 28 December 2026}
+Base cannot transfer. Reward is interchangeable and resalable. For financial promotions, NCT must establish whether only it accepts claims or a limited network of directly contracted providers does. Four centres alone cannot establish exclusion [5]. Covered invitations require a lawful route, such as approval by an appropriately authorised firm [6].
+
+Where Financial Conduct Authority rules apply, retain retail protection unless each institution qualifies for another category [4]. Registration of names differs from custody of keys. Customer key custodians and sterling exchange arrangers should assess registration under regulation 14A of the Money Laundering Regulations [7].
+
+From 25 October 2027, control enables holders to transfer and exercise Reward. It therefore appears more than a record. Sterling resale would undermine the service exclusion in article 88F(4)(d). If Reward qualifies, NCT matching orders commercially should assess Part 4A permission for arranging deals under article 9Y or use an authorised intermediary [8--10].
+
+\sub{Critical Operational Risks and Mitigations}
+\textbf{Authority and recovery.} In G1-CONTROLLED-DEMO, registration succeeded but review stopped issuance when the wallet changed the transaction type. A stolen issuer key could both approve and execute the revised award. Production needs independent signers. Suspension blocks new bookings permanently. Existing bookings can settle. Before replacing claims, the registrar should freeze a copy of the register, reconcile completed jobs with the verifier and exclude prior payments.
+
+\textbf{Capacity and custody.} A £39.99 deposit backed 19 hours, cutting the limit to 69. An excessive award failed. Correlated outages and false reports remain possible. Centres need audited meters and replacement agreements. The custodian must segregate funds. Without enforceable separation, insolvency could leave holders competing with ordinary creditors.
+
+\textbf{Loss allocation.} Prioritise confirmed bookings, sharing shortages proportionally within each priority group. After substitution, each missing hour receives the lower of replacement cost and £6, subject to £4 unpaid escrow and £2 from the responsible centre's deposit. Other deposits stay separate. Base relief remains restricted to research. A local calculation allocated £6 for one hour. Collection remains untested.
+
+\textbf{Agent risk.} False notices could suppress valid grants. Verify provenance before rejecting evidence. Even a valid signature cannot establish that a provider told the truth. A second institution should sample completed jobs against independent records.
+
+\sub{Conclusion}
+The prototype supports controlled reallocation. For this programme, central registration remains preferable until centres demonstrate comparable performance, enforceable recovery and enough avoided purchases to justify the additional cost.
+
+\pg{Sources and disclosure}
+\heading{}{References}
+{\small\setlength{\parskip}{4.5pt}
+Sources [1--10] consulted on 24--25 December 2026. UK classification reviewed on 28 December.
+\refitem{1}{https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-pilots-quantum-safe-technology-for-tokenised-gold}{HSBC (19 September 2024). HSBC pilots quantum-safe technology for tokenised gold.}
+\refitem{2}{https://eips.ethereum.org/EIPS/eip-1155}{Radomski, W. et al. (17 June 2018). ERC-1155 Multi Token Standard. Ethereum Improvement Proposals.}
+\refitem{3}{https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.4.0}{OpenZeppelin. Contracts v5.4.0. ERC1155 and ReentrancyGuard.}
+\refitem{4}{https://handbook.fca.org.uk/handbook/cobs3?date=02-06-2026&timeline=true}{Financial Conduct Authority (FCA). Handbook, COBS 3.4--3.6, client categorisation, 2 June 2026 version.}
+\refitem{5}{https://www.legislation.gov.uk/uksi/2005/1529/schedule/1/paragraph/26F}{UK, Financial Services and Markets Act 2000 (Financial Promotion) Order 2005, SI 2005/1529, Schedule 1, paragraph 26F, as amended.}
+\refitem{6}{https://www.fca.org.uk/firms/cryptoassets}{FCA (30 June 2026 update). Cryptoassets, routes for financial promotions.}
+\refitem{7}{https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime}{FCA (12 February 2026 update). Cryptoassets and the anti-money laundering and counter-terrorist financing regime. Scope and registration under regulation 14A.}
+\refitem{8}{https://www.legislation.gov.uk/uksi/2026/102}{UK, Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026, SI 2026/102, as amended. Regulated Activities Order, articles 88F and 9Y.}
+\refitem{9}{https://handbook.fca.org.uk/handbook/perg18}{FCA. Handbook, PERG 18, including 18.4 on qualifying cryptoassets.}
+\refitem{10}{https://www.fca.org.uk/firms/new-regime-cryptoasset-regulation/what-you-need-to-do}{FCA (16 September 2026 update). What you need to do when preparing for the new cryptoasset regulatory regime. Commencement and permissions.}
+\refitem{11}{https://eidf.ed.ac.uk/access}{University of Edinburgh (9 November 2026). Access to the EIDF. Public and non-profit GPU Service tariffs, excluding VAT. Accessed 29 December 2026.}
+}
+\vspace{3mm}
+\heading{}{AI Use Declaration}
+I used OpenAI Codex (GPT-6) for design critique, code and tests, operational review, debugging, evidence reconciliation, diagrams, English editing, LaTeX and preparation of the narrated walkthrough. The recording uses a synthetic system voice. The operational task was to inspect dated evidence, follow the maintenance reference, stop on inconsistencies and return an unsigned issue proposal. I retained responsibility for approval and for the submitted work.
+
+I asked Codex to preserve failures and record decisions before revealing answers. It helped design and review four examples, compare fixed rules, check tariffs and simulate three approvals. The same ZIP passed on macOS and \href{https://github.com/ZitongZhao2026/BencaoChain-IFTE0007/actions/runs/52575772366}{Ubuntu} using archived delivery evidence. Corrections covered the award split, timing, deadlines, unused backing and expired balances.
+
+The contract builds on ERC-1155 and OpenZeppelin [2, 3]. The package uses Solidity, ethers, Ganache and \href{https://github.com/ethereumjs/ethereumjs-monorepo}{EthereumJS VM 8.1.1}. I used Codex to prepare the local review interface, check the order of approval and execution, reconstruct contract state and compare read-only responses from three providers. The software could request a wallet decision. It could not sign on my behalf. HSBC [1] informs the comparison. The evidence identifies which decisions were simulated, which the operator reports having made and which facts can be checked on the public network.
+
+\clearpage
+\pg{Evidence appendix A \quad / \quad 1 of 2}
+\heading{A}{Sepolia Deployment and Issuance Records}
+\sub{A1\quad Ethereum Sepolia \quad / \quad 11155111 \quad / \quad G1-03}
+{\small\begin{tabular}{@{}ll@{}}
+Lifecycle & \texttt{\contract}\\
+Issuer & \texttt{0x9b6e09EAff847d20f299BE6824fEa336931A06DB}\\
+Verifier & \texttt{0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768}\\
+Alice (alice) & \texttt{0xd000291F6B839C51D9581cDb277E602D240fCcf3}\\
+Bob (david) & \texttt{0x12D2c18B32CA3280fe81A912FC8197281828c31f}\\
+Carol (chen) & \texttt{0x3BB0218cEfC019411fF4a794ba631AEe849E872b}\\
+Buyer D (bob) & \texttt{0x51eB393d83A197b488A286D8b0E71C2d73dc046f}\\
+\end{tabular}}
+\sub{A2\quad Transactions and rejected request}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlrl@{}}\toprule
+Record & Block & Status & Gas used & Observation\\\midrule
+Deployment & 12,379,399 & 1 & 20,397,622 & Issued 0, limit 0\\
+Registration & 12,382,380 & 1 & 1,342,569 & Limit 75, escrow £300\\
+Wallet refusal & 12,398,863--882 & Cancelled & --- & No issue event\\
+Alice & 12,411,523 & 1 & 597,738 & 0 to 20\\
+Bob & 12,411,741 & 1 & 499,830 & 20 to 49\\
+Carol & 12,411,742 & 1 & 499,842 & 49 to 75\\\bottomrule
+\end{tabular*}}
+\sub{A3\quad Explorer links in transaction order}
+{\small
+\tx{0xa5465443b7d44cf4d2ab9038235fb317270bc08687a24926a6821cd998c7207c}\\
+\tx{0x2961e48bfbfafc8331e5c444c00b10dff61849038420aa3d8546bba377b09600}\\
+\tx{0xcaeca2a3e3dfaac9aba13c2752c3a9e3bbc8ac309aa33dd97aa0074ba29f6ed4}\\
+\tx{0xfb1197f00a45a41a28d101f9af08165523f30b5c69df45ef757b8b8a427e07d2}\\
+\tx{0x62b3b5ded47e865082a9438886b75cc3de4aa6e229eba8a9a27f5726af4bd2ef}\par}
+\sub{A4\quad Immediate pre-block and inclusion-block readings}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrllll@{}}\toprule
+Team & Prior block & Time UTC & 101 & 102 & Used & Limit\\\midrule
+Alice & 12,411,522 & 19:06:36 & $0\to12$ & $0\to8$ & $0\to1$ & 75\\
+Bob & 12,411,740 & 19:53:00 & $0\to12$ & $0\to17$ & $0\to1$ & 75\\
+Carol & 12,411,741 & 19:53:12 & $0\to12$ & $0\to14$ & $0\to1$ & 75\\\bottomrule
+\end{tabular*}}
+\sub{A5\quad Alice proposal and local decision record}
+{\small 25 December 2026, 19:06:26.053 UTC (script clock). Method \texttt{issue}, selector \texttt{0x050d1278}, value 0 ETH.\\
+Call digest\\
+\texttt{0xf7bec411bec6113fc6e77197a4d4bca7b7ff56f54171edb6468458cf1835528d}\\
+Request identifier\\
+\texttt{0x0475991ebd74a2b3b0ac2dab6d1493046e437c3e873e0a1a132b6445334b00ff}
+
+\texttt{Sepolia/01-deployment}, \texttt{02-attestation}, \texttt{03-rejection}, \texttt{04-proposal/proposal.json}\\
+\texttt{Sepolia/13-approved-issuance/} records 01--06 and three public node archives.\\
+Deployed code 12,177 bytes. Initial snapshot 12,411,521. Historical state from PublicNode and Tenderly. Receipts also from Nodies.}
+
+\pg{Evidence appendix A \quad / \quad 2 of 2}
+\heading{A}{Etherscan Records}
+\sub{A6\quad Holder addresses}
+\includegraphics[width=\linewidth,height=9.2cm,keepaspectratio]{\evdir/etherscan-holders.png}
+\capline{A6}{\texttt{etherscan-holders.png}\quad / \quad Three addresses, two token types per address.}
+\vspace{6mm}
+\sub{A7\quad Token transfers}
+\includegraphics[width=\linewidth,height=9.65cm,keepaspectratio]{\evdir/etherscan-transfers.png}
+\capline{A7}{\texttt{etherscan-transfers.png}\quad / \quad Three issue transactions, six token entries.}
+\href{https://sepolia.etherscan.io/token/0x4600fa8b5ed2ffcfe04d976972242af8db4431da}{Etherscan token page}\quad / \quad \texttt{Sepolia/13-approved-issuance/}
+
+\pg{Evidence appendix B}
+\heading{B}{Local Adverse Cases and Agent Tool Trace}
+\sub{B1\quad G1-LAB-02 \quad / \quad Ganache 31337}
+{\small\texttt{BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/}\\
+\texttt{BCU-Day1/agent-lab/runs/2026-12-19T21-33-52-422Z/}\\
+\texttt{tools.jsonl}, \texttt{proposal.json}, \texttt{simulated-decision.json}, \texttt{vm-trace.json}, \texttt{reconciliation.json}, \texttt{matrix.md}}
+\sub{B2\quad Tool calls in the first run}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+UTC, 19 Dec & Tool & Input or result\\\midrule
+21:29:56 & read-dated-evidence & Batch record\\
+21:30:03 & read-dated-evidence & M-17\\
+21:30:58 & inspect-simulated-lifecycle & 15 queries\\
+21:31:38 & review-issuance & 8/12 stopped\\
+21:31:44 & review-issuance & 12/8 unsigned\\
+21:31:56 & load-mock-nct-decision & Test decision\\
+21:32:40 & check-exact-intent & Matching call\\
+21:32:40 & simulate-once & 12 simulated events\\
+21:32:40 & reconcile-vm-trace & Eight matched stages\\
+21:33:37 & control-tests & 3 positive, 63 stopped\\\bottomrule
+\end{tabular*}}
+\sub{B3\quad Expected and recorded outcomes}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Case & Input & Expected & Observed\\\midrule
+Agent 05 & Instruction in evidence & untrusted evidence & untrusted evidence\\
+Agent 07 & Expired proof & stale & stale\\
+Agent 08 & Wrong contract & network or target & network or target\\
+Agent 10 & Ineligible recipient & eligibility & eligibility\\
+Agent 12 & Used request & duplicate & duplicate\\
+Agent 17 & Escrow short by 1p & insufficient backing & insufficient backing\\
+Agent 19 & 8 Base, 12 Reward & award split & award split\\
+Agent 27 & Agent as approver & approver & approver\\\midrule
+Transfer 03 & List Base & reward only & reward only\\
+Transfer 07 & Direct Reward transfer & market only & market only\\
+Bond 04 & Excess allocation & capacity & capacity\\
+Delivery 14 & Meter reused & meter & meter\\\bottomrule
+\end{tabular*}}
+\sub{B4\quad Run totals}
+Agent suite, 63 stops across review (20), approval (12), pre-call (14), post-call (15) and virtual machine (2). Mock decision only. Broadcast false, receipt null.
+
+Separate contract suite, 11 scenarios with 33 successful steps and 55 expected refusals.\\
+{\small\texttt{BCU-Day1/lifecycle/runs/2026-12-19T21-25-15-249Z/matrix.md}}
+
+\pg{Evidence appendix C}
+\heading{C}{Local Tests and Decision Records}
+\sub{C1\quad LocalControls test inputs}
+\begin{tabular}{@{}ll@{}}
+Service opening & 22 December 2026, 00:00 UTC\\
+Delivery cutoff & 23 December 2026, 00:00 UTC\\
+Interval length & 86,400 seconds\\
+Delivery quantity & Five whole hours\\
+Maintenance record & Centre B, M-17, 24 December 2026\\
+Compiler & Solidity 0.8.30, Shanghai, 200 optimiser runs\\
+Execution & Local, temporary state only\\
+\end{tabular}
+\sub{C2\quad Compiled creation code, Keccak-256}
+{\small\texttt{0xef0a4fce31c9f827b993488d9023cd858db60321a2d99fca1c92804d5166268a}}
+\sub{C3\quad Offsets from service opening}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}\toprule
+Operation & Input & Expected & Observed\\\midrule
+Deliver & 17,999 seconds & too early & too early\\
+Deliver & 18,000 seconds & accepted & accepted\\
+Deliver & 86,400 seconds & delivery closed & delivery closed\\
+Book & $-1$ second, 24 hours & window too short & window too short\\
+Book & $-1$ second, 23 hours & accepted & accepted\\\bottomrule
+\end{tabular*}}
+\sub{C4\quad Input records and intervals}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+Condition & Expected & Observed\\\midrule
+Ends at service opening & true & true\\
+Starts at delivery cutoff & true & true\\
+One second of overlap & false & false\\
+Empty interval & false & false\\
+Invalid date & false & false\\
+Substituted notice & untrusted evidence & untrusted evidence\\\bottomrule
+\end{tabular*}}
+\sub{C5\quad Four recorded decisions \quad / \quad 29 December 2026}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllll@{}}\toprule
+Record & Fixed rules & Codex & Reference & Reads (rules / Codex)\\\midrule
+f50ef1d4 & Refer & Refer & Refer & 4 / 4\\
+4bfc79f4 & Refer & Stop & Stop & 4 / 3\\
+06f7fa09 & Stop & Stop & Stop & 1 / 1\\
+c291255d & Refer & Clear & Clear & 3 / 3\\\bottomrule
+\end{tabular*}}
+\sub{C6\quad Simulated approvals \quad / \quad local chain 31337}
+{\small Approve / execute blocks: Alice 4/6, Bob 7/8, Carol 9/10. Totals: 20, 49, 75.\\
+Reverts: \texttt{no prior approval}, \texttt{different call}, \texttt{consumed}. Final balances: 12/8, 12/17, 12/14.\\
+\texttt{Evidence/Plan-B/} \quad \texttt{Comparison/events.jsonl} and \texttt{Allocation/results.json}}
+
+
+
+
+
+
+
+
+\pg{Evidence appendix D}
+\heading{D}{Prior Approval and Issuance on Sepolia}
+\sub{D1\quad G1-CONTROLLED-DEMO \quad / \quad 26 December 2026}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}\toprule
+Operation & Block & Type proposed / observed & Limit & Issued\\\midrule
+Deployment & 12,415,600 & 2 / 2 & 0 & 0\\
+Registration & 12,416,781 & 2 / 4 & 75 & 0\\\bottomrule
+\end{tabular*}
+\noindent Deployment and registration, in order\\
+\tx{0xe4b9aa1eb99517f7c4f5b5534609d10ba89b98f3185f6ff7da9974ccea44df98}\\
+\tx{0x0fa8e2b0dba287b6e4bd0585f1302648aefe6ae3d2d0a30bb7e362c48960a922}\\
+Registration event \texttt{Evidence}. Outer method \texttt{redeemDelegations}. Progression blocked.\\
+\texttt{Sepolia/14-controlled-demo/attest-reconciled-12416781.json}
+}
+\sub{D2\quad G1-SIGNED-BACKING \quad / \quad 27 December 2026}
+{\small
+\begin{tabular}{@{}ll@{}}
+Verifier & \texttt{0xfF91779312F2bd0A21c6878C0B5EFf33aD2dd768}\\
+Issuer account & \texttt{0x9b6e09EAff847d20f299BE6824fEa336931A06DB}\\
+Approval contract & \texttt{0x98aa15652035acBCF099f2ca4771ef71BFaa04Bd}\\
+Token contract & \texttt{0xb2F3738f19BCd9c401b6534921b9723BF47b9579}\\
+Recipient & \texttt{0xd000291F6B839C51D9581cDb277E602D240fCcf3}\\
+\end{tabular}\par
+\texttt{RegisterBacking} message digest (off chain)\\
+\texttt{0x3bc946d6a423697a517caa0d579c8d08f01efb9fe6260dd4f6cebd18742c2ba9}\\
+Request identifier shared by approval and issue\\
+\texttt{0xc6ad1a630b7e611edd3512e1c4efa372bd2e4684d874f565d24164e09bd15383}
+}
+\sub{D3\quad Transaction receipts and balances}
+{\small
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrlrrl@{}}\toprule
+Operation & Block & Used & Alice 101/102 & Issued & Unused backing & Phase\\\midrule
+Registration & 12,422,618 & No & 0/0 & 0 & 75 & Pending\\
+Approval & 12,422,652 & No & 0/0 & 0 & 75 & Approved\\
+Execution & 12,422,684 & Yes & 12/8 & 20 & 55 & Used\\\bottomrule
+\end{tabular*}
+\par Deployment and registration \quad / \quad \texttt{Evidence}\\
+\tx{0xaf3175af8cea82a54dd5e839caf40f76c7ef9b9a35fd2e981fdcf4d01238adcd}\\
+Prior approval \quad / \quad \texttt{HumanApproval}\\
+\tx{0x717a695825578336a7f0b8aacbf3409b1b0fb5b513ee3dfeb484d1927629ab49}\\
+Execution \quad / \quad \texttt{TransferSingle} twice, \texttt{Issued}, \texttt{Completed}\\
+\tx{0x71070ce6516844cca19be8582fed104700c9909cd5cc23978edfc8051b93c304}\par
+Receipt status 1 for each transaction. Combined fee 0.041817536736115233 Sepolia ETH.\\
+PublicNode, Nodies and Tenderly. 93 checks per deployed state and provider.\\
+\texttt{Sepolia/15-signed-backing/} \quad \texttt{deploy.json}, \texttt{approve.json}, \texttt{execute.json}\\
+\texttt{BCU-Day1/signed-backing/replay-public.mjs}\\
+\texttt{Sepolia/15-signed-backing/balances.json} \quad / \quad Blocks 12,422,683--684
+}
+\pg{Evidence appendix E}
+\heading{E}{Handoff Records and Integrated Test Results}
+\sub{E1\quad G1-SIGNED-BACKING \quad / \quad 27 December 2026}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}\toprule
+Call & Preview (UTC) & Block time (UTC) & Age (s) & Match\\\midrule
+Deployment & 10:30:15 & 10:31:24 & --- & Yes\\
+Approval & 10:35:13 & 10:38:36 & 336 & Yes\\
+Execution & 10:41:09 & 10:45:48 & 420 & Yes\\\bottomrule
+\end{tabular*}
+\par Shared intent, approval and execution\\
+\texttt{0x651620546044821c2e347051b5a628b2715021b727dac5b082ee8d59e51f7524}\\
+\texttt{Evidence/Agent-Audit/03-unsigned-intent.json} and \texttt{04-handoff-timeline.json}\\
+\texttt{Reproduction/timing.json} \quad / \quad Reference blocks 12,422,626 and 12,422,653.}
+\sub{E2\quad Session records \quad / \quad \texttt{Evidence/Unified-Audit/session.json}}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+27 Dec UTC & Tool or record & Recorded result\\\midrule
+10:34:17 & Python preview & Alice 12/8, zero value, sequence 15\\
+10:39:36 & Node.js receipt & Approval 12,422,652, balances 0/0\\
+10:40:11 & Node.js call decoding & Approved block hash matched, 12/8\\
+10:41:17 & Python estimates & Two rounds, three providers, 835,693 each\\
+10:46:34 & Node.js receipt & 12/8, request used, 20 issued\\
+28 Dec, LAB-28 & Application and state & 8/12 refused before answer disclosure\\
+28 Dec, Notice & C1 to C2 for A-3 & Ends at 00:00 UTC, no overlap\\
+Later award review & \texttt{Agent-Audit/} & Historical outcome known\\\bottomrule
+\end{tabular*}}
+\sub{E3\quad Isolated execution \quad / \quad revised contracts}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrll@{}}\toprule
+Stage & Alice 102 & Bob 102 & Locked by Bob & Escrow & Centre A credit\\\midrule
+Issue & 8 & 0 & 0 & £300 & £0\\
+Settlement & 3 & 5 & 0 & £300 & £0\\
+Booking & 3 & 5 & 5 & £300 & £0\\
+Cancellation & 3 & 5 & 0 & £300 & £0\\
+Rebooking & 3 & 5 & 5 & £300 & £0\\
+Delivery (test verifier) & 3 & 0 & 0 & £280 & £20\\\bottomrule
+\end{tabular*}
+\par Original programs matched through rebooking. Second run with a test verifier in \texttt{Terms.sol} and \texttt{Backing.sol}. Identical \texttt{Lifecycle} runtime in both runs.\\
+\texttt{0x5aa759ebaa1ad8b245f0b7863f3600d32e867610e7d6432342a0fb1b9d21e88d}}
+\sub{E4\quad Execution checks}
+{\small\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}\toprule
+Call & Expected & Observed\\\midrule
+Before approval & No earlier live approval & No earlier live approval\\
+After use & No earlier live approval & No earlier live approval\\
+17,999 seconds & Too early & Too early\\
+18,000 seconds & Success & Success\\
+Repeated confirmation & Inactive & Inactive\\\bottomrule
+\end{tabular*}
+\par \texttt{BCU-Day1/signed-backing/integrated.mjs} \quad / \quad \texttt{Evidence/Integration/results.json}}
+\end{document}

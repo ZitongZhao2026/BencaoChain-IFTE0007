@@ -1,0 +1,27 @@
+Selected lines from the GitHub Actions replay
+https://github.com/ZitongZhao2026/BencaoChain-IFTE0007/actions/runs/52575772366/job/162679412624
+Fixed source d66f271451a76e4c5a5afeba1aae3bccbdb2e8b8
+2026-12-29T17:32:41.9456954Z d66f271451a76e4c5a5afeba1aae3bccbdb2e8b8
+2026-12-29T17:32:42.6749305Z Ubuntu 24.04.5 LTS
+2026-12-29T17:32:42.6759859Z d66f271451a76e4c5a5afeba1aae3bccbdb2e8b8
+2026-12-29T17:32:42.6798178Z v22.23.5
+2026-12-29T17:32:42.7563987Z 10.9.9
+2026-12-29T17:32:42.8390216Z 007dc1c8ff58745bf24d53b4c4ff6b0438bf3f27ca06a9db3c4c18425238c4d8  BencaoChain-Implementation-Final.zip
+2026-12-29T17:32:42.8424187Z a0552e7322e01bc38032063a1f8619c3190e69f53e078867a2bd35dcc3747f7e  Walkthrough.mp4
+2026-12-29T17:32:44.1210526Z PASS extracted files match repository
+2026-12-29T17:32:46.7504628Z added 58 packages in 3s
+2026-12-29T17:32:46.9170866Z > bcu-evidence-replay@1.0.0 verify
+2026-12-29T17:32:46.9171329Z > node verify.mjs
+2026-12-29T17:32:47.0368956Z PASS manifest 690
+2026-12-29T17:32:47.0668662Z PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+2026-12-29T17:32:47.9416449Z PASS prospective record application -> state DENY_SPLIT reference match true
+2026-12-29T17:33:13.5477146Z PASS historical proposals, approval, issue, balances and separate refusal reference
+2026-12-29T17:33:13.7606735Z PASS session excerpts, proposed envelopes, approval reference and three archived receipt sets
+2026-12-29T17:33:13.7608431Z PASS G1-03 refusal text, two endpoint states, unchanged nonce and no contract logs in (12398863,12398882]
+2026-12-29T17:33:13.7609338Z PASS separate totals 75 and 20. Local delivery: 15 on ledger, booking closed, GBP 20 credited and 280 held.
+2026-12-29T17:33:13.7610012Z Notice review: CLEAR_NOTICE expected CLEAR_NOTICE match true
+2026-12-29T17:33:17.5266903Z PASS Plan B Allocation matches archived output
+2026-12-29T17:33:17.5704121Z PASS Plan B Comparison matches archived output
+2026-12-29T17:33:17.6092040Z PASS Plan B Valuation matches archived output
+2026-12-29T17:33:23.0847879Z PASS three original runtimes through rebooking. Delivery evidence: archived fixture checked, no new signing
+2026-12-29T17:33:23.0849994Z PASS 15 recorded after booking closed, 2000 pence credited, 28000 pence in escrow

@@ -1,0 +1,36 @@
+{
+  "pypdf_whitespace": {
+    "pages2to7": [
+      375,
+      392,
+      347,
+      423,
+      349,
+      397
+    ],
+    "total": 2283
+  },
+  "positional_alphanumeric": {
+    "pages2to7": [
+      384,
+      409,
+      350,
+      429,
+      351,
+      401
+    ],
+    "total": 2324
+  },
+  "positional_including_symbols": {
+    "pages2to7": [
+      392,
+      424,
+      350,
+      429,
+      351,
+      401
+    ],
+    "total": 2347
+  },
+  "scope": "Text on pages 2\u20137, including tables, figures (native text), notes, captions and headings. Running headers and footers excluded. Positional counts use a one point horizontal tolerance. Includes split hyphenated lines."
+}
