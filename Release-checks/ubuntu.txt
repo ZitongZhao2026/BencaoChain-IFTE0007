@@ -1,0 +1,29 @@
+Selected lines from the GitHub Actions replay
+https://github.com/ZitongZhao2026/BencaoChain-IFTE0007/actions/runs/52598658757/job/162758544302
+Fixed source 70a994e78b802712abfb04c11f50fdef349571a6
+2026-12-29T19:40:08.7933808Z 70a994e78b802712abfb04c11f50fdef349571a6
+2026-12-29T19:40:09.5566779Z Ubuntu 24.04.5 LTS
+2026-12-29T19:40:09.5576169Z 70a994e78b802712abfb04c11f50fdef349571a6
+2026-12-29T19:40:09.5611563Z v22.23.5
+2026-12-29T19:40:09.6353513Z 10.9.9
+2026-12-29T19:40:09.7170191Z f698d43d6835b571c6d774d456cdccacabce58b56aa19f2f2f289ffd5a7db66c  BencaoChain-Implementation-Final.zip
+2026-12-29T19:40:09.7209084Z 20263f7c53eb8e5cb85dda26a605745b2f6f4d6003b02f06ee9f84e411525cff  Walkthrough.mp4
+2026-12-29T19:40:10.9937564Z PASS extracted files match repository
+2026-12-29T19:40:13.6832670Z added 58 packages in 3s
+2026-12-29T19:40:13.8392284Z > bcu-evidence-replay@1.0.0 verify
+2026-12-29T19:40:13.8393222Z > node verify.mjs
+2026-12-29T19:40:13.9660172Z PASS manifest 705
+2026-12-29T19:40:13.9969896Z PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+2026-12-29T19:40:14.8791046Z PASS prospective record application -> state DENY_SPLIT reference match true
+2026-12-29T19:40:40.2367714Z PASS historical proposals, approval, issue, balances and separate refusal reference
+2026-12-29T19:40:40.4494941Z PASS session excerpts, proposed envelopes, approval reference and three archived receipt sets
+2026-12-29T19:40:40.4496386Z PASS G1-03 refusal text, two endpoint states, unchanged nonce and no contract logs in (12398863,12398882]
+2026-12-29T19:40:40.4497840Z PASS separate totals 75 and 20. Local delivery: 15 on ledger, booking closed, GBP 20 credited and 280 held.
+2026-12-29T19:40:40.4498973Z Notice review: CLEAR_NOTICE expected CLEAR_NOTICE match true
+2026-12-29T19:40:44.1851339Z PASS Plan B Allocation matches archived output
+2026-12-29T19:40:44.2274060Z PASS Plan B Comparison matches archived output
+2026-12-29T19:40:44.2659976Z PASS Plan B Valuation matches archived output
+2026-12-29T19:40:50.2756384Z PASS Integrated-75: sealed proposals, 3 simulated approvals, 3 refusals, 8 completed bookings, 75 burned, 30000 pence credited, 0 escrow, 0 headroom
+2026-12-29T19:40:50.3175308Z PASS Integrated-75: provider schedule, restricted project balances and 12 sensitivity cells
+2026-12-29T19:40:55.8655463Z PASS three original runtimes through rebooking. Delivery evidence: archived fixture checked, no new signing
+2026-12-29T19:40:55.8656928Z PASS 15 recorded after booking closed, 2000 pence credited, 28000 pence in escrow
