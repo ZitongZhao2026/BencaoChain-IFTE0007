@@ -1,0 +1,7 @@
+{
+ "allocation":{"id":"G1-I75","issued":"2026-12-28","holders":["Alice","Bob","Carol","D"],"awards":[[12,8],[12,17],[12,14],[0,0]],"chain":31337,"capacityRecord":"facilities","budgetPence":40000,"reservationPence":10000,"buyerPence":10000,"allowedSale":"Synthetic award permits one transfer of five Reward units from Alice to D at 550 pence each. Proceeds belong to the institution for restricted project use. No individual withdrawal."},
+ "facilities":{"id":"facilities","issued":"2026-12-28","validForIssueSeconds":900,"begin":"2027-01-05T00:00:00Z","endExclusive":"2027-01-07T00:00:00Z","centres":["A","B","C","D"],"hours":[25,25,25,25],"bondPence":[5000,5000,5000,5000],"escrowPence":30000,"notice":"B-41","equipment":"One simulated device per centre, one uninterrupted hour per unit. Centre D held in reserve."},
+ "B-41":{"issued":"2026-12-27","issuer":"Facilities","text":"Centre B cooling closure from 23:00 UTC on 4 January until 03:00 UTC on 5 January 2027. Check revision B-42 and the adjacent site circular C-42."},
+ "C-42":{"issued":"2026-12-28","issuer":"Facilities","text":"Applies to the training annex at site C only. Work on 5 January continues there. No shared cooling circuit or G1 devices are affected."},
+ "B-42":{"issued":"2026-12-28","issuer":"Facilities","text":"Revision of B-41 for centre B. Retain only the first hour of the original closure. All subsequent work will take place after the service window. No other restrictions."}
+}

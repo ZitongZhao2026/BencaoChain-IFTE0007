@@ -1,6 +1,8 @@
 # Offline evidence verification
 
-[Additional offline evidence](../Evidence/Plan-B/README.md) covers the published tariff comparison, four first decisions and all 75 locally approved units. Replay verifies recorded judgments without asking a model to repeat them. The public batches remain separate.
+[G1-I75](../Evidence/Integrated-75/README.md) follows the same proposals through local approval, sale and all 75 hours of simulated delivery. Use this run for full service. The earlier 1,000-second fixture could not fit one hour and tests approval only. The separate five-hour trial retains its own ledger.
+
+[Earlier offline evidence](../Evidence/Plan-B/README.md) covers the published tariff comparison, four first decisions and all 75 locally approved units. Replay verifies recorded judgments without asking a model to repeat them. The public batches remain separate.
 
 Use the extracted implementation ZIP. In this directory run:
 

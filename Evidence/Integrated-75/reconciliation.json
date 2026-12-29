@@ -1,0 +1,14 @@
+{
+  "seal": "0cd5e928c758765d4405fd65cedf048adbe4c5e27f2c344cf933536c941ce170",
+  "opinion": "MATCH",
+  "grounds": "All three approval and execution identifiers match my three recommendations. Issue rose 0 to 20 to 49 to 75. Missing, mismatched and consumed authority failed without supply change. D obtained five Reward from Alice. The project credits 2750p and 7250p sum to the original 10000p. Bookings 2 through 9 fit without overlap at each centre. A, B and C each delivered 25 hours. D retained 25 spare. The final confirmation was 82798 seconds before the deadline. Zero locks, balances, headroom and escrow remain. All 75 units burned. Provider credits of 30000p plus 10000p reserved equal 40000p. Three 5000p bond releases remain pending. No actual cash, GPU activity or human approval was tested.",
+  "observation": "22af17ac2f419831d09eb717c71c3e63f3f6071e2f795a7b78aa8330cad302cc",
+  "evidence": {
+    "decision.json": "78a9393ac75ff2480e914b73b1768953055dfb19b3df7334f1db1e686207d839",
+    "proposals.json": "15f18fa6ae21a56293414979f25756cc5024e5fd1d8949fd52818b4d5b2c354b",
+    "before.json": "b6aa0d3941c5e19416fd18d6ff0150e0196e5d009ddf49c2fc682e59e86e03e3",
+    "checks.json": "02f4eb68b6fe11af327de51f097515602f7d125ec63f8f554fe18c39dbde0cc2",
+    "issuance.json": "75a4e9f1af1277ffcd594f54699c6f0363f5966bb63852c9917bead7f1f97563",
+    "settlement.json": "0a804507c8455784791d64ff9deb7cce5e63ba207480b1f83f56407744a72b9a"
+  }
+}

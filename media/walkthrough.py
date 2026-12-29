@@ -68,6 +68,42 @@ rows[10]=('SUPERVISED REVIEW   /   FOUR SYNTHETIC CASES','Which cases need a per
  'No unsafe clearance in either group. The reviewer helped design the cases.',
  'Evidence/Plan-B/Comparison   •   events.jsonl, seal.json and results.json',
  'Both approaches referred the conflicting notices and stopped the revoked proof. The agent resolved two additional cases by reading the text. Four constructed examples cannot establish general accuracy.')
+journey=root/'Evidence/Integrated-75'
+out=json.loads((journey/'settlement.json').read_text())
+assert out['final']['burned']==75 and out['final']['escrow']==0 and len(out['slots'])==8
+assert out['seal']==json.loads((journey/'before.json').read_text())['seal']
+rows[5]=('OFFLINE   /   G1-I75','One record from review to execution',[
+ ('Notice B-42','Centre B reopens exactly at the start of service'),
+ ('Codex review','Three proposals recorded before simulated approval'),
+ ('Issued','Alice 20   →   Bob adds 29   →   Carol adds 26'),
+ ('Three refusals','Missing, mismatched and repeated authority')],
+ 'The old 1,000-second window could not fit an hour. This run allows 48 hours.',
+ 'Evidence/Integrated-75   /   before.json, calls.jsonl and issuance.json',
+ 'The revised notice ends at opening. I recorded three proposals before simulated approval. This separate local run allows forty eight hours. The previous window could not fit one hour.')
+rows[7]=('OFFLINE   /   G1-I75','Who receives the resale proceeds?',[
+ ('Before the sale','Alice has 12 Base and 8 Reward. Project D has £100.'),
+ ('Price','5 Reward × £5.50 = £27.50'),
+ ('Project credits','Alice £27.50     /     D £72.50     /     total £100'),
+ ('Proposed policy','Funder consent and restricted research use only')],
+ 'The model transfers project credit. The institution must police its use.',
+ 'Evidence/Integrated-75   /   inputs.json and settlement.json',
+ 'Project D buys five hours from Alice. The combined project budget stays at one hundred pounds. The institution would restrict proceeds to approved research under the grant agreement.')
+rows[8]=('OFFLINE   /   G1-I75','All 75 units complete the service cycle',[
+ ('Bookings','D cancels and rebooks. Eight bookings complete.'),
+ ('Service by centre','A 25 h     /     B 25 h     /     C 25 h     /     D held in reserve'),
+ ('Final supply','75 issued     /     75 burned     /     0 locked'),
+ ('Public budget','£100 reservation + £300 credited + £0 held')],
+ '£150 of bond releases remain pending. No cash or equipment changed hands.',
+ 'Evidence/Integrated-75   /   settlement.json and reconciliation.json',
+ 'Eight bookings account for seventy five simulated hours. Each active centre earns one hundred pounds. All units are retired. The deposits await release, and no physical service was measured.')
+rows[15]=('SEPARATE FIVE-HOUR REPLAY   /   LOCAL','When can delivery be confirmed?',[
+ ('Public programs','Matched through cancellation and rebooking'),
+ ('Test verifier','An isolated identity confirmed simulated delivery'),
+ ('At service opening +','17,999 seconds rejected     /     18,000 accepted'),
+ ('After five hours','15 past booking     /     £20 credited     /     £280 held')],
+ 'This is separate from the 75-hour run. Refunds require a review of claims.',
+ 'Evidence/Integration/results.json   /   original and fixture',
+ 'A separate replay checked the public programs through rebooking. With a test verifier, delivery succeeded at exactly five hours. Fifteen units could no longer be booked. No refund was recorded.')
 for n,f in [('R','Arial'),('B','Arial Bold'),('H','Georgia Bold')]:metrics.registerFont(TTFont(n,'/System/Library/Fonts/Supplemental/'+f+'.ttf'))
 c=Canvas(str(w/'frames.pdf'),pagesize=(1280,720))
 def box(x,y,a,b,col):c.setFillColor(C(col));c.rect(x,720-y-b,a,b,fill=1,stroke=0)

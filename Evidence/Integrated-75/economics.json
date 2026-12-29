@@ -1,0 +1,68 @@
+{
+  "units": "bids GBP, accounting pence",
+  "C": 8,
+  "cost": 0.2,
+  "ask": 5.5,
+  "cap": 6,
+  "delivery": [
+    0.7,
+    0.9,
+    1
+  ],
+  "booking": [
+    0.6,
+    0.75,
+    0.9,
+    1
+  ],
+  "rows": [
+    [
+      4.24,
+      4.48,
+      4.6
+    ],
+    [
+      5.35,
+      5.65,
+      5.8
+    ],
+    [
+      6.46,
+      6.82,
+      7
+    ],
+    [
+      7.2,
+      7.6,
+      7.8
+    ]
+  ],
+  "bookingThresholdAt8": 0.7307692307692308,
+  "completion": {
+    "reservedFee": 10000,
+    "providerCredits": 30000,
+    "escrow": 0,
+    "pendingBondRelease": 15000,
+    "unspentBuyerBudget": 7250,
+    "restrictedSellerCredit": 2750
+  },
+  "publicSectorResaleGainPence": 0,
+  "earlierFiveHourObservation": {
+    "stage": "delivery",
+    "values": [
+      12,
+      3,
+      0,
+      2750,
+      7250,
+      20,
+      5,
+      28000,
+      2000,
+      0,
+      0,
+      5
+    ]
+  },
+  "status": "No actual refund or bond transfer. Review claims before returning residual escrow. Authorised project use and income restrictions require external accounting."
+}

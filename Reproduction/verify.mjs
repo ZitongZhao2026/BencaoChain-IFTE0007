@@ -36,6 +36,9 @@ try{
    assert.deepEqual(JSON.parse(local(path+script,...args)),JSON.parse(read(path+'results.json')));
    console.log('PASS Plan B',folder,'matches archived output');
  }
+ console.log(local('Evidence/Integrated-75/run.mjs','verify').trim());
+ assert.deepEqual(JSON.parse(local('Evidence/Integrated-75/economics.mjs')),JSON.parse(read('Evidence/Integrated-75/economics.json')));
+ console.log('PASS Integrated-75: provider schedule, restricted project balances and 12 sensitivity cells');
  const original=join(tmp,'BCU-Day1/signed-backing/integrated.mjs');
  const runFull=process.argv.includes('--fixture');
  const expected=JSON.parse(read('Evidence/Integration/results.json'));

@@ -1,0 +1,8 @@
+{
+  "batch": "G1-I75",
+  "role": "supervised Codex (GPT-6)",
+  "decision": "RECOMMEND",
+  "grounds": "B-41 initially conflicts with opening. The later B-42 keeps only 23:00 to midnight UTC on 4 January. B reopens exactly at the 5 January start. C-42 concerns an independent training annex. The service window ends on 7 January 2027. The four 25-hour entries and four 5000p bonds leave 75 hours after reserve. Escrow of 30000p covers 75 at 400p. Simulated chain 31337 shows zero issuance, three unused identifiers and a live deadline. Recommend only these three exact calls totalling 36 Base and 39 Reward for separate simulated review. No signing authority.",
+  "executionAuthority": false,
+  "reviewHash": "eb96dc7654b733b16fb5d50c9ac7d06a26e8c4dc159dc819f658cfc115671c32"
+}
