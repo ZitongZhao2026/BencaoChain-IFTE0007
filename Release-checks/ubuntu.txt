@@ -1,0 +1,30 @@
+2026-12-30T00:15:54.6704989Z 9bebbdd7816cbe077345aeb565e9a832538b4109
+2026-12-30T00:15:55.2409505Z Ubuntu 24.04.5 LTS
+2026-12-30T00:15:55.2420572Z 9bebbdd7816cbe077345aeb565e9a832538b4109
+2026-12-30T00:15:55.2455199Z v22.23.5
+2026-12-30T00:15:55.2968913Z 10.9.9
+2026-12-30T00:15:55.3615048Z fa39ad930a709c2a87e7ce497fdd5fda74f3b62a0476ee802a0c0360274969c9  BencaoChain-Implementation-Final.zip
+2026-12-30T00:15:55.3638763Z 872b234f5d0f7e9e9a0e5c6c1aed77b79bd0d0c8402ea6eedfb73c9bba2c0375  Walkthrough.mp4
+2026-12-30T00:15:56.4358863Z PASS extracted files match repository
+2026-12-30T00:15:59.3558702Z added 58 packages in 3s
+2026-12-30T00:15:59.4778085Z > bcu-evidence-replay@1.0.0 verify
+2026-12-30T00:15:59.4778438Z > node verify.mjs
+2026-12-30T00:15:59.5701929Z PASS manifest 744
+2026-12-30T00:15:59.5916824Z PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+2026-12-30T00:16:00.8519179Z PASS prospective record application -> state DENY_SPLIT reference match true
+2026-12-30T00:16:16.5812767Z PASS historical proposals, approval, issue, balances and separate refusal reference
+2026-12-30T00:16:16.7663191Z PASS session excerpts, proposed envelopes, approval reference and three archived receipt sets
+2026-12-30T00:16:16.7663959Z PASS G1-03 refusal text, two endpoint states, unchanged nonce and no contract logs in (12398863,12398882]
+2026-12-30T00:16:16.7664657Z PASS separate totals 75 and 20. Local delivery: 15 on ledger, booking closed, GBP 20 credited and 280 held.
+2026-12-30T00:16:16.7665089Z Notice review: CLEAR_NOTICE expected CLEAR_NOTICE match true
+2026-12-30T00:16:19.1607852Z PASS Plan B Allocation matches archived output
+2026-12-30T00:16:19.1947423Z PASS Plan B Comparison matches archived output
+2026-12-30T00:16:19.2249248Z PASS Plan B Valuation matches archived output
+2026-12-30T00:16:23.1562661Z PASS Integrated-75: sealed proposals, 3 simulated approvals, 3 refusals, 8 completed bookings, 75 burned, 30000 pence credited, 0 escrow, 0 headroom
+2026-12-30T00:16:23.2076131Z PASS Integrated-75: provider schedule, restricted project balances and 12 sensitivity cells
+2026-12-30T00:16:27.1204173Z PASS G1-DEC-6dc54a RECOMMEND sealed
+2026-12-30T00:16:29.1165175Z PASS G1-DEC-7a7005 REFER sealed
+2026-12-30T00:16:31.1760378Z PASS G1-DEC-3fa009 STOP sealed
+2026-12-30T00:16:31.2449324Z PASS G1-DEC: first decisions 3/3 vs 2/3, two statements, 400p discrepancy, 45 h finish, separate batches, zero net transfer
+2026-12-30T00:16:34.5525103Z PASS three original runtimes through rebooking. Delivery evidence: archived fixture checked, no new signing
+2026-12-30T00:16:34.5525567Z PASS 15 recorded after booking closed, 2000 pence credited, 28000 pence in escrow

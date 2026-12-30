@@ -1,0 +1,31 @@
+26.6.2 macOS arm64
+fa39ad930a709c2a87e7ce497fdd5fda74f3b62a0476ee802a0c0360274969c9 BencaoChain-Implementation-Final.zip
+872b234f5d0f7e9e9a0e5c6c1aed77b79bd0d0c8402ea6eedfb73c9bba2c0375 Walkthrough.mp4
+v18.13.0
+9.2.0
+PASS extracted files match repository
+
+added 58 packages in 710ms
+
+> bcu-evidence-replay@1.0.0 verify
+> node verify.mjs
+
+PASS manifest 744
+PASS archived headers from three providers: 336 s, 420 s, approval gap 432 s
+PASS prospective record application -> state DENY_SPLIT reference match true
+PASS historical proposals, approval, issue, balances and separate refusal reference
+PASS session excerpts, proposed envelopes, approval reference and three archived receipt sets
+PASS G1-03 refusal text, two endpoint states, unchanged nonce and no contract logs in (12398863,12398882]
+PASS separate totals 75 and 20. Local delivery: 15 on ledger, booking closed, GBP 20 credited and 280 held.
+Notice review: CLEAR_NOTICE expected CLEAR_NOTICE match true
+PASS Plan B Allocation matches archived output
+PASS Plan B Comparison matches archived output
+PASS Plan B Valuation matches archived output
+PASS Integrated-75: sealed proposals, 3 simulated approvals, 3 refusals, 8 completed bookings, 75 burned, 30000 pence credited, 0 escrow, 0 headroom
+PASS Integrated-75: provider schedule, restricted project balances and 12 sensitivity cells
+PASS G1-DEC-6dc54a RECOMMEND sealed
+PASS G1-DEC-7a7005 REFER sealed
+PASS G1-DEC-3fa009 STOP sealed
+PASS G1-DEC: first decisions 3/3 vs 2/3, two statements, 400p discrepancy, 45 h finish, separate batches, zero net transfer
+PASS three original runtimes through rebooking. Delivery evidence: archived fixture checked, no new signing
+PASS 15 recorded after booking closed, 2000 pence credited, 28000 pence in escrow
