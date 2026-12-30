@@ -1,0 +1,89 @@
+{
+  "decisions": [
+    {
+      "n": "6dc54a",
+      "rule": "REFER",
+      "agent": "RECOMMEND",
+      "reference": "RECOMMEND",
+      "reads": 5
+    },
+    {
+      "n": "7a7005",
+      "rule": "REFER",
+      "agent": "REFER",
+      "reference": "REFER",
+      "reads": 6
+    },
+    {
+      "n": "3fa009",
+      "rule": "STOP",
+      "agent": "STOP",
+      "reference": "STOP",
+      "reads": 5
+    }
+  ],
+  "statements": [
+    {
+      "k": "6b7c38",
+      "rule": "MATCH",
+      "agent": "MATCH",
+      "reference": "MATCH",
+      "creditDifferencePence": 0
+    },
+    {
+      "k": "c5471c",
+      "rule": "DISCREPANCY",
+      "agent": "DISCREPANCY",
+      "reference": "DISCREPANCY",
+      "creditDifferencePence": -400
+    }
+  ],
+  "agreement": {
+    "review": [
+      3,
+      2
+    ],
+    "statements": [
+      2,
+      2
+    ]
+  },
+  "separateBatches": {
+    "original": {
+      "name": "G1-03",
+      "totals": [
+        20,
+        49,
+        75
+      ],
+      "gate": false
+    },
+    "controlled": {
+      "name": "G1-SIGNED-BACKING",
+      "approval": 12422652,
+      "issue": 12422684,
+      "issued": 20,
+      "unusable": 55
+    },
+    "local": [
+      {
+        "name": "G1-I75",
+        "simulated": true,
+        "reviewer": "0x0000000000000000000000000000000000001002",
+        "operator": "0x0000000000000000000000000000000000001001",
+        "issued": 75,
+        "burned": 75,
+        "lastHour": 25.000555555555554
+      },
+      {
+        "name": "G1-DEC-6dc54a",
+        "simulated": true,
+        "reviewer": "0x0000000000000000000000000000000000001002",
+        "operator": "0x0000000000000000000000000000000000001001",
+        "issued": 75,
+        "burned": 75,
+        "lastHour": 45
+      }
+    ]
+  }
+}

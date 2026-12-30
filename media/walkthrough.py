@@ -104,6 +104,41 @@ rows[15]=('SEPARATE FIVE-HOUR REPLAY   /   LOCAL','When can delivery be confirme
  'This is separate from the 75-hour run. Refunds require a review of claims.',
  'Evidence/Integration/results.json   /   original and fixture',
  'A separate replay checked the public programs through rebooking. With a test verifier, delivery succeeded at exactly five hours. Fifteen units could no longer be booked. No refund was recorded.')
+audit=json.loads((root/'Evidence/Decision/audit.json').read_text())
+assert audit['agreement']==dict(review=[3,2],statements=[2,2]) and audit['separateBatches']['local'][1]['lastHour']==45
+assert json.loads((root/'Evidence/Decision/welfare.json').read_text())['transferNetPence']==0
+rows[5]=('OFFLINE   /   G1-DEC','Which requests can proceed?',[
+ ('6dc54a   /   recommend','B closes for 20 hours. 28 remain for 25 hours.'),
+ ('7a7005   /   refer','Two current notices leave either 15 or 28 hours.'),
+ ('3fa009   /   stop','Only 21 reserve hours. Safe capacity falls to 71.'),
+ ('First decisions','Codex 3 of 3     /     structured rules 2 of 3')],
+ 'Rules referred the prose amendment. Codex helped design these cases.',
+ 'Evidence/Decision   /   decisions.json and audit.json',
+ 'I interpreted a maintenance revision and proposed three awards. I referred contradictory notices and stopped a reserve shortfall. The rules referred the prose revision. These examples were constructed.')
+rows[6]=('VALUATION   /   CONDITIONAL ON EQUIVALENT SERVICE','Would a buyer pay £5.50?',[
+ ('Edinburgh H100','£1.96985 per hour before VAT. Bid ceiling £1.77.'),
+ ('King’s College London','Tier 1 UKRI priority rate £0.9847 per GPU hour'),
+ ('At 90% for both risks','Outside cost must reach £6.38 in whole pennies.'),
+ ('Market evidence','Neither price guarantees equivalent access.')],
+ 'The ceiling assumes certain booking and service, less £0.20 costs.',
+ 'Evidence/Decision   /   prices.json and welfare.json',
+ 'Even with certain delivery, equivalent Edinburgh access would cap the bid below two pounds. The London rate buys priority. Neither proves an urgent market at five pounds fifty.')
+rows[7]=('OFFLINE   /   G1-DEC   /   SIMULATED APPROVAL','Where does the money go?',[
+ ('Three approved calls','Alice 20     /     Bob 29     /     Carol 26'),
+ ('Sale to Project D','5 Reward × £5.50 = £27.50'),
+ ('Restricted budgets','Alice £27.50     /     D £72.50     /     total £100'),
+ ('Net transfer','£0 across both projects. Savings unmeasured.')],
+ 'Only additional avoided purchases count against the extra ledger cost.',
+ 'Evidence/Decision/6dc54a   /   issuance.json and settlement.json',
+ 'Three separate simulated approvals cover seventy five units. Project D buys five from Alice. The combined budget stays at one hundred pounds. The payment creates no public saving by itself.')
+rows[8]=('OFFLINE   /   G1-DEC   /   RECONCILIATION','What should stop settlement review?',[
+ ('Eight bookings','A and C finish at hour 25. B runs from 20 to 45.'),
+ ('Local ledger','75 retired     /     £300 credited     /     £0 escrow'),
+ ('Statement 6b7c38','£300     /     matched'),
+ ('Statement c5471c','£296     /     £4 short     /     hold for review')],
+ 'The faulty statement is a test input. The provider credits did not change.',
+ 'Evidence/Decision/6dc54a   /   calls.jsonl and reconciliation.json',
+ 'All seventy five hours finished within the window. One test statement understated provider credits by four pounds. Both the agent and arithmetic check detected it. The underlying ledger stayed intact.')
 for n,f in [('R','Arial'),('B','Arial Bold'),('H','Georgia Bold')]:metrics.registerFont(TTFont(n,'/System/Library/Fonts/Supplemental/'+f+'.ttf'))
 c=Canvas(str(w/'frames.pdf'),pagesize=(1280,720))
 def box(x,y,a,b,col):c.setFillColor(C(col));c.rect(x,720-y-b,a,b,fill=1,stroke=0)

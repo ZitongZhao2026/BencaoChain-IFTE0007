@@ -1,5 +1,7 @@
 # BencaoChain · IFTE0007
 
+[Decision evidence and batch comparison](Evidence/Decision/README.md) covers three live supervised reviews in isolated local machines, two statements, the £4 discrepancy, a 45-hour completion and the two tariff sources. Replay checks the recorded judgments without calling an AI service. No new public transactions were made.
+
 **[Start here](START-HERE.md)** · [Full 75-hour run](Evidence/Integrated-75/README.md) · [Tariffs, paired review and three local approvals](Evidence/Plan-B/README.md) · [Original session evidence and batch map](Evidence/Unified-Audit/README.md)
 
 One BCU is the right to request one whole hour of G1 GPU service. A centre keeps its equipment. Base (101) protects a minimum allocation. Only Reward (102) can move through a sale. This prototype uses synthetic records, test assets and a model of sterling settlement.
@@ -11,12 +13,12 @@ One BCU is the right to request one whole hour of G1 GPU service. A centre keeps
 | 00:00 | Rights and the 75-hour limit | [Contract](BCU-Day1/lifecycle/Lifecycle.sol) and [backing](Sepolia/backing.json) |
 | 00:34 | Proposal, refusal and approval evidence | [Unsigned proposal](Sepolia/04-proposal/proposal.json) and [wallet refusal](Sepolia/03-rejection/) |
 | 01:08 | Three public issues | [Issue records and images](Sepolia/13-approved-issuance/) |
-| 01:25 | Dated review and matched approvals | [One local session](Evidence/Integrated-75/calls.jsonl) |
-| 01:42 | Published tariff and bid threshold | [Valuation](Evidence/Plan-B/Valuation/results.json) |
-| 01:59 | Resale proceeds and 75-hour settlement | [Ledger](Evidence/Integrated-75/settlement.json) |
+| 01:25 | Recommendation, referral and stop | [Review decisions](Evidence/Decision/audit.json) |
+| 01:42 | Published tariff and bid threshold | [Valuation](Evidence/Decision/welfare.json) |
+| 01:59 | Resale proceeds and two statements | [Ledger and review](Evidence/Decision/6dc54a/calls.jsonl) |
 | 02:33 | Adverse cases | [Agent matrix](BCU-Day1/agent-lab/runs/2026-12-19T21-29-56-333Z/matrix.md) |
 | 02:50 | Four cases and referral counts | [Comparison](Evidence/Plan-B/Comparison/results.json) |
-| 03:07 | Registration mismatch and independent approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
+| 03:07 | Registration mismatch and separate approval | [Trial records](Sepolia/14-controlled-demo/) and [signed backing](Sepolia/15-signed-backing/replay.json) |
 | 03:58 | Session evidence and reference block ages | [Session extracts](Evidence/Unified-Audit/session.json) and [measured times](Reproduction/timing.json) |
 | 04:15 | Separate five-hour service test | [Test scope and results](Evidence/Integration/) |
 | 04:32 | Offline verification | [Replay script](Reproduction/verify.mjs) |

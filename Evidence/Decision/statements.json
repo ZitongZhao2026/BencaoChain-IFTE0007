@@ -1,0 +1,24 @@
+{
+  "6b7c38": {
+    "totalProviderPence": 30000,
+    "escrowPence": 0,
+    "unitsRetired": 75,
+    "restrictedPence": [
+      2750,
+      0,
+      0,
+      7250
+    ]
+  },
+  "c5471c": {
+    "totalProviderPence": 29600,
+    "escrowPence": 0,
+    "unitsRetired": 75,
+    "restrictedPence": [
+      2750,
+      0,
+      0,
+      7250
+    ]
+  }
+}

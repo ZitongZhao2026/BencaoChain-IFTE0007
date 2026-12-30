@@ -1,0 +1,5 @@
+{
+ "accessed":"2026-12-30",
+ "Edinburgh":{"url":"https://eidf.ed.ac.uk/access","date":"2026-11-09","table":"Public AND non-profit, full devices in GPU Service, GBP per GPU hour before VAT","rates":{"A100":1.20236,"H100":1.96985,"H200":2.36995}},
+ "Kings":{"url":"https://docs.er.kcl.ac.uk/costing_grants/","date":"February 2026 through January 2027","table":"Rate card, UKRI column, GPU hour. Grant allocation with queue priority. No hardware equivalence assumed.","rates":{"Tier 1":0.9847,"Tier 2":0.4374,"Tier 3":0.2420}}
+}

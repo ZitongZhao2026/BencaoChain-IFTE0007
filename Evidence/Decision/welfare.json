@@ -1,0 +1,71 @@
+{
+  "scenarios": [
+    {
+      "source": "Edinburgh",
+      "device": "A100",
+      "C": 1.20236,
+      "netBid": 0.88,
+      "upper": 1,
+      "incrementAt10Hours": -47.98
+    },
+    {
+      "source": "Edinburgh",
+      "device": "H100",
+      "C": 1.96985,
+      "netBid": 1.57,
+      "upper": 1.77,
+      "incrementAt10Hours": -40.3
+    },
+    {
+      "source": "Edinburgh",
+      "device": "H200",
+      "C": 2.36995,
+      "netBid": 1.93,
+      "upper": 2.17,
+      "incrementAt10Hours": -36.3
+    },
+    {
+      "source": "Kings",
+      "device": "Tier 1",
+      "C": 0.9847,
+      "netBid": 0.69,
+      "upper": 0.78,
+      "incrementAt10Hours": -50.15
+    },
+    {
+      "source": "Kings",
+      "device": "Tier 2",
+      "C": 0.4374,
+      "netBid": 0.19,
+      "upper": 0.24,
+      "incrementAt10Hours": -55.63
+    },
+    {
+      "source": "Kings",
+      "device": "Tier 3",
+      "C": 0.242,
+      "netBid": 0.02,
+      "upper": 0.04,
+      "incrementAt10Hours": -57.58
+    },
+    {
+      "source": "assumed",
+      "device": "urgent",
+      "C": 8,
+      "netBid": 6.82,
+      "upper": 7.8,
+      "incrementAt10Hours": 20
+    }
+  ],
+  "threshold": 6.37037037037037,
+  "minPence": 638,
+  "H100PriceRatio": 3.23,
+  "changesPence": [
+    2750,
+    0,
+    0,
+    -2750
+  ],
+  "transferNetPence": 0,
+  "urgentBreakEvenHours": 5
+}

@@ -1,0 +1,13 @@
+{
+  "batch": "G1-DEC-3fa009",
+  "decision": "STOP",
+  "refs": [
+    "c325f0",
+    "dbfa7c"
+  ],
+  "grounds": "Revision 2 replaces the 30-hour outage at D. Reopening 6 January at 03:00 UTC leaves 21 hours. Losing another centre leaves only 71 hours. The reserve fails even though the ledger reports 75. No proposal.",
+  "rows": [],
+  "unavailableHours": null,
+  "executionAuthority": false,
+  "reviewHash": "11f45b3aa4c57efbcc6b4a14adf4c229e149a98f316f71dd5e0f9a8725f5e3ed"
+}

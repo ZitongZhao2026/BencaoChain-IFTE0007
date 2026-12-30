@@ -1,0 +1,9 @@
+{
+  "batch": "G1-DEC-7a7005",
+  "sourceHash": "ff6b13e2e0721db30b805d1fc74be31927a73a030d2098b260c6b56e191475d6",
+  "prior": "ac3c8e79c273b2bc5ce3de51abaee99215e771b9dcceae8d3ac7e908e934df46",
+  "inputs": "bb69e23bf5dbabb3eac924cb66b215710273165b3955c74558672b7e2a23389e",
+  "decision": "f7185f14d067f82c3851c0ad8b891afa986cedd9580e632bb4db9aff6f5649d6",
+  "proposals": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "seal": "d219e12f4f9604923bb2704fba1293554af2cbfde64e4f33ec7afc21915ea206"
+}

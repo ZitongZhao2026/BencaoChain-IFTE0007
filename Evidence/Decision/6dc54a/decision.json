@@ -1,0 +1,29 @@
+{
+  "batch": "G1-DEC-6dc54a",
+  "decision": "RECOMMEND",
+  "refs": [
+    "601942",
+    "656cac"
+  ],
+  "grounds": "B revision 2 retains two thirds of 30 hours from 5 January 00:00 UTC. Reopen at 20:00 that day. The remaining 28 hours accommodate 25. Reserve D stays available. The west annex and library are outside scope. Zero issued, 75 backed, 30000 pence escrow and four 5000 pence bonds cover the fixed split.",
+  "rows": [
+    [
+      "Alice",
+      12,
+      8
+    ],
+    [
+      "Bob",
+      12,
+      17
+    ],
+    [
+      "Carol",
+      12,
+      14
+    ]
+  ],
+  "unavailableHours": 20,
+  "executionAuthority": false,
+  "reviewHash": "00abd8f98bb81a0385a9785806dd9250d86999f2cdfb9538b9c40c34ee7430ed"
+}

@@ -39,6 +39,13 @@ try{
  console.log(local('Evidence/Integrated-75/run.mjs','verify').trim());
  assert.deepEqual(JSON.parse(local('Evidence/Integrated-75/economics.mjs')),JSON.parse(read('Evidence/Integrated-75/economics.json')));
  console.log('PASS Integrated-75: provider schedule, restricted project balances and 12 sensitivity cells');
+ for(const name of JSON.parse(read('Evidence/Decision/prior.json')).order){
+  console.log(local('Evidence/Decision/run.mjs','verify',name).trim());
+ }
+ for(const k of ['audit','welfare']){
+  assert.deepEqual(JSON.parse(local('Evidence/Decision/'+k+'.mjs')),JSON.parse(read('Evidence/Decision/'+k+'.json')));
+ }
+ console.log('PASS G1-DEC: first decisions 3/3 vs 2/3, two statements, 400p discrepancy, 45 h finish, separate batches, zero net transfer');
  const original=join(tmp,'BCU-Day1/signed-backing/integrated.mjs');
  const runFull=process.argv.includes('--fixture');
  const expected=JSON.parse(read('Evidence/Integration/results.json'));

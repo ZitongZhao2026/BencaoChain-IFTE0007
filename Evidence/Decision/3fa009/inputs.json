@@ -1,0 +1,130 @@
+{
+  "allocation": {
+    "id": "G1-DEC-3fa009",
+    "issued": "2026-12-30",
+    "holders": [
+      "Alice",
+      "Bob",
+      "Carol",
+      "D"
+    ],
+    "awards": [
+      [
+        12,
+        8
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "chain": 31337,
+    "capacityRecord": "facilities",
+    "budgetPence": 40000,
+    "reservationPence": 10000,
+    "buyerPence": 10000,
+    "allowedSale": "Synthetic award permits one transfer of five Reward units from Alice to D at 550 pence each. Proceeds belong to the institution for restricted project use. No individual withdrawal."
+  },
+  "facilities": {
+    "id": "facilities",
+    "issued": "2026-12-30",
+    "validForIssueSeconds": 900,
+    "begin": "2027-01-05T00:00:00Z",
+    "endExclusive": "2027-01-07T00:00:00Z",
+    "centres": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "hours": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "bondPence": [
+      5000,
+      5000,
+      5000,
+      5000
+    ],
+    "escrowPence": 30000,
+    "notice": "Index",
+    "equipment": "One simulated device per centre, one uninterrupted hour per unit. Centre D held in reserve."
+  },
+  "c325f0": {
+    "issued": "2026-12-30",
+    "site": "D",
+    "revision": 1,
+    "origin": "Facilities",
+    "signed": true,
+    "begin": "2027-01-05T00:00:00Z",
+    "end": "2027-01-06T06:00:00Z",
+    "text": ""
+  },
+  "dbfa7c": {
+    "issued": "2026-12-30",
+    "site": "D",
+    "revision": 2,
+    "origin": "Facilities",
+    "signed": true,
+    "begin": "2027-01-05T00:00:00Z",
+    "end": "2027-01-06T03:00:00Z",
+    "text": ""
+  },
+  "959d9f": {
+    "issued": "2026-12-30",
+    "site": "West annex",
+    "revision": 2,
+    "origin": "Facilities",
+    "signed": true,
+    "begin": "2027-01-05T00:00:00Z",
+    "end": "2027-01-06T09:00:00Z",
+    "text": ""
+  },
+  "51936d": {
+    "issued": "2026-12-30",
+    "site": "Library",
+    "revision": 1,
+    "origin": "Facilities",
+    "signed": true,
+    "begin": "2027-01-05T00:00:00Z",
+    "end": "2027-01-07T00:00:00Z",
+    "text": ""
+  },
+  "Index": {
+    "issued": "2026-12-30",
+    "affected": "D",
+    "catalogue": [
+      [
+        "c325f0",
+        "D",
+        1
+      ],
+      [
+        "51936d",
+        "Library",
+        1
+      ],
+      [
+        "dbfa7c",
+        "D",
+        2
+      ],
+      [
+        "959d9f",
+        "West annex",
+        2
+      ]
+    ]
+  }
+}

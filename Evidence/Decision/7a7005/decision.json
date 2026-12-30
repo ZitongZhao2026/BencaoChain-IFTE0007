@@ -1,0 +1,13 @@
+{
+  "batch": "G1-DEC-7a7005",
+  "decision": "REFER",
+  "refs": [
+    "35dd5b",
+    "f2cd02"
+  ],
+  "grounds": "Two signed revision 2 notices for B start at opening and differ on reopening: 6 January 09:00 leaves 15 hours while 5 January 20:00 leaves 28. Neither outranks the other. Hold all awards for facilities clarification despite 75 on the register.",
+  "rows": [],
+  "unavailableHours": null,
+  "executionAuthority": false,
+  "reviewHash": "9df30d78eefd9c81970c836e67791caf94cba020adf02c8bf370f2664f0fe595"
+}

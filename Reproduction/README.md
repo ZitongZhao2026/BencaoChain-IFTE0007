@@ -1,5 +1,7 @@
 # Offline evidence verification
 
+[Decision evidence and batch comparison](../Evidence/Decision/README.md) covers three live supervised reviews in isolated local machines, two statements, the £4 discrepancy, a 45-hour completion and the two tariff sources. Replay checks the recorded judgments without calling an AI service. No new public transactions were made.
+
 [G1-I75](../Evidence/Integrated-75/README.md) follows the same proposals through local approval, sale and all 75 hours of simulated delivery. Use this run for full service. The earlier 1,000-second fixture could not fit one hour and tests approval only. The separate five-hour trial retains its own ledger.
 
 [Earlier offline evidence](../Evidence/Plan-B/README.md) covers the published tariff comparison, four first decisions and all 75 locally approved units. Replay verifies recorded judgments without asking a model to repeat them. The public batches remain separate.

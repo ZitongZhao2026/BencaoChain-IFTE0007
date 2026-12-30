@@ -1,0 +1,12 @@
+{
+  "salt": "98ea3b4180af4454f96c50a7e6fc084d31a3eeca5e62fd6732abd3d7cad95b98",
+  "review": {
+    "6dc54a": "RECOMMEND",
+    "7a7005": "REFER",
+    "3fa009": "STOP"
+  },
+  "statements": {
+    "6b7c38": "MATCH",
+    "c5471c": "DISCREPANCY"
+  }
+}

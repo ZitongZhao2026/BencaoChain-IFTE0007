@@ -1,0 +1,23 @@
+{
+  "seal": "8a180649bbc1dd304c3871d2e613c22b49ae0fec6c11a2e88330a98c6232dacd",
+  "reports": {
+    "6b7c38": [
+      "MATCH",
+      "Three identical approval and issue IDs across the two stages, 75 retired after 25 hours at each of A, B and C. B starts at hour 20 and ends at hour 45. Three 10000p credits total 30000p with zero escrow. Alice 2750p and D 7250p exhaust the separate budget."
+    ],
+    "c5471c": [
+      "DISCREPANCY",
+      "Hold. The statement shows 29600p against 30000p of provider credits, a 400p understatement despite matching 75 retired, zero escrow and 10000p of project cash. Do not release bonds or duplicate payment."
+    ]
+  },
+  "hold": true,
+  "observation": "36c71b4779238eebc24c201a64c99c568c22a8e4c90eee076e8965fc8de2dc12",
+  "evidence": {
+    "decision.json": "003098be8d0f698c6545dee31451f9330fcd0e8fbdbe914d756cff3645cbedec",
+    "proposals.json": "f81f3a1e9e1b5fd0a90f37a3dd6171b7c62b596101ece23527e750e658dde9e1",
+    "before.json": "c99c92d0425fdfb6433cece7dfb8cd6b046c23b5d65aae82cee0e09904339313",
+    "checks.json": "afca8fe09ccfba0dc4188fa5440c009fa011698b47050386db449248f8c85fef",
+    "issuance.json": "abe86cea5fde4091dd1990df718bc5266cc8cff4b41c997671d7d93a400ded99",
+    "settlement.json": "6a8d0b604b901e6e97b1e79674bde41cb4d318bfdea2d6c3f363e76b445f6674"
+  }
+}
