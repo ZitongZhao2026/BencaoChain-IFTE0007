@@ -1,0 +1,11 @@
+{
+  "reason": "Read-only inspection before any decision identified a scheduling assumption. Delay first use at the affected centre by the reviewed closure. Reject conflicting revisions before proposing execution. Preserve the original catalogue reads and program. Inputs, reference and baseline unchanged.",
+  "files": {
+    "prior.json": "98403a7125c942bfba6d845ae2464ad05b0175a375ad8760a126cf3652b1bad7",
+    "run.mjs": "fa48a0d47ebcb180ac5b79ef9414e7e84b8679cffebfa3f56a57d2760ca1e679",
+    "initial/3fa009.jsonl": "bf029319b550615d3ff05e110e6fa998a307bee5031aa23c31179728650e30bb",
+    "initial/6dc54a.jsonl": "8eb9bfd80ee50b9eccf6616352bf6a69272ea4d75b2bdd2f8b35b4051eef38ab",
+    "initial/7a7005.jsonl": "b11c55fc8de46bc5fc42c0c741a71dfb16765ec47708ae02061b3bd8adb7299f",
+    "initial/run.mjs": "bd44216cc7acc2197ae76b9d6aa3a94305e9b636e5c487231d3cc0973a56a377"
+  }
+}
