@@ -1,0 +1,20 @@
+{
+  "order": [
+    "6dc54a",
+    "7a7005",
+    "3fa009"
+  ],
+  "reference": "a1f3e2036c64b09da06cea67eb7404521bda7c339b70632773aa81296dcc2672",
+  "hashes": {
+    "run.mjs": "bd44216cc7acc2197ae76b9d6aa3a94305e9b636e5c487231d3cc0973a56a377",
+    "AGENT.md": "28246fbab7119d7482922beb64aa1d2984084ba721fee9e4a2fa4b9cb0643f01",
+    "generate.py": "0d80f4f86b34796d25517efe4a1202c19b3dcb3f927bf17f18a493dc9a28f022",
+    "rules.mjs": "8c7eaf501b9ea602a22bc5cec39f59baea4b76ccfc522ef8b72c2855d2afdfbc",
+    "statements.json": "da49de5753fad20216b2aa90c9a23227b53c564f7347428be4f7335b352ae13c",
+    "../Integrated-75/IntegratedLab.sol": "f65fd8f4072b8f9c40143e6f56a5c8f60624a72104cfe2eb7b4c75a36129b8e2",
+    "../../BCU-Day1/LocalControls/lifecycle/Lifecycle.sol": "ff6b13e2e0721db30b805d1fc74be31927a73a030d2098b260c6b56e191475d6",
+    "6dc54a/inputs.json": "707a349b09f3b3e2f5229b8a3cbef85df6a1d0231287e7703ed5dee21a19fc4c",
+    "7a7005/inputs.json": "bb69e23bf5dbabb3eac924cb66b215710273165b3955c74558672b7e2a23389e",
+    "3fa009/inputs.json": "72c475de735997afbcb7b584e9c8202c91b3590a5e456741ba2d7610ff25b1a6"
+  }
+}
